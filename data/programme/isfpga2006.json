@@ -1,0 +1,392 @@
+{
+ "year": 2006,
+ "source": "https://www.isfpga.org/past/fpga2006/program.pdf",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Session 1: Architecture 1",
+   "chairs": [
+    "Trevor Bauer {Trevor Bauer Dblpbfixicdh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A 90nm low-power FPGA for battery-powered applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Embedded floating-point units in FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Measuring the gap between FPGAs and ASICs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: CAD 1",
+   "chairs": [
+    "Kia Bazargan {Kia Bazargan Dblpbxkiabazargan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimality study of logic synthesis for LUT-based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improvements to technology mapping for LUT-based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving performance and robustness of domain-specific CPLDs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Application 1",
+   "chairs": [
+    "John Wawrzynek {John Wawrzynek Dblpwxjohnwawrzynek}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design, implementation, and verification of active cache emulator (ACE)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling the data-dependent performance of pattern-matching architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An iterative division algorithm for FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Architecture 2",
+   "chairs": [
+    "Carl Ebeling {Carl Ebeling Dblpexcarlebeling}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Yield enhancements of design-specific FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA clock network architecture: flexibility vs. area and power",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Evening Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Will Power Kill FPGAs?",
+     "authors": [
+      "Mike Hutton {Mike Hutton Dblphxmhutton} [moderator]",
+      "Jan Rabaey {Jan M. Rabaey Dblprxjmrabaey} [panelist]",
+      "Gary Delp {Gary S. Delp Dblpabxdife} [panelist]",
+      "Ronnie Vasishta {Ronnie Vasishta Dblpgdxciag} [panelist]",
+      "Vaughn Betz {Vaughn Betz Dblphgxbfda} [panelist]",
+      "Steve Knapp [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1: Architectures",
+   "chairs": [
+    "Eric Sather {Eric Sather Dblpeaixgice}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPGAs with multidimensional mesh topology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of granularity on threshold voltage control in flex power FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A novel methodology for designing high-performance and low-energy FPGA routing architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomous-repair cell for fault tolerant dynamic-reconfigurable devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A programmable majority logic array using molecular scale electronics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A multilevel hierarchical interconnection structure for FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Test and recovery for fine-grained nanoscale architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fine-grained island style architecture for molecular electronic devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Post-placement interconnect entropy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A type architecture for hybrid micro-parallel computers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2: CAD",
+   "chairs": [
+    "Lei He {Lei He Dblphfxfghdyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Testing embedded RAM modules in SRAM-based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Jaguar: a compiler infrastructure for Java reconfigurable computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effective clustering technique to optimize routability of outer cluster nets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Configuration tools for a new multilevel hierarchical FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulative analysis of dynamic scheduling heuristics for reconfigurable computing of parallel applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Emerging Technologies",
+   "chairs": [
+    "Guy Lemieux {Guy G. Lemieux Dblpjdxgded}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance benefits of monolithically stacked 3D-FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Magnetic tunnelling junction based FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A reconfigurable architecture for hybrid CMOS/Nanodevice circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Application 2",
+   "chairs": [
+    "John Lockwood {John W. Lockwood Dblpdbxbhbe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A reconfigurable hardware based embedded scheduler for buffered crossbar switches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An adaptive Reed-Solomon errors-and-erasures decoder",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A compact FPGA implementation of the hash function whirlpool",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: CAD 2",
+   "chairs": [
+    "Katherine Compton {Katherine Compton Dblpagxcdib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Armada: timing-driven pipeline-aware routing for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining module selection and resource sharing for efficient FPGA pipeline synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power-aware RAM mapping for FPGA embedded memory blocks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Application 3",
+   "chairs": [
+    "Jeff Arnold {Jeff Arnold Dblpfexcddd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Application-specific customization of soft processor microarchitecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and accurate resource estimation of automatically generated custom DFT IP cores",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 3: Applications",
+   "chairs": [
+    "Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High speed FIR filter implementation using add and shift method",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Manifold similarity search of DNA sequences with reconfigurable hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The routability of multiprocessor network topologies in FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA based RAID 6 hardware accelerator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A real-time implementation of Richardson-Lucy deconvolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A generic lookup cache architecture for network processing applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient use of communications between an FPGA's embedded processor and its reconfigurable logic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Building a flexible and scalable DRAM interface for networking applications on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Periodic licensing of FPGA based intellectual property",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Performance model for accelerating scientific applications on reconfigurable computers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reconfigurable computing with multiscale data fusion for remote sensing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A reconfigurable architecture for network intrusion detection using principal component analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GSFAP adaptive filtering using log arithmetic for resource-constrained embedded systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flexible implementation of genetic algorithms on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Context-free-grammar based token tagger in reconfigurable devices",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbfixicdh": "158/8237",
+  "Dblpbxkiabazargan": "b/KiaBazargan",
+  "Dblpwxjohnwawrzynek": "w/JohnWawrzynek",
+  "Dblpexcarlebeling": "e/CarlEbeling",
+  "Dblphxmhutton": "h/MHutton",
+  "Dblprxjmrabaey": "r/JMRabaey",
+  "Dblpabxdife": "01/3854",
+  "Dblpgdxciag": "63/2806",
+  "Dblphgxbfda": "76/1530",
+  "Dblpeaixgice": "408/6824",
+  "Dblphfxfghdyb": "75/5673-1",
+  "Dblpjdxgded": "93/6343",
+  "Dblpdbxbhbe": "31/1714",
+  "Dblpagxcdib": "06/2381",
+  "Dblpfexcddd": "54/2333",
+  "Dblplxmiriamleeser": "l/MiriamLeeser"
+ }
+}

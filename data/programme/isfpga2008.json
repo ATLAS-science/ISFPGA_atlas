@@ -1,0 +1,399 @@
+{
+ "year": 2008,
+ "source": "https://www.isfpga.org/past/fpga2008/FPGA2008program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Pre-Conference Workshop: Designing with Extreme Parallelism",
+   "chairs": [
+    "Guy Lemieux {Guy G. Lemieux Dblpjdxgded}",
+    "Tarek El-Ghazawi {Tarek A. El-Ghazawi Dblpextarekaelghazawi}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Overview",
+     "authors": [
+      "Tarek El-Ghazawi {Tarek A. El-Ghazawi Dblpextarekaelghazawi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Catapult C Synthesis: Creating Parallel Hardware from C++",
+     "authors": [
+      "Andres Takach"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Hybrid CPU/FPGA Computing and Applications: Achieving Performance, Productivity, Portability",
+     "authors": [
+      "Michael Babst"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "The Mitrion Virtual Processor: Using FPGAs in HPC",
+     "authors": [
+      "Stefan Mohl {Stefan Mohl Dblpcexbgbd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "NVIDIA CUDA Software and GPU Parallel Computing Architecture",
+     "authors": [
+      "David Kirk {David Blair Kirk Dblpegxfcej}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Physical Design",
+   "chairs": [
+    "Jason Cong {Jason Cong Dblpcxjasoncong}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Architecture-specific packing for virtex-5 FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-quality, deterministic parallel placement for FPGAs on commodity hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enforcing long-path timing closure for FPGA routing with path searches on clamped lexicographic spirals",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Technology Mapping",
+   "chairs": [
+    "Deming Chen {Deming Chen Dblpdhxbcde}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Beyond the arithmetic constraint: depth-optimal mapping of logic chains in LUT-based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "WireMap: FPGA technology mapping for improved routability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mapping for better than worst-case delays in LUT-based FPGA designs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Simulation Acceleration",
+   "chairs": [
+    "John Wawrzynek {John Wawrzynek Dblpwxjohnwawrzynek}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lithographic aerial image simulation with FPGA-based hardwareacceleration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A complexity-effective architecture for accelerating full-system multiprocessor simulations using FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A-Ports: an efficient abstraction for cycle-accurate performance models on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Synthesis at Higher-Level Abstractions",
+   "chairs": [
+    "Satnam Singh {Satnam Singh Dblpdbxdfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient ASIP design for configurable processors with fine-grained resource sharing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pattern-based behavior synthesis for FPGA resource reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "C is for circuits: capturing FPGA circuits as sequential code for portability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Evening Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Extreme Parallel Architectures for the Masses",
+     "authors": [
+      "Guy Lemieux {Guy G. Lemieux Dblpjdxgded} [organizer]",
+      "Tarek El-Ghazawi {Tarek A. El-Ghazawi Dblpextarekaelghazawi} [organizer]",
+      "Martin Langhammer {Martin Langhammer Dblpigxeadg} [panelist]",
+      "David Kirk {David Blair Kirk Dblpegxfcej} [panelist]",
+      "Mike Butts {Michael Butts Dblpdgxgccc} [panelist]",
+      "Fabrizio Petrini {Fabrizio Petrini Dblpibxfbcd} [panelist]",
+      "Thomas Sterling {Thomas L. Sterling Dblpdexcgdf} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Architecture Tools",
+   "chairs": [
+    "Steve Trimberger {Steven Trimberger Dblpjixbeii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TORCH: a design tool for routing channel segmentation in FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling routing demand for early-stage FPGA architecture development",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Area and delay trade-offs in the circuit and architecture design of FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Trace-based framework for concurrent development of process and FPGA architecture considering process variation and reliability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Architecture",
+   "chairs": [
+    "Guy Lemieux {Guy G. Lemieux Dblpjdxgded}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A novel FPGA logic block for improved arithmetic performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architectural improvements for field programmable counter arrays: enabling efficient synthesis of fast compressor trees on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The amorphous FPGA architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Reconfigurable Computing",
+   "chairs": [
+    "Peter Cheung {Peter Y. K. Cheung Dblpfexbacj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reconfigurable computing for learning Bayesian networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HybridOS: runtime support for reconfigurable accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vector processing as a soft-core CPU accelerator",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Random Number Generators",
+   "chairs": [
+    "Steve Neuendorffer {Stephen Neuendorffer Dblpihxbdgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPGA-optimised high-quality uniform random number generators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A hardware framework for the fast generation of multiple long-period random number streams",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1: Architecture and CAD",
+   "chairs": [
+    "Kia Bazargan {Kia Bazargan Dblpbxkiabazargan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient tiling patterns for reconfigurable gate arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA interconnect design using logical effort",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speed and yield enhancement by track swapping on critical paths utilizing random variations for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Measuring and modeling FPGA clock variability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-throughput interconnect wave-pipelining for global communication in FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Configurable decoders with application in fast partial reconfiguration of FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2: Computing with Reconfigurable Technology",
+   "chairs": [
+    "Mike Wirthlin {Michael J. Wirthlin Dblpfcxich}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "When FPGAs are better at floating-point than microprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient FPGA implementation of qr decomposition using a systolic array architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An integrated debugging environment for FPGA computing platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CHiMPS: a high-level compilation flow for hybrid CPU-FPGA architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Retrieving 3-d information with FPGA-based stream processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication bottleneck in hardware-software partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A type system for static typing of a domain-specific language",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 3: Applications and Implementations",
+   "chairs": [
+    "Mike Hutton {Mike Hutton Dblphxmhutton}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPGA based multiple-channel vibration analyzer for industrial applications with reconfigurable post-processing capabilities for automatic failure detection on machinery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA implementation of a novel algorithm for on-line bar breakage detection on induction motors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementing high-speed string matching hardware for network intrusion detection systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fpga-based data acquisition system for a positron emission tomography (PET) scanner",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A pipelined binary tree as a case study on designing efficient circuits for an FPGA in a bram aware design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From the bitstream to the netlist",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flexible FPGA-based parallel architecture for identification of repetitive sequences in interleaved pulse trains",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpjdxgded": "93/6343",
+  "Dblpextarekaelghazawi": "e/TarekAElGhazawi",
+  "Dblpcexbgbd": "24/1613",
+  "Dblpegxfcej": "46/5249",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpdhxbcde": "37/1234",
+  "Dblpwxjohnwawrzynek": "w/JohnWawrzynek",
+  "Dblpdbxdfd": "31/353",
+  "Dblpigxeadg": "86/4036",
+  "Dblpdgxgccc": "36/6222",
+  "Dblpibxfbcd": "81/5123",
+  "Dblpdexcgdf": "34/2635",
+  "Dblpjixbeii": "98/1488",
+  "Dblpfexbacj": "54/1029",
+  "Dblpihxbdgg": "87/1366",
+  "Dblpbxkiabazargan": "b/KiaBazargan",
+  "Dblpfcxich": "52/827",
+  "Dblphxmhutton": "h/MHutton"
+ }
+}

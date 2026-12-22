@@ -1,0 +1,46 @@
+# ISFPGA 2007
+# source: https://dblp.org/db/conf/fpga/fpga2007.html (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# taken from the programme or shown in the atlas of the workshop: High-level languages: the future or a passing fad?
+# taken from the programme or shown in the atlas of the workshop: Integrating FPGAs in high-performance computing: introduction
+# programme: https://www.isfpga.org/past/fpga2007/program.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 24 papers of the proceedings placed in their sessions, 4 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   Session chairs: Crossref records of the proceedings (https://doi.org/10.1145/1216919).
+@session Pre-Conference Workshop on Grand Challenges in FPGA Research, W1: High-level CAD and Architecture | 
+@talk Grand Challenges in FPGA Research: High-level CAD and Architecture | Jason Cong {Jason Cong Dblpcxjasoncong} [speaker]; Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer} [speaker]; Grant Martin {Grant Martin Dblpedxchbb} [speaker]
+@session Pre-Conference Workshop on Grand Challenges in FPGA Research, W2: Low-level CAD and Architecture | 
+@talk Grand Challenges in FPGA Research: Low-level CAD and Architecture | Vaughn Betz {Vaughn Betz Dblphgxbfda} [speaker]; Steve Trimberger {Steven Trimberger Dblpjixbeii} [speaker]; Jonathan Rose {Jonathan Rose Dblprxjonathanrose} [speaker]; André DeHon {André DeHon Dblpdxadehon} [speaker]
+@session Session 1: Architecture And Technology | Trevor Bauer {Trevor Bauer Dblpbfixicdh}
+A routing fabric for monolithically stacked 3D-FPGA | Mingjie Lin {Mingjie Lin Dblpjcxdcca}; Abbas El Gamal {Abbas El Gamal Dblpgxabbaselgamal}
+Design of a logic element for implementing an asynchronous FPGA | Scott C. Smith {Scott C. Smith Dblpgdxdgga}
+Designing efficient input interconnect blocks for LUT clusters using counting and entropy | Wenyi Feng {Wenyi Feng Dblpdjxcicg}; Sinan Kaptanoglu {Sinan Kaptanoglu Dblpbjxdahe}
+A synthesizable datapath-oriented embedded FPGA fabric | Steven J. E. Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}; Chun Hok Ho {Chun Hok Ho Dblphxchunhokho}; Philip Heng Wai Leong {Philip Heng Wai Leong Dblpfexccc}; Wayne Luk {Wayne Luk Dblplxwayneluk}; Bradley R. Quinton {Bradley R. Quinton Dblpijxgjej}
+@session Session 2: Implementation and Emulation | Satnam Singh {Satnam Singh Dblpdbxdfd}
+A versatile, low latency HyperTransport core | David Slogsnat {David Slogsnat Dblpifxgeaj}; Alexander Giese {Alexander Giese Dblpeaxgeja}; Ulrich Brüning {Ulrich Brüning Dblpfjxdcf}
+An FPGA-based Pentium in a complete desktop system | Shih-Lien Lu {Shih-Lien Lu Dblpdfxfcjc}; Peter Yiannacouras {Peter Yiannacouras Dblpgbxdifc}; Rolf Kassa {Rolf Kassa Dblpfhxejib}; Michael Konow {Michael Konow Dblpbbxfde}; Taeweon Suh {Taeweon Suh Dblpgdxghh}
+A 1000-word vocabulary, speaker-independent, continuous live-mode speech recognizer implemented in a single FPGA | Edward C. Lin {Edward C. Lin Dblpfbxdehi}; Kai Yu {Kai Yu Dblpbjhxbdcc}; Rob A. Rutenbar {Rob A. Rutenbar Dblprxrobarutenbar}; Tsuhan Chen {Tsuhan Chen Dblpcxtsuhanchen}
+@session Session 3: CAD | Vaughn Betz {Vaughn Betz Dblphgxbfda}
+Variation-aware routing for FPGAs | Satish Sivaswamy {Satish Sivaswamy Dblpigxfdbg}; Kia Bazargan {Kia Bazargan Dblpbxkiabazargan}
+Stochastic physical synthesis for FPGAs with pre-routing interconnect uncertainty and process variation | Yan Lin {Yan Lin Dblpchxfigyb}; Lei He {Lei He Dblphfxfghdyb}
+Post-route LUT output polarity selection for timing optimization | Kai Zhu {Kai Zhu Dblphfxeahiyb}
+@session Session 4: FPGA-based Computing | Katherine Compton {Katherine Compton Dblpagxcdib}
+Synthesis of an application-specific soft multiprocessor system | Jason Cong {Jason Cong Dblpcxjasoncong}; Guoling Han {Guoling Han Dblpgdxdjib}; Wei Jiang {Wei Jiang Dblpcbxdidjydf}
+FPGA-friendly code compression for horizontal microcoded custom IPs | Bita Gorjiara {Bita Gorjiara Dblpgxbitagorjiara}; Daniel Gajski {Daniel Gajski Dblpgxdanieldgajski}
+A practical FPGA-based framework for novel CMP research | Sewook Wee {Sewook Wee Dblpahxffad}; Jared Casper {Jared Casper Dblpcdxgfcj}; Njuguna Njoroge {Njuguna Njoroge Dblpeixcefc}; Yuriy Teslyar {Yuriy Teslyar Dblpafxggeh}; Daxia Ge {Daxia Ge Dblphfxcgdh}; Christos Kozyrakis {Christos Kozyrakis Dblpkxchristoforosekozyrakis}; Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}
+@session Evening Panel | 
+@panel High-Level Languages for FPGAs: The Future, or a Passing Fad? | Michael Wirthlin {Michael J. Wirthlin Dblpfcxich} [organizer]; Misha Burich {Misha Burich Dblpbexcehe} [panelist]; Andrew Guyler {Andrew Guyler Dblpeixfacj} [panelist]; Brian von Herzen {Brian Von Herzen Dblpiixccde} [panelist]; Maya Gokhale {Maya B. Gokhale Dblphfxchd} [panelist]; Glenn Steiner [panelist]
+@session Session 5: Integrating FPGAs in High-Performance Computing (Invited Session) | Paul Chow {Paul Chow Dblpcxpaulchow}; Mike Hutton {Mike Hutton Dblphxmhutton}
+@invited High-Performance Computing Business Overview and Perspective | Dan Gibbons
+@invited Integrating FPGAs in high-performance computing: the architecture and implementation perspective | Nathan Woods {Nathan Woods Dblpeixbfhd}
+@invited Integrating FPGAs in high-performance computing: programming models for parallel systems -- the programmer's perspective | Satnam Singh {Satnam Singh Dblpdbxdfd}
+@session Session 6: CAD and Architecture | Steve Trimberger {Steven Trimberger Dblpjixbeii}
+Improved SAT-based Boolean matching using implicants for LUT-based FPGAs | Jason Cong {Jason Cong Dblpcxjasoncong}; Kirill Minkovich {Kirill Minkovich Dblpchxfgg}
+Power-aware FPGA logic synthesis using binary decision diagrams | Kevin Oo Tinmaung {Kevin Oo Tinmaung Dblpfbxgecg}; David Howland {David Howland Dblpffxgci}; Russell Tessier {Russell Tessier Dblpcdxcdfd}
+GlitchLess: an active glitch minimization technique for FPGAs | Julien Lamoureux {Julien Lamoureux Dblpjixbgae}; Guy G. Lemieux {Guy G. Lemieux Dblpjdxgded}; Steven J. E. Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}
+@session Session 7: Variation & Yield | Kia Bazargan {Kia Bazargan Dblpbxkiabazargan}
+Performance and yield enhancement of FPGAs with within-die variation using multiple configurations | Yohei Matsumoto {Yohei Matsumoto Dblpbgxceec}; Masakazu Hioki {Masakazu Hioki Dblpdjxebgg}; Takashi Kawanami {Takashi Kawanami Dblpcaxbjja}; Toshiyuki Tsutsumi {Toshiyuki Tsutsumi Dblpffxbich}; Tadashi Nakagawa {Tadashi Nakagawa Dblpdjxbhcc}; Toshihiro Sekigawa {Toshihiro Sekigawa Dblpgixfhbi}; Hanpei Koike {Hanpei Koike Dblpehxehci}
+Parametric yield in FPGAs due to within-die delay variations: a quantitative analysis | N. Pete Sedcole {N. Pete Sedcole Dblpjaxbbhi}; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}
+Efficient hardware checkpointing: concepts, overhead analysis, and implementation | Dirk Koch {Dirk Koch Dblpgaxfjjd}; Christian Haubelt {Christian Haubelt Dblpdhxgifj}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+@session Session 8: Security | Tom Kean {Tom Kean Dblpdbxfabb}
+The shunt: an FPGA-based accelerator for network intrusion prevention | Nicholas Weaver {Nicholas Weaver Dblpfdxcjdh}; Vern Paxson {Vern Paxson Dblppxvernpaxson}; José M. González {José M. González Dblpegxdagg}
+Attacking elliptic curve cryptosystems with special-purpose hardware | Tim Güneysu {Tim Güneysu Dblpfaxgdah}; Christof Paar {Christof Paar Dblppxchristofpaar}; Jan Pelzl {Jan Pelzl Dblpdexbjic}
+CReconfigurable finite field instruction set architecture | Nathan Jachimiec {Nathan Jachimiec Dblpjxnathanjachimiec}; Fernando Martinez-Vallina {Fernando Martinez-Vallina Dblpbcgxdefb}; Jafar Saniie {Jafar Saniie Dblpgfxbjdb}

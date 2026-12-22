@@ -1,0 +1,15 @@
+# One row per programme item of Spatial ML. Read by tools/import_items.py.
+year	kind	title	people	source
+2024	session	Organizers		https://sites.google.com/view/isfpga24-spatialml/schedule
+2024	talk	Organizing committee	George Constantinides [organizer]#38/1966;Christos-Savvas Bouganis [organizer]#74/5762;Andrew Boutros [organizer]#175/4732	https://sites.google.com/view/isfpga24-spatialml/schedule
+2024	session	Talks		https://sites.google.com/view/isfpga24-spatialml/schedule
+2024	keynote	The Architecture and Programming Model for the Groq TSP/LPU	Satnam Singh#31/353	https://sites.google.com/view/isfpga24-spatialml/schedule
+2024	keynote	AIR - Spatial Programming for Ryzen AI and Beyond	Samuel Bayliss#02/9299	https://sites.google.com/view/isfpga24-spatialml/schedule
+2024	talk	Representation Learning for Computation Graphs	Zhiru Zhang#81/4227	https://sites.google.com/view/isfpga24-spatialml/schedule
+2024	talk	Is it possible to build a multi-FPGA LLM?	Paul Chow#c/PaulChow	https://sites.google.com/view/isfpga24-spatialml/schedule
+2024	talk	Dynamic DNNs and Runtime Resource Adaptation for Efficient On-Device Inference	Lei Xun#268/1650	https://sites.google.com/view/isfpga24-spatialml/schedule
+2024	talk	FPGA Architecture for Deep Learning	Vaughn Betz#76/1530	https://sites.google.com/view/isfpga24-spatialml/schedule
+2024	talk	Robust GNN-based Representation Learning for HLS	Atefeh Sohrabizadeh#259/3786	https://sites.google.com/view/isfpga24-spatialml/schedule
+2024	talk	FPGAConvNet: Automated Design of Convolutional Neural Network Accelerators for FPGAs	Alex Montgomerie#258/0281	https://sites.google.com/view/isfpga24-spatialml/schedule
+2024	session	Panel		https://sites.google.com/view/isfpga24-spatialml/schedule
+2024	panel	Opportunities & Challenges for Working Across Abstraction Layers for DL	Jason Anderson [panelist]#46/4753;Jason Cong [panelist]#c/JasonCong;Stephen Neuendorffer [panelist]#87/1366;Theo Drane [panelist]#23/10954;Wayne Luk [panelist]#l/WayneLuk	https://sites.google.com/view/isfpga24-spatialml/schedule

@@ -1,0 +1,312 @@
+{
+ "year": 2022,
+ "source": "https://www.isfpga.org/past/fpga2022/program/",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Architecture and CAD",
+   "chairs": [
+    "Dana How {Dana How Dblpbhfxgcae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "RapidStream: Parallel Physical Implementation of FPGA HLS Designs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How to Shrink My FPGAs - Optimizing Tile Interfaces and the Configuration Logic in FABulous FPGA Fabrics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revisiting PathFinder Routing Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-input Serial Adders for FPGA-like Computational Fabric",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Agile DNN Accelerator Design Using Incremental Synthesis on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Guy Lemieux {Guy G. Lemieux Dblpjdxgded}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Logic Scaling Options for the Next 10 Years: From FinFet to CFET, from Dual Damascene to Semi Damascene",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "High-Level Tools and Abstractions",
+   "chairs": [
+    "Eriko Nurvitadhi {Eriko Nurvitadhi Dblpedxdaec}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High-Performance Sparse Linear Algebra on HBM-Equipped FPGAs Using HLS: A Case Study on SpMV",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sextans: A Streaming Accelerator for General-Purpose Sparse-Matrix Dense-Matrix Multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HeteroFlow: An Accelerator Programming Model with Decoupled Data Placement for Software-Defined FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding and Finessing Static Islands in Dynamically Scheduled Circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning",
+   "chairs": [
+    "Caiwen Ding {Caiwen Ding Dblpbhfxceij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Logic Shrinkage: Learned FPGA Netlist Sparsity for Efficient Neural Network Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "N3H-Core: Neuron-designed Neural Network Accelerator via FPGA-based Heterogeneous Computing Cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HP-GNN: Generating High Throughput GNN Training Implementation on CPU-FPGA Heterogeneous Platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FILM-QNN: Efficient FPGA Acceleration of Deep Neural Networks with Intra-Layer, Mixed-Precision Quantization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An FPGA-based RNN-T Inference Accelerator with PIM-HBM",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Jason Cong {Jason Cong Dblpcxjasoncong}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Virtuous Cycles of Determinism: Programming Groq's Tensor Streaming Processor",
+     "authors": [
+      "Satnam Singh {Satnam Singh Dblpdbxdfd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Satwant Singh {Satwant Singh Dblpgfxeacg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "REMOT: A Hardware-Software Architecture for Attention-Guided Multi-Object Tracking with Dynamic Vision Sensors on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Constraint-Based Causal Discovery by Shifting Speed Bottleneck",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Co-Design for Energy Efficient and Fast Genomic Search: Interleaved Bloom Filter on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating SSSP for Power-Law Graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1",
+   "chairs": [
+    "Lana Josipović {Lana Josipovic Dblpcaaxcheg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A High Throughput Multi-bit-width 3D Systolic Accelerator for NAS Optimized Deep Neural Networks on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated Accelerator Optimization Aided by Graph Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient FPGA-based ECDSA Verification Engine For Permissioned Blockchains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "End-to-End Acceleration of Homomorphic Encrypted CNN Inference on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA Accelerators for Robust Visual SLAM on Humanoid Robots",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware Acceleration of Nonparametric Belief Propagation for Efficient Robot Manipulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HMT: A Hardware-Centric Hybrid Bonsai Merkle Tree Algorithm for High-Performance Authentication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MathRAMs: Configurable Fused Compute-Memory Blocks for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesized Garbage Collection for FPGA Accelerators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2",
+   "chairs": [
+    "Stefan Nikolić {Stefan Nikolic Dblpbfcxfgih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DecGNN: A Framework for Mapping Decoupled GNN Models onto CPU-FPGA Heterogeneous Platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-based Trainable Autoencoder for Communication Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Highly Scalable Runtime Countermeasure Against Microprobing Attacks on Die-to-Die Interconnections in System-in-Package",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HiPR: Fast, Incremental Custom Partial Reconfiguration for HLS Developers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MAQO: A Scalable Many-Core Annealer for Quadratic Optimization on a Stratix 10 FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Integrity Checking Framework for AXI Protocol in Multi-tenant FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SPA-GCN: Efficient and Flexible GCN Accelerator with Application for Graph Similarity Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ultra Low-Complexity Implementation of Binary Ring-LWE based Post-Quantum Cryptography on FPGA Platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Yosys+Odin-II: The Odin-II Partial Mapper with Yosys Coarse-grained Netlists in VTR",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Open-Source Source-to-Source Transformation for High-Level Synthesis",
+     "authors": [
+      "Jason Cong {Jason Cong Dblpcxjasoncong} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Introduction to Vitis AI development Tools Flow",
+     "authors": [
+      "Parimal Patel {Parimal Patel Dblpdfxfbjh} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Nios V: RISC-V Based Processors for Intel FPGAs",
+     "authors": [
+      "Shreya Mehrotra {Shreya Mehrotra Dblpecgxfeeb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Introduction to oneAPI with Intel FPGAs",
+     "authors": [
+      "Ogheneuriri Oderhohwo {Ogheneuriri Oderhohwo Dblpcfcxfeag} [organizer]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbhfxgcae": "175/6204",
+  "Dblpjdxgded": "93/6343",
+  "Dblpedxdaec": "43/3042",
+  "Dblpbhfxceij": "175/2489",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpdbxdfd": "31/353",
+  "Dblpgfxeacg": "65/4026",
+  "Dblpcaaxcheg": "200/2746",
+  "Dblpbfcxfgih": "152/5687",
+  "Dblpdfxfbjh": "35/5197",
+  "Dblpecgxfeeb": "426/5441",
+  "Dblpcfcxfeag": "252/5406"
+ }
+}

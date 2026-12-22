@@ -1,0 +1,36 @@
+# ISFPGA 1997
+# source: https://dblp.org/db/conf/fpga/fpga1997.html (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://cecs.uci.edu/~papers/compendium94-03/papers/1997/fpga97/htmfiles/sun_sgi/frames/fpgatoc.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 23 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session FPGA Architectures | Rob A. Rutenbar {Rob A. Rutenbar Dblprxrobarutenbar}
+Architecture Issues and Solutions for a High-Capacity FPGA | Steven Trimberger {Steven Trimberger Dblpjixbeii}; Khue Duong {Khue Duong Dblpjcxdigb}; Bob Conn {Bob Conn Dblpidxfcad}
+Memory-to-Memory Connection Structures in FPGAs with Embedded Memory Arrays | Steven J. E. Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}; Zvonko G. Vranesic {Zvonko G. Vranesic Dblpvxzvonkogvranesic}
+Laser Correcting Defects to Create Transparent Routing for Large Area FPGA's | Glenn H. Chapman {Glenn H. Chapman Dblpeaxfaea}; Benoit Dufort {Benoit Dufort Dblpggxdfch}
+@session FPGA Partitioning and Synthesis | Richard Rudell {Richard Rudell Dblpfixcgga}
+I/O and Performance Tradeoffs with the FunctionBus During Multi-FPGA Partitioning | Frank Vahid {Frank Vahid Dblpvxfrankvahid}
+Partially-Dependent Functional Decomposition with Applications in FPGA Synthesis and Mapping | Jason Cong {Jason Cong Dblpcxjasoncong}; Yean-Yow Hwang {Yean-Yow Hwang Dblpeaxdaij}
+General Modeling and Technology-Mapping Technique for LUT-Based FPGAs | Amit Chowdhary {Amit Chowdhary Dblpgbxfehf}; John P. Hayes {John P. Hayes Dblpjcxcgci}
+@session Rapid Prototyping and Emulation | Carl Ebeling {Carl Ebeling Dblpexcarlebeling}
+The Transmogrifier-2: A 1 Million Gate Rapid Prototyping System | David M. Lewis {David M. Lewis Dblpfhxbbbd}; David R. Galloway {David R. Galloway Dblphixddji}; Marcus van Ierssel {Marcus van Ierssel Dblpdbxbccd}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}; Paul Chow {Paul Chow Dblpcxpaulchow}
+Signal Processing at 250 MHz Using High-Performance FPGA's | Brian Von Herzen {Brian Von Herzen Dblpiixccde}
+Module Generation of Complex Macros for Logic-Emulation Applications | Wen-Jong Fang {Wen-Jong Fang Dblpjixbcfa}; Allen C.-H. Wu {Allen C.-H. Wu Dblpafxfjae}; Duan-Ping Chen {Duan-Ping Chen Dblpgcxgdbf}
+@session Reconfigurable Computing | Jonathan Rose {Jonathan Rose Dblprxjonathanrose}
+Wormhole Run-Time Reconfiguration | Ray Bittner {Ray Bittner Dblpbdxbjhc}; Peter M. Athanas {Peter Athanas Dblpaxpeterathanas}
+Improving Functional Density Through Run-Time Constant Propagation | Michael J. Wirthlin {Michael J. Wirthlin Dblpfcxich}; Brad L. Hutchings {Brad L. Hutchings Dblphxbradlhutchings}
+YARDS: FPGA/MPU Hybrid Architecture for Telecommunication Data Processing | Akihiro Tsutsui {Akihiro Tsutsui Dblpfgxgjab}; Toshiaki Miyazaki {Toshiaki Miyazaki Dblpeixdgg}
+@session Evening Panel | 
+@panel Is Reconfigurable Computing Commercially Viable (panel)? | Herman Schmit {Herman Schmit Dblpsxhermanschmit}
+@session FPGA Floorplanning and Routing | Dwight Hill {Dwight D. Hill Dblpbfxhdf}
+Synthesis and Floorplanning for Large Hierarchical FPGAs | Helena Krupnova {Helena Krupnova Dblpacxgije}; Christian Rabedaoro {Christian Rabedaoro Dblpecxdda}; Gabriele Saucier {Gabriele Saucier Dblphaxfjab}
+Performance Driven Floorplanning for FPGA Based Designs | Jianzhong Shi {Jianzhong Shi Dblpbixiig}; Dinesh Bhatia {Dinesh Bhatia Dblpadxeddd}
+FPGA Routing and Routability Estimation via Boolean Satisfiability | R. Glenn Wood {R. Glenn Wood Dblpjjxfbdc}; Rob A. Rutenbar {Rob A. Rutenbar Dblprxrobarutenbar}
+@session Challenges for One Million-Gate FPGAs and Beyond | Jason Cong {Jason Cong Dblpcxjasoncong}
+Architectural and Physical Design Challenges for One-Million Gate FPGAs and Beyond | Jonathan Rose {Jonathan Rose Dblprxjonathanrose}; Dwight D. Hill {Dwight D. Hill Dblpbfxhdf}
+Challenges in CAD for the One Million Gate FPGA | Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}
+@session Studies of New FPGA Architectures | Steve Trimberger {Steven Trimberger Dblpjixbeii}
+A CMOS Continuous-Time Field Programmable Analog Array | C. A. Looby {C. A. Looby Dblpbcxcegd}; Colin Lyden {Colin Lyden Dblpahxjai}
+Buffer Minimization and Time-Multiplexed I/O on Dynamically Reconfigurable FPGAs | Douglas Chang {Douglas Chang Dblphdxdifj}; Malgorzata Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}
+Generation of Synthetic Sequential Benchmark Circuits | Michael D. Hutton {Mike Hutton Dblphxmhutton}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}; Derek G. Corneil {Derek G. Corneil Dblpegxgdga}
+@session Novel Design and Applications | Pak K. Chan {Pak K. Chan Dblpdgxcdfe}
+Synchronous Up/Down Binary Counter for LUT FPGAs with Counting Frequency Independent of Counter Size | Alexandre F. Tenca {Alexandre F. Tenca Dblptxalexandreftenca}; Milos D. Ercegovac {Milos D. Ercegovac Dblpexmdercegovac}
+A FPGA-Based Implementation of a Fault-Tolerant Neural Architecture for Photon Identification | Monica Alderighi {Monica Alderighi Dblpbaxgghc}; E. L. Gummati {E. L. Gummati Dblpeixcibf}; Vincenzo Piuri {Vincenzo Piuri Dblpgcxfhh}; Giacomo R. Sechi {Giacomo R. Sechi Dblpfdxcfeg}

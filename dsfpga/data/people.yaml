@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:abhishek-kumar-jain-dblpbdcxibad, dblp: "132/8103"}
+  - {id: name:aman-arora-dblphfxjbcyb, dblp: "75/912-1"}
+  - {id: name:andrea-guerrieri-dblpbjdxeedc, dblp: "193/4432"}
+  - {id: name:andrew-putnam-dblpifxficc, dblp: "85/5822"}
+  - {id: name:andrew-schmidt-dblphfxghjf, dblp: "75/6795"}
+  - {id: name:ben-hawks-dblpchexdahg, dblp: "274/3076"}
+  - {id: name:chris-lavin-dblpgjxjade, dblp: "69/9034"}
+  - {id: name:cong-hao-dblpbcjxcafj, dblp: "129/2059"}
+  - {id: name:duc-hoang-dblpbgjxdaaf, dblp: "169/3005"}
+  - {id: name:gabriel-weisz-dblpdexbajch, dblp: "34/10927"}
+  - {id: name:hossein-omidian-dblpbebxjcia, dblp: "141/9280"}
+  - {id: name:james-hoe-dblpddxdjga, dblp: "33/3960"}
+  - {id: name:jan-gray-dblpbdbxeiga, dblp: "131/4860"}
+  - {id: name:john-lockwood-dblpdbxbhbe, dblp: "31/1714"}
+  - {id: name:lana-josipovic-dblpcaaxcheg, dblp: "200/2746"}
+  - {id: name:miaoxiang-yu-dblpddjxijif, dblp: "339/8985"}
+  - {id: name:nhan-tran-dblpfexfjef, dblp: "54/5945"}
+  - {id: name:nick-brown-dblpbcdxgbbhyc, dblp: "123/6117-2"}
+  - {id: name:philip-leong-dblpfexccc, dblp: "54/222"}
+  - {id: name:ryan-kastner-dblpbfxdcdb, dblp: "15/3231"}
+  - {id: name:srini-srinivasan-dblpahxdbbe, dblp: "07/3114"}
+  - {id: name:srinivasan-venkatramanan-dblpcjxhigf, dblp: "29/7865"}
+  - {id: name:suhaib-fahmy-dblpidxcgga, dblp: "83/2660"}
+  - {id: name:suhail-basalama-dblpcidxgjae, dblp: "283/6904"}
+  - {id: name:tao-wei-dblpgexfajjyb, dblp: "64/5099-1"}
+  - {id: name:tinish-bhattacharya-dblpcahxdjdf, dblp: "207/3935"}
+  - {id: name:tushar-garg-dblpjgxcgbh, dblp: "96/2617"}
+  - {id: name:xifan-tang-dblpbddxfjbe, dblp: "133/5914"}
+  - {id: name:yatish-turakhia-dblpbcjxhfhh, dblp: "129/7577"}
+  - {id: name:zhenyu-xu-dblphgxjdeyh, dblp: "76/934-7"}
+  - {id: name:zhiru-zhang-dblpibxecch, dblp: "81/4227"}

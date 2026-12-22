@@ -1,0 +1,38 @@
+# ISFPGA 2002
+# source: https://dblp.org/db/conf/fpga/fpga2002.html (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://www.isfpga.org/past/fpga2002/AdvProg.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 26 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Session 1: Interconnect Architecture | Steve Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}
+Interconnect enhancements for a high-speed PLD architecture | Michael D. Hutton {Mike Hutton Dblphxmhutton}; Vinson Chan {Vinson Chan Dblpjjxgdeg}; Peter Kazarian {Peter Kazarian Dblpdjxgjfh}; Victor Maruri {Victor Maruri Dblpcgxeaia}; Tony Ngai {Tony Ngai Dblpjbxbgjb}; Jim Park {Jim Park Dblpjgxfiba}; Rakesh H. Patel {Rakesh H. Patel Dblpaexeddi}; Bruce Pedersen {Bruce Pedersen Dblpeexdgad}; Jay Schleicher {Jay Schleicher Dblpbfxcdbe}; Sergey Y. Shumarayev {Sergey Y. Shumarayev Dblpecxfeeh}
+FPGA switch block layout and evaluation | Herman Schmit {Herman Schmit Dblpsxhermanschmit}; Vikas Chandra {Vikas Chandra Dblpfhxfbgd}
+Circuit design of routing switches | Guy G. Lemieux {Guy G. Lemieux Dblpjdxgded}; David M. Lewis {David M. Lewis Dblpfhxbbbd}
+@session Session 2: Arithmetic | Tom Kean {Tom Kean Dblpdbxfabb}
+A faster distributed arithmetic architecture for FPGAs | Radhika S. Grover {Radhika S. Grover Dblpcbxcbja}; Weijia Shang {Weijia Shang Dblpcjxgdfa}; Qiang Li {Qiang Li Dblphcxihc}
+Efficient architectures for implementing montgomery modular multiplication and RSA modular exponentiation on reconfigurable logic | Alan Daly {Alan Daly Dblpcdxdeig}; William P. Marnane {William P. Marnane Dblpmxwpliammarname}
+A flexible floating-point format for optimizing data-paths and operators in FPGA based DSPs | J. Dido {J. Dido Dblpfhxfccj}; N. Géraudie {N. Géraudie Dblpdadxfbce}; L. Loiseau {L. Loiseau Dblphbxbbff}; O. Payeur {O. Payeur Dblpijxdaad}; Yvon Savaria {Yvon Savaria Dblpsxyvonsavaria}; D. Poirier {D. Poirier Dblpedxfei}
+@session Session 3: Physical Design | Russ Tessier {Russell Tessier Dblpcdxcdfd}
+Efficient circuit clustering for area and power reduction in FPGAs | Amit Singh {Amit Singh Dblpdjxejiayb}; Malgorzata Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}
+Integrated retiming and placement for field programmable gate arrays | Deshanand P. Singh {Deshanand P. Singh Dblphexdcbf}; Stephen Dean Brown {Stephen Dean Brown Dblpbxstephendeanbrown}
+SPFD-based global rewiring | Jason Cong {Jason Cong Dblpcxjasoncong}; Yizhou Lin {Yizhou Lin Dblphgxfhid}; Wangning Long {Wangning Long Dblpcexggfb}
+EVE: a CAD tool for manual placement and pipelining assistance of FPGA circuits | William Chow {William Chow Dblpbhxdehj}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}
+@session Session 4: Cellular and Cryptographic Applications | Scott Hauck {Scott Hauck Dblphxscotthauck}
+Application of FPGA technology to accelerate the finite-difference time-domain (FDTD) method | Ryan N. Schneider {Ryan N. Schneider Dblpihxchie}; Laurence E. Turner {Laurence E. Turner Dblphixdhec}; Michal M. Okoniewski {Michal M. Okoniewski Dblpoxmichalmokoniewski}
+FPGA implementation of neighborhood-of-four cellular automata random number generators | Barry Shackleford {Barry Shackleford Dblpdjxcfce}; Motoo Tanaka {Motoo Tanaka Dblpjhxgbf}; Richard J. Carter {Richard J. Carter Dblpacxbbgg}; Greg Snider {Greg Snider Dblpefxdajc}
+Cryptographic rights management of FPGA intellectual property cores | Tom Kean {Tom Kean Dblpdbxfabb}
+@session Session 5: Synthesis, Verification and Test | Jason Cong {Jason Cong Dblpcxjasoncong}
+Constrained clock shifting for field programmable gate arrays | Deshanand P. Singh {Deshanand P. Singh Dblphexdcbf}; Stephen Dean Brown {Stephen Dean Brown Dblpbxstephendeanbrown}
+Timing verification of dynamically reconfigurable logic for the xilinx virtex FPGA series | Ian Robertson {Ian Robertson Dblphaxfbcc}; James Irvine {James Irvine Dblpchxbdhhyb}; Patrick Lysaght {Patrick Lysaght Dblpaaxeiad}; David Robinson {David Robinson Dblpbhxbdij}
+FPGA test time reduction through a novel interconnect testing scheme | Stuart McCracken {Stuart McCracken Dblpcexjfg}; Zeljko Zilic {Zeljko Zilic Dblphfxbfig}
+@session Session 6: Architecture Analysis and Automation | Vaughn Betz {Vaughn Betz Dblphgxbfda}
+On the sensitivity of FPGA architectural conclusions to experimental assumptions, tools, and techniques | Andy Yan {Andy Yan Dblpiaxgfji}; Rebecca Cheng {Rebecca Cheng Dblpbjxfc}; Steven J. E. Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}
+Dynamic power consumption in Virtex[tm]-II FPGA family | Li Shang {Li Shang Dblpdcxeejc}; Alireza Kaviani {Alireza Kaviani Dblpchxeeag}; Kusuma Bathala {Kusuma Bathala Dblpgcxghjh}
+Automatic layout of domain-specific reconfigurable subsystems for system-on-a-chip | Shawn Phillips {Shawn Phillips Dblpfixbbgg}; Scott Hauck {Scott Hauck Dblphxscotthauck}
+@session Session 7: Software for Reconfigurable Systems | Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}
+Performance-constrained pipelining of software loops onto reconfigurable hardware | Greg Snider {Greg Snider Dblpefxdajc}
+Configuration prefetching techniques for partial reconfigurable coprocessor with relocation and defragmentation | Zhiyuan Li {Zhiyuan Li Dblpdjxhhiayi}; Scott Hauck {Scott Hauck Dblphxscotthauck}
+Analysis of quasi-static scheduling techniques in a virtualized reconfigurable machine | Yury Markovsky {Yury Markovsky Dblpbhxcagf}; Eylon Caspi {Eylon Caspi Dblpcgxhabe}; Randy Huang {Randy Huang Dblpbhxgdjf}; Joseph Yeh {Joseph Yeh Dblpggxbhhb}; Michael Chu {Michael Chu Dblphgxegcc}; John Wawrzynek {John Wawrzynek Dblpwxjohnwawrzynek}; André DeHon {André DeHon Dblpdxadehon}
+Incremental reconfiguration of multi-FPGA systems | K. K. Lee {K. K. Lee Dblpfbxifg}; D. F. Wong {D. F. Wong Dblpwxmartindfwong}
+@session Session 8: Innovative Applications | Ray Andraka {Ray Andraka Dblpedxeea}
+Parallel-beam backprojection: an FPGA implementation optimized for medical imaging | Srdjan Coric {Srdjan Coric Dblpfbxbeag}; Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}; Eric L. Miller {Eric L. Miller Dblpdaxdcaj}; Marc Trepanier {Marc Trepanier Dblpdexbfgf}
+A dynamically reconfigurable adaptive viterbi decoder | Sriram Swaminathan {Sriram Swaminathan Dblpaaxcfdf}; Russell Tessier {Russell Tessier Dblpcdxcdfd}; Dennis Goeckel {Dennis Goeckel Dblphhxjba}; Wayne P. Burleson {Wayne P. Burleson Dblpbxwaynepburleson}
+Data reorganization engines for the next generation of system-on-a-chip FPGAs | Pedro C. Diniz {Pedro C. Diniz Dblpdxpedrocdiniz}; Joonseok Park {Joonseok Park Dblpggxhaed}

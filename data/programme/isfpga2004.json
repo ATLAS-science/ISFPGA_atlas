@@ -1,0 +1,213 @@
+{
+ "year": 2004,
+ "source": "https://www.isfpga.org/past/fpga2005/www2004_program1.htm",
+ "read": "2026-12-22",
+ "note": "Session chairs: Crossref records of the proceedings (https://doi.org/10.1145/968280).",
+ "sessions": [
+  {
+   "title": "Session 1: FPGA Architectures",
+   "chairs": [
+    "Steve Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The SFRA: a corner-turn FPGA architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploration of pipelined FPGA interconnect structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of low-leakage design techniques for field programmable gate arrays",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: FPGA Power Minimization",
+   "chairs": [
+    "John Wawrzynek {John Wawrzynek Dblpwxjohnwawrzynek}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Active leakage power optimization for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-power FPGA using pre-defined dual-Vdd/dual-Vt fabrics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing leakage energy in FPGAs using region-constrained placement",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Applications I",
+   "chairs": [
+    "John Lockwood {John W. Lockwood Dblpdbxbhbe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A high performance 32-bit ALU for programmable logic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An embedded true random number generator for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Making visible the thermal behaviour of embedded microprocessors on FPGAs: a progress report",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Tools",
+   "chairs": [
+    "Satwant Singh {Satwant Singh Dblpgfxeacg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A synthesis oriented omniscient manual editor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incremental physical resynthesis for timing optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-power technology mapping for FPGA architectures with dual supply voltages",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "What is the right model for programming and using modern FPGAs?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Novel Devices and Approaches to Programmable Devices",
+   "chairs": [
+    "Michael Butts {Michael Butts Dblpdgxgccc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Nanowire-based sublithographic programmable logic arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Highly pipelined asynchronous FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A magnetoelectronic macrocell employing reconfigurable threshold logic",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Reconfigurable Computing: Analysis and Trends",
+   "chairs": [
+    "Tom Kean {Tom Kean Dblpdbxfabb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Flexibility measurement of domain-specific reconfigurable hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A quantitative analysis of the speedup factors of FPGAs over processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGAs vs. CPUs: trends in peak floating-point performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Reconfigurable Computing: Architectures and Applications",
+   "chairs": [
+    "Michael Wirthlin {Michael J. Wirthlin Dblpfcxich}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using reconfigurability to achieve real-time profiling for hardware/software codesign",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A reconfigurable unit for a clustered programmable-reconfigurable processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Application-specific instruction generation for configurable processor architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Applications II",
+   "chairs": [
+    "Herman Schmit {Herman Schmit Dblpsxhermanschmit}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An FPGA implementation of the two-dimensional finite-difference time-domain (FDTD) algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time and area efficient pattern matching on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A compiled accelerator for biological cell signaling simulations",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpwxstevenjewilton": "w/StevenJEWilton",
+  "Dblpwxjohnwawrzynek": "w/JohnWawrzynek",
+  "Dblpdbxbhbe": "31/1714",
+  "Dblpgfxeacg": "65/4026",
+  "Dblpdgxgccc": "36/6222",
+  "Dblpdbxfabb": "31/5011",
+  "Dblpfcxich": "52/827",
+  "Dblpsxhermanschmit": "s/HermanSchmit"
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "year": 1996,
+ "source": "https://cecs.uci.edu/~papers/compendium94-03/papers/1996/fpga96/htmfiles/sun_sgi/frames/fpgatoc.htm",
+ "read": "2026-12-22",
+ "note": "The speakers of the invited talks are not named.",
+ "sessions": [
+  {
+   "title": "Novel FPGA Architectures",
+   "chairs": [
+    "Jonathan Rose {Jonathan Rose Dblprxjonathanrose}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hybrid FPGA Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Plasma: An FPGA for Million Gate Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flexible FPGA Architecture Realized of General Purpose SOG",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Logic Module Design",
+   "chairs": [
+    "Richard Rudell {Richard Rudell Dblpfixcgga}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using BDDs to Design ULMs for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Universal Logic Modules for Series-Parallel Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combined Spectral Techniques for Boolean Matching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Issues",
+   "chairs": [
+    "Steve Trimberger {Steven Trimberger Dblpjixbeii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Wave Pipeline Effect on LUT-Based FPGA Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Area-Speed Tradeoffs for Hierarchical Field-Programmable Gate Arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Technology Mapping of Sequential Circuits for LUT-Based FPGAs for Performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Theoretical Issues in Routing Architectures",
+   "chairs": [
+    "Jason Cong {Jason Cong Dblpcxjasoncong}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Method for Generating Random Circuits and Its Application to Routability Measurement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Entropy, Counting, and Programmable Interconnect",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Universal Switch-Module Design for Symmetric-Array-Based FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "FPGAs vs. Gate Arrays and Processors: Who Will Win?",
+     "authors": [
+      "Jason Cong {Jason Cong Dblpcxjasoncong} [moderator]",
+      "Michael Ayukawa [panelist]",
+      "Bill Carter {William S. Carter Dblpdjxbfdb} [panelist]",
+      "Abbas El Gamal {Abbas El Gamal Dblpgxabbaselgamal} [panelist]",
+      "Mike Farmwald {Michael Farmwald Dblpchxffia} [panelist]",
+      "Jim Hively [panelist]",
+      "Gary Smith [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5A",
+   "chairs": [
+    "Paul Chow {Paul Chow Dblpcxpaulchow}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design and Implementation of a Field Programmable Analogue Array",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The EPAC Architecture: An Expert Cell Approach to Field Programmable Analog Devices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B: Testing",
+   "chairs": [
+    "Martine Schlag {Martine D. F. Schlag Dblpsxmartinedfschlag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Diagnosing Programmable Interconnect Systems for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of FPGA Resources for Built-In Self-Test of Programmable Logic Blocks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks: The Future of Fuse and SRAM FPGA Technologies",
+   "chairs": [
+    "Tim Southgate {Tim Southgate Dblpiaxffed}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Dwight Hill {Dwight D. Hill Dblpbfxhdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DPGA Utilization and Application",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequencing Run-Time Reconfigured Hardware with Software",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computing the Discrete Fourier Transform on FPGA Based Systolic Arrays",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Design Systems",
+   "chairs": [
+    "Pak K. Chan {Pak K. Chan Dblpdgxcdfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "RASP: A General Logic Synthesis System for SRAM-Based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Emerald: An Architecture-Driven Tool Compiler for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Structured Design Implementation: A Strategy for Implementing Regular Datapaths on FPGAs",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblprxjonathanrose": "r/JonathanRose",
+  "Dblpfixcgga": "58/2660",
+  "Dblpjixbeii": "98/1488",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpdjxbfdb": "39/1531",
+  "Dblpgxabbaselgamal": "g/AbbasElGamal",
+  "Dblpchxffia": "27/5580",
+  "Dblpcxpaulchow": "c/PaulChow",
+  "Dblpsxmartinedfschlag": "s/MartineDFSchlag",
+  "Dblpiaxffed": "80/5543",
+  "Dblpbfxhdf": "15/735",
+  "Dblpdgxcdfe": "36/2354"
+ }
+}

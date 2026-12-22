@@ -1,0 +1,4 @@
+# One row per edition of DS-FPGA. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2025	1	isfpga	March 1, 2025	Monterey, CA, USA	https://sites.google.com/view/domain-spec-fpga-2025/
+2	2026	2	isfpga	February 22, 2026	Seaside, CA, USA	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials

@@ -1,0 +1,465 @@
+{
+ "year": 2016,
+ "source": "https://www.isfpga.org/past/fpga2016/",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Designer and Tutorial Session D1: Hardware Features",
+   "chairs": [
+    "Lesley Shannon {Lesley Shannon Dblpecxbbej}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "HyperPipelining of High-Speed Interface Logic",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Spatial Debug & Debug Without Re-programming in FPGAs: On-Chip debugging in FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Designer and Tutorial Session D2: System Level Methodology",
+   "chairs": [
+    "Graham Schelle {Graham Schelle Dblpicxdfg}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "SDSoC: A Higher-level Programming Environment for Zynq SoC and Ultrascale+ MPSoC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FCUDA-SoC: Platform Integration for Field-Programmable SoC with the CUDA-to-FPGA Compiler",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Agile Co-Design for a Reconfigurable Datacenter",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Neural Networks and OpenCL",
+   "chairs": [
+    "Jason Anderson {Jason Helge Anderson Dblpegxehfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Throughput-Optimized OpenCL-based FPGA Accelerator for Large-Scale Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Going Deeper with Embedded FPGA Platform for Convolutional Neural Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Stochastic Computing to Reduce the Hardware Requirements for a Restricted Boltzmann Machine Classifier",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Platform-Oblivious Approach for Heterogeneous Computing: A Case Study with Monte Carlo-based Simulation for Medical Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Case for Work-stealing on FPGAs with OpenCL Atomics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Cooling and Clocking",
+   "chairs": [
+    "Peter Cheung {Peter Y. K. Cheung Dblpfexbacj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Physical Design of 3D FPGAs Embedded with Micro-channel-based Fluidic Cooling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stratix™ 10 High Performance Routable Clock Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boolean Satisfiability-Based Routing and Its Application to Xilinx UltraScale Clock Network",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Circuit Design, Graph Processing Applications",
+   "chairs": [
+    "Mike Hutton {Mike Hutton Dblphxmhutton}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPRESSO: Enabling Express Transistor-Level Exploration of FPGA Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards PVT-Tolerant Glitch-Free Operation in FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pitfalls and Tradeoffs in Simultaneous, On-Chip FPGA Delay Measurement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGP: Graph Processing Framework on FPGA A Case Study of Breadth-First Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GraphOps: A Dataflow Library for Graph Analytics Acceleration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Applications and System-level Tools",
+   "chairs": [
+    "Kyle Rupnow {Kyle Rupnow Dblpchxfbcc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High Performance Linkage Disequilibrium: FPGAs Hold the Key",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LMC: Automatic Resource-Aware Program-Optimized Memory Partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Memory Partitioning for Parallel Data Access via Data Reuse",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Banquet Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Intel Acquires Altera: How Will the World of FPGAs Be Affected?",
+     "authors": [
+      "Derek Chiou {Derek Chiou Dblpagxfcjf} [moderator]",
+      "Hemant Dhulla [panelist]",
+      "Alex Grbic [panelist]",
+      "Prabhat K. Gupta {Prabhat K. Gupta Dblpbffxhgdf} [panelist]",
+      "H. Peter Hofstee {H. Peter Hofstee Dblpghxbagh} [panelist]",
+      "Rick Merritt {Rick Merritt Dblpgfxdhcd} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Architecture and Tools",
+   "chairs": [
+    "Jonathan Rose {Jonathan Rose Dblprxjonathanrose}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PRFloor: An Automatic Floorplanner for Partially Reconfigurable FPGA Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Stratix™ 10 Highly Pipelined FPGA Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Case for Design-Specific Machine Learning in Timing Closure of FPGA Designs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Just In Time Assembly of Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CASK: Open-Source Custom Architectures for Sparse Kernels",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: System-Level Tools",
+   "chairs": [
+    "Mingjie Lin {Mingjie Lin Dblpjcxdcca}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GPU-Accelerated High-Level Synthesis for Bitwidth Optimization of FPGA Datapaths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resolve: Generation of High-Performance Sorting Architectures from High-Level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SEU Mitigation and Validation of the LEON3 Soft Processor Using Triple Modular Redundancy for Space Processing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: High-level Synthesis and Tools",
+   "chairs": [
+    "David Biancolin {David Biancolin Dblpbfixibjh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal Circuits for Streamed Linear Permutations Using RAM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High Level Synthesis of Complex Applications: An H.264 Video Decoder",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatically Optimizing the Latency, Area, and Accuracy of C Programs for High-Level Synthesis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Applications",
+   "chairs": [
+    "George Constantinides {George A. Constantinides Dblpdixbjgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reducing Memory Requirements for High-Performance and Numerically Stable Gaussian Elimination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FGPU: An SIMT-Architecture for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Study of Pointer-Chasing Performance on Shared-Memory Processor-FPGA Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Low DDR Bandwidth 100FPS 1080p Video 2D Discrete Wavelet Transform Implementation on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Scalable Heterogeneous Dataflow Architecture For Big Data Analytics Using FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Database Query Processing on OpenCL-based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Improved Global Stereo-Matching on FPGA for Real-Time Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ENFIRE: An Energy-efficient Fine-grained Spatio-temporal Reconfigurable Computing Fabric",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Floorplanning of Partially Reconfigurable Design on Heterogeneous FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Increasing the Utility of Self-Calibration Methods in High-Precision Time Measurement Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Knowledge is Power: Module-level Sensing for Runtime Optimisation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Machine-Learning driven Auto-Tuning of High-Level Synthesis for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Re-targeting Optimization Sequences from Scalar Processors to FPGAs in HLS compilers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A High-throughput Architecture for Lossless Decompression on FPGA Designed Using HLS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Activity Aware Placement Approach For 3D FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "an Extensible Heterogeneous Multi-FPGA Framework for Accelerating N-body Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An FPGA-Based Controller for a 77 GHz MEMS Tri-Mode Automotive Radar",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An FPGA-SOC Based Accelerating Solution for N-body Simulations in MOND",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated Verification Code Generation in HLS Using Software Execution Traces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DCPUF: Placement and Routing Constraint based Dynamically Configured Physical Unclonable Function on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating the Impact of Environmental Factors on Physically Unclonable Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic-Based Spin-Programmable Gate Array with Emerging MTJ Device Technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Testing FPGA Local Interconnects Based on Repeatable Configuration Modules",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A 1 GSa/s, Reconfigurable Soft-core FPGA ADC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Full-Capacity Local RoutingArchitecture for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ARAPrototyper: Enabling Rapid Prototyping and Evaluation for Accelerator-Rich Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Doubling FPGA Throughput via a Soft SerDes Architecture for Full-Bandwidth Serial Pipelining",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhanced TERO-PUF Implementations and Characterization on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA Power Estimation Using Automatic Feature Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HGum: Messaging Framework for Hardware Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-Swing Signaling for FPGA Power Reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic-Based Convolutional Networks with Reconfigurable Logic Fabric",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "t-QuadPlace: Timing Driven Quadratic Placement using Quadrisection Partitioning for FPGAs",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpecxbbej": "42/1149",
+  "Dblpicxdfg": "82/356",
+  "Dblpegxehfd": "46/4753",
+  "Dblpfexbacj": "54/1029",
+  "Dblphxmhutton": "h/MHutton",
+  "Dblpchxfbcc": "27/5122",
+  "Dblpagxfcjf": "06/5295",
+  "Dblpbffxhgdf": "155/7635",
+  "Dblpghxbagh": "67/1067",
+  "Dblpgfxdhcd": "65/3723",
+  "Dblprxjonathanrose": "r/JonathanRose",
+  "Dblpjcxdcca": "92/3220",
+  "Dblpbfixibjh": "158/8197",
+  "Dblpdixbjgg": "38/1966"
+ }
+}

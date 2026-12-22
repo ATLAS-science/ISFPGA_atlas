@@ -1,0 +1,17 @@
+# Spatial ML 2024 (1st Spatial ML), held with ISFPGA 2024
+# source: https://sites.google.com/view/isfpga24-spatialml/schedule (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | George Constantinides {George Constantinides Dblpdixbjgg} [organizer]; Christos-Savvas Bouganis {Christos-Savvas Bouganis Dblphexfhgc} [organizer]; Andrew Boutros {Andrew Boutros Dblpbhfxehdc} [organizer]
+@session Talks | 
+@keynote The Architecture and Programming Model for the Groq TSP/LPU | Satnam Singh {Satnam Singh Dblpdbxdfd}
+@keynote AIR - Spatial Programming for Ryzen AI and Beyond | Samuel Bayliss {Samuel Bayliss Dblpacxjcjj}
+@talk Representation Learning for Computation Graphs | Zhiru Zhang {Zhiru Zhang Dblpibxecch}
+@talk Is it possible to build a multi-FPGA LLM? | Paul Chow {Paul Chow Dblpcxpaulchow}
+@talk Dynamic DNNs and Runtime Resource Adaptation for Efficient On-Device Inference | Lei Xun {Lei Xun Dblpcgixbgfa}
+@talk FPGA Architecture for Deep Learning | Vaughn Betz {Vaughn Betz Dblphgxbfda}
+@talk Robust GNN-based Representation Learning for HLS | Atefeh Sohrabizadeh {Atefeh Sohrabizadeh Dblpcfjxdhig}
+@talk FPGAConvNet: Automated Design of Convolutional Neural Network Accelerators for FPGAs | Alex Montgomerie {Alex Montgomerie Dblpcfixacib}
+@session Panel | 
+@panel Opportunities & Challenges for Working Across Abstraction Layers for DL | Jason Anderson {Jason Anderson Dblpegxehfd} [panelist]; Jason Cong {Jason Cong Dblpcxjasoncong} [panelist]; Stephen Neuendorffer {Stephen Neuendorffer Dblpihxbdgg} [panelist]; Theo Drane {Theo Drane Dblpcdxbajfe} [panelist]; Wayne Luk {Wayne Luk Dblplxwayneluk} [panelist]

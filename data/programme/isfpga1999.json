@@ -1,0 +1,225 @@
+{
+ "year": 1999,
+ "source": "https://cecs.uci.edu/~papers/compendium94-03/papers/1999/fpga99/htmfiles/sun_sgi/frames/fpgatoc.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Commercial FPGA Architectures",
+   "chairs": [
+    "Jonathan Rose {Jonathan Rose Dblprxjonathanrose}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A New High Density and Very Low Cost Reprogrammable FPGA Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hybrid Product Term and LUT Based Architectures Using Embedded Memory Blocks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Innovative, Segmented High Performance FPGA Family with Variable-Grain-Architecture and Wide-Gating Functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Mapping, Packing and Floorplanning",
+   "chairs": [
+    "Margaret Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cut Ranking and Pruning: Enabling a General and Efficient FPGA Mapping Solution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Cluster-Based Logic Blocks and Timing-Driven Packing to Improve FPGA Speed and Density",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Methodology for Fast FPGA Floorplanning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "FPGA Architecture Studies",
+   "chairs": [
+    "Tim Southgate {Tim Southgate Dblpiaxffed}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPGA Routing Architecture: Segmentation and Buffering to Optimize Speed and Density",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balancing Interconnect and Computation in a Reconfiguable Computing Array (or, why you don't really want 100% LUT utilization)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Rapid Reconfiguration",
+   "chairs": [
+    "Michael Butts {Michael Butts Dblpdgxgccc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Configuration Cloning: Exploiting Regularity in Dynamic DSP Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Don't Care Discovery for FPGA Configuration Compression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computational Applications",
+   "chairs": [
+    "Brad Hutchings {Brad L. Hutchings Dblphxbradlhutchings}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A FPGA-Based Hardware Implementation of Generalized Profile Search Using Online Arithmetic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Procedural Texture Mapping on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "FPGAs in the Era of Systems-on-a-Chip",
+     "authors": [
+      "Scott Hauck {Scott Hauck Dblphxscotthauck} [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "FPGAs for Custom Computing",
+   "chairs": [
+    "Carl Ebeling {Carl Ebeling Dblpexcarlebeling}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HSRA: High-Speed, Hierarchical Synchroous Reconfigurable Array",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Reconfigurable Arithmetic Array for Multimedia Application",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory Interfacing and Instruction Specification for Reconfigurable Processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Placement and Routing",
+   "chairs": [
+    "Martine Schlag {Martine D. F. Schlag Dblpsxmartinedfschlag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Trading Quality for Compile Time: Ultra-Fast Placement for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Satisfiability-Based Layout Revisited: Detailed Routing of Complex FPGAs vis Search-Based Boolean SAT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Terminal Net Routing for Partial Crossbar-Based Multi-FPGA Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "DPGAs and Pipeline Configurable FPGAs",
+   "chairs": [
+    "David Lewis {David M. Lewis Dblpfhxbbbd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Circuit Partitioning for Dynamically Reconfigurable FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Compilation for Pipelined Reconfigurable Fabrics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Configuration Caching Vs Data Caching for Striped FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Ray Andraka {Ray Andraka Dblpedxeea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "String Natching on Nulticontext FPGAs Using Self-Reconfiguration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reduction of Latency and Resource Usage in Bit-Level Pipelined Data Paths for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting FPGA-Features During the Emulation of a Fast Reactive Embedded System",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblprxjonathanrose": "r/JonathanRose",
+  "Dblpafxbbaa": "05/1100",
+  "Dblpiaxffed": "80/5543",
+  "Dblpdgxgccc": "36/6222",
+  "Dblphxbradlhutchings": "h/BradLHutchings",
+  "Dblphxscotthauck": "h/ScottHauck",
+  "Dblpexcarlebeling": "e/CarlEbeling",
+  "Dblpsxmartinedfschlag": "s/MartineDFSchlag",
+  "Dblpfhxbbbd": "57/1113",
+  "Dblpedxeea": "43/440"
+ }
+}

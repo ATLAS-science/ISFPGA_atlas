@@ -1,0 +1,33 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Organizers,,,,dsfpga2025.txt
+1,2025,talk,Organizing committee,Abhishek Kumar Jain (organizer); Aman Arora (organizer); Cong Hao (organizer); Andrew Schmidt (organizer),Organizers,,dsfpga2025.txt
+1,2025,session,Talks,,,,dsfpga2025.txt
+1,2025,talk,BYOL – Build Your Own Linter - Customized for FPGA PPA metrics,Srinivasan Venkatramanan,Talks,,dsfpga2025.txt
+1,2025,talk,Deep Learning Optimized FPGA Architecture,Aman Arora,Talks,,dsfpga2025.txt
+1,2025,talk,A Novel FPGA Simulator Accelerating Reinforcement Learning Based Design of Power Converters,Zhenyu Xu,Talks,,dsfpga2025.txt
+1,2025,talk,FPGA Cluster-Based Accelerators: Advancing Scientific Computing for Inverse Design,Miaoxiang Yu,Talks,,dsfpga2025.txt
+1,2025,talk,Fast ML for Science benchmarks and architectural implications,Ben Hawks,Talks,,dsfpga2025.txt
+1,2025,talk,Stream-HLS: Towards Automatic Dataflow Acceleration,Suhail Basalama,Talks,,dsfpga2025.txt
+1,2025,talk,Seamless acceleration of Fortran intrinsics via AMD AI engines,Nick Brown,Talks,,dsfpga2025.txt
+1,2025,talk,High-Order Field-Programmable Ising Arrays with In-Memory Computing,Tinish Bhattacharya,Talks,,dsfpga2025.txt
+1,2025,talk,eFPGA++: Automate and Accelerate the Development of Domain Specific FPGAs,Xifan Tang,Talks,,dsfpga2025.txt
+1,2025,session,Expert presentations and panel,,,,dsfpga2025.txt
+1,2025,panel,Experts' presentations and panel on domain-specialized FPGAs,Zhiru Zhang (panelist); Philip Leong (panelist); Nhan Tran (panelist); Chris Lavin (panelist); James Hoe (panelist); Ryan Kastner (panelist); Gabriel Weisz (panelist); Xifan Tang (panelist); Suhaib Fahmy (panelist); Tao Wei (panelist),Expert presentations and panel,,dsfpga2025.txt
+2,2026,session,Organizers,,,,dsfpga2026.txt
+2,2026,talk,Organizing committee,Aman Arora (organizer); Abhishek Kumar Jain (organizer); Andrew Schmidt (organizer),Organizers,,dsfpga2026.txt
+2,2026,session,Presentations,,,,dsfpga2026.txt
+2,2026,talk,Self-Implementing FPGA Modules: Seconds-Scale Compilation for the Agentic AI Era,Chris Lavin,Presentations,,dsfpga2026.txt
+2,2026,talk,Position: The Need for Ultrafast Training,Duc Hoang,Presentations,,dsfpga2026.txt
+2,2026,talk,From HLS-Produced Dataflow Circuits to Efficient FPGA Designs,Lana Josipovic,Presentations,,dsfpga2026.txt
+2,2026,talk,Long Distance FPGA Data Transfer Over NoC,Hossein Omidian,Presentations,,dsfpga2026.txt
+2,2026,talk,Redefining the FPGA Design Experience: What if EDA runtimes were no longer a problem?,Andrea Guerrieri,Presentations,,dsfpga2026.txt
+2,2026,talk,zettEngine: Revisiting LLM Inference as a CXL FPGA-Assisted Memory Systems Problem,Yiwei Yang,Presentations,,dsfpga2026.txt
+2,2026,talk,Benchmarking StreamNTT with a Verilog-to-Routing Toolchain,Wei He,Presentations,,dsfpga2026.txt
+2,2026,session,Panel talks,,,,dsfpga2026.txt
+2,2026,talk,The Datacenter is the Domain: Rethinking 'Domain-Specific' FPGAs for Hyperscale Infrastructure,Andrew Putnam,Panel talks,,dsfpga2026.txt
+2,2026,talk,FPGA Debugging in the Cloud Era: A Ground Zero Perspective,Tushar Garg,Panel talks,,dsfpga2026.txt
+2,2026,talk,Algorithms in Logic for Ultra Low Latency Trading,John Lockwood,Panel talks,,dsfpga2026.txt
+2,2026,talk,Versal Edge: Architecture and Applications,Srini Srinivasan,Panel talks,,dsfpga2026.txt
+2,2026,talk,Accelerating Bioinformatics on FPGAs: Lessons Learned and Open Challenges,Yatish Turakhia,Panel talks,,dsfpga2026.txt
+2,2026,talk,Heterogeneous Silicon for Electromagnetic Spectrum Operations,Jason Timpe,Panel talks,,dsfpga2026.txt
+2,2026,talk,RISC-V Composable Custom Extensions for FPGA Accelerators,Jan Gray,Panel talks,,dsfpga2026.txt

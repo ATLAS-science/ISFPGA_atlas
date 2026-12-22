@@ -1,0 +1,534 @@
+{
+ "year": 2014,
+ "source": "https://www.isfpga.org/past/fpga2014/fpga_2014_program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Workshop: FPGAs in the Datacenter",
+   "chairs": [
+    "Derek Chiou {Derek Chiou Dblpagxfcjf}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Session 1: Physical Design",
+   "chairs": [
+    "Jonathan Rose {Jonathan Rose Dblprxjonathanrose}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast and effective placement and routing directed high-level synthesis for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing effective interconnect capacitance for FPGA power reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards interconnect-adaptive packing for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rent's rule based FPGA packing for routability optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Architecture",
+   "chairs": [
+    "Mike Hutton {Mike Hutton Dblphxmhutton}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modular multi-ported SRAM-based memories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revisiting and-inverter cones",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable multi-access flash store for big data analytics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Tools and Methods",
+   "chairs": [
+    "Jason Anderson {Jason Helge Anderson Dblpegxehfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic voltage & frequency scaling with online slack measurement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cad and routing architecture for interposer-based multi-FPGA systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory block based scan-BIST architecture for application-dependent FPGA testing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Applications 1",
+   "chairs": [
+    "Patrick Lysaght {Patrick Lysaght Dblpaaxeiad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPGA-based biophysically-meaningful modeling of olivocerebellar neurons",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Square-rich fixed point polynomial evaluation on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Banquet Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Will FPGAs Crack Mobile?",
+     "authors": [
+      "Satwant Singh {Satwant Singh Dblpgfxeacg} [moderator]",
+      "Jonathan Rose {Jonathan Rose Dblprxjonathanrose} [panelist]",
+      "David Rutledge [panelist]",
+      "Tim Saxe {Timothy Saxe Dblpcgixgadi} [panelist]",
+      "Jim Steele [panelist]",
+      "Andrew Sultenfuss [panelist]",
+      "Tim Tuan {Tim Tuan Dblpcaxchei} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Processors and Systems",
+   "chairs": [
+    "Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Soft vector processors with streaming pipelines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MORP: makespan optimization for processors with an embedded reconfigurable fabric",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OmpSs@Zynq all-programmable SoC ecosystem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A FPGA prototype design emphasis on low power technique",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Applications 2",
+   "chairs": [
+    "Lesley Shannon {Lesley Shannon Dblpecxbbej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardware acceleration of database operations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A scalable sparse matrix-vector multiplication kernel for energy-efficient sparse-blas on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Binary stochastic implementation of digital logic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating parameter estimation for multivariate self-exciting point processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy-efficient multiplier-less discrete convolver through probabilistic domain transformation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Tools and Models 1",
+   "chairs": [
+    "Deming Chen {Deming Chen Dblpdhxbcde}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Wordwidth, instructions, looping, and virtualization: the role of sharing in absolute energy minimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Theory and algorithm for generalized memory partitioning in high-level synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using high-level synthesis and formal analysis to predict and preempt attacks on industrial control systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MPack: global memory optimization for stream applications in high-level synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A soft error vulnerability analysis framework for Xilinx FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A power side-channel-based digital to analog converterfor Xilinx FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating frequent item counting with FPGA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Tools and Models 2",
+   "chairs": [
+    "Kyle Rupnow {Kyle Rupnow Dblpchxfbcc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Combining computation and communication optimizations in system synthesis for streaming applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantifying the cost and benefit of latency insensitive communication on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPGA LUT design for wide-band dynamic voltage and frequency scaled operation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A configurable mapreduce accelerator for multi-core FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A new basic logic structure for data-path computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A methodology for identifying and placing heterogeneous cluster groups based on placement proximity data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A scalable routability-driven analytical placer with global router integration for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards high performance GHASH for pipelined AES-GCM using FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical library-based power estimator for versatile FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimally mitigating BTI-induced FPGA device aging with discriminative voltage scaling",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Network-level FPGA acceleration of low latency market data feed arbitration",
+     "authors": [
+      "Stewart Denholm {Stewart Denholm Dblpgjxbadbj}",
+      "Hiroaki Inoue {Hiroaki Inoue Dblpbixhacd}",
+      "Takashi Takenaka {Takashi Takenaka Dblphhxeiia}",
+      "Wayne Luk {Wayne Luk Dblplxwayneluk}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Transformations for throughput optimization in high-level synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On hybrid memory allocation for FPGA behavioral synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pushing the performance boundary of linear projection designs through device specific optimisations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Application specific processor with high level synthesized instructions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design, implementation and security analysis of hardware trojan threats in FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A power-efficient adaptive heapsort for fpga-based image coding application",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BMP: a fast B*-tree based modular placer for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Redefining the role of FPGAs in the next generation avionic systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Co-processing with dynamic reconfiguration on heterogeneous MPSoC: practices and design tradeoffs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Control signal aware slice-level window based legalization method for FPGA placement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating massive short reads mapping for next generation sequencing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Big data genome sequencing on Zynq based clusters",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Low-Power Reconfigurable Controllers for Wireless Sensor Network Nodes",
+     "authors": [
+      "Vivek D. Tovinakere {Vivek D. Tovinakere Dblphfxbaifh}",
+      "Olivier Sentieys {Olivier Sentieys Dblpcixeabe}",
+      "Steven Derrien {Steven Derrien Dblpcixdihf}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A Platform for Frequent Pattern Mining in FPGA Devices",
+     "authors": [
+      "Ali Ebrahim {Ali Ebrahim Dblpfhxbafgi}",
+      "Jalal Khalifat {Jalal Khalifat Dblpbebxfiei}",
+      "Tughrul Arslan {Tughrul Arslan Dblpdcxdgc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Future inter-FPGA communication architecture for multi-FPGA based prototyping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "1K manycore FPGA shared memory architecture for SOC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-adaptive sparse recovery and fault evasion using disjunct design configurations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Novel FPGA clock network with low latency and skew",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asynchronous physical unclonable function using FPGA-based self-timed ring oscillator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "APMC: advanced pattern based memory controller",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On energy efficiency and amdahl's law in FPGA based chip heterogeneous multiprocessor systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Producing high-quality real-time HDR video system with FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "xDEFENSE: an extended DEFENSE for mitigating next generation intrusions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coordinating routing resources for hex pips test in island-style FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pipelining FPPGA-based defect detction in FPDs",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "FPGA Implementation of EM Algorithm for 3D CT Reconstruction",
+     "authors": [
+      "Young-kyu Choi {Young-kyu Choi Dblpjaxiafd}",
+      "Jason Cong {Jason Cong Dblpcxjasoncong}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "EPEE: an efficient PCIe communication library with easy-host-integration property for FPGA accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementing FPGA-based energy-efficient dense optical flow computation with high portability in C",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Methodology to generate multi-dimensional systolic arrays for FPGAs using openCL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving the security and the scalability of the AES algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power estimation tool for system on programmable chip based platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using DSP blocks to compute CRC hash in FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring duty cycle distortions along signal paths in FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Implementation of Gradient based adaptive interpolation on FPGA",
+     "authors": [
+      "Usha Patel {Usha Patel Dblpdcgxaaba}",
+      "Vibha Patel {Vibha Patel Dblpbcaxbide}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpagxfcjf": "06/5295",
+  "Dblprxjonathanrose": "r/JonathanRose",
+  "Dblphxmhutton": "h/MHutton",
+  "Dblpegxehfd": "46/4753",
+  "Dblpaaxeiad": "00/4803",
+  "Dblpgfxeacg": "65/4026",
+  "Dblpcgixgadi": "268/6038",
+  "Dblpcaxchei": "20/2748",
+  "Dblplxmiriamleeser": "l/MiriamLeeser",
+  "Dblpecxbbej": "42/1149",
+  "Dblpdhxbcde": "37/1234",
+  "Dblpchxfbcc": "27/5122",
+  "Dblpgjxbadbj": "69/10319",
+  "Dblpbixhacd": "18/7023",
+  "Dblphhxeiia": "77/4880",
+  "Dblplxwayneluk": "l/WayneLuk",
+  "Dblphfxbaifh": "75/10857",
+  "Dblpcixeabe": "28/4014",
+  "Dblpcixdihf": "28/3875",
+  "Dblpfhxbafgi": "57/10568",
+  "Dblpbebxfiei": "141/5848",
+  "Dblpdcxdgc": "32/362",
+  "Dblpjaxiafd": "90/8053",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpdcgxaaba": "326/0010",
+  "Dblpbcaxbide": "120/1834"
+ }
+}

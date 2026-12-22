@@ -1,0 +1,229 @@
+{
+ "year": 2001,
+ "source": "https://www.isfpga.org/past/fpga2001/FinalProg.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Session 1: Placement and Routing",
+   "chairs": [
+    "Carl Ebeling {Carl Ebeling Dblpexcarlebeling}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Timing-driven placement for hierarchical programmable logic devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LRoute: a delay minimal router for hierarchical CPLDs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A crosstalk-aware timing-driven router for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Runtime and quality tradeoffs in FPGA placement and routing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Technology Mapping",
+   "chairs": [
+    "Steven Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance-driven mapping for CPLD architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simultaneous logic decomposition with technology mapping in FPGA designs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Routing Architectures",
+   "chairs": [
+    "Tom Kean {Tom Kean Dblpdbxfabb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using sparse crossbars within LUT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detailed routing architectures for embedded programmable logic IP cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mixing buffers and pass transistors in FPGA routing architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Applications",
+   "chairs": [
+    "Ray Andraka {Ray Andraka Dblpedxeea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reprogrammable network packet processing on the field programmable port extender (FPX)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast implementations of secret-key block ciphers using mixed inner- and outer-round pipelining",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithmic transformations in the implementation of K- means clustering on reconfigurable hardware",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Is Marriage in the Cards for Programmable Logic, Microprocessors, and ASICs?",
+     "authors": [
+      "Sinan Kaptanoglu {Sinan Kaptanoglu Dblpbjxdahe} [moderator]",
+      "John East {John East Dblphaxffa} [panelist]",
+      "Tim Garverick {Tim Garverick Dblpfjxbgji} [panelist]",
+      "Scott Hauck {Scott Hauck Dblphxscotthauck} [panelist]",
+      "David Papworth {David B. Papworth Dblpafxgcji} [panelist]",
+      "Danesh Tavana {Danesh Tavana Dblpcaxbjfh} [panelist]",
+      "Steve Trimberger {Steven Trimberger Dblpjixbeii} [panelist]",
+      "Ronnie Vasishta {Ronnie Vasishta Dblpgdxciag} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Reconfigurable Computing Applications",
+   "chairs": [
+    "Steve Trimberger {Steven Trimberger Dblpjixbeii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Attacking the semantic gap between application programming languages and configurable hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Matching and searching analysis for parallel hardware implementation on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of the streams-C C-to-FPGA compiler: an applications perspective",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The effect of reconfigurable units in superscalar processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Pipelined Routing Architectures",
+   "chairs": [
+    "Andre Dehon {André DeHon Dblpdxadehon}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interconnect pipelining in a throughput-intensive FPGA architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The case for registered routing switches in field programmable gate arrays",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Issues in FPGA-Based Systems",
+   "chairs": [
+    "Charles Stroud {Charles E. Stroud Dblpecxdfci}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Configuration compression for FPGA-based embedded systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A memory coherence technique for online transient error recovery of FPGA configurations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Run-Time defect tolerance using JBits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Applications in Image/Video Compression",
+   "chairs": [
+    "Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A pipelined architecture for partitioned DWT based lossy image compression using FPGA's",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An FPGA-based video compressor for H.263 compatible bit streams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA implementation of a novel, fast motion estimation algorithm for real-time video compression",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpexcarlebeling": "e/CarlEbeling",
+  "Dblpwxstevenjewilton": "w/StevenJEWilton",
+  "Dblpdbxfabb": "31/5011",
+  "Dblpedxeea": "43/440",
+  "Dblpbjxdahe": "19/3074",
+  "Dblphaxffa": "70/550",
+  "Dblpfjxbgji": "59/1698",
+  "Dblphxscotthauck": "h/ScottHauck",
+  "Dblpafxgcji": "05/6298",
+  "Dblpcaxbjfh": "20/1957",
+  "Dblpjixbeii": "98/1488",
+  "Dblpgdxciag": "63/2806",
+  "Dblpdxadehon": "d/ADeHon",
+  "Dblpecxdfci": "42/3528",
+  "Dblplxmiriamleeser": "l/MiriamLeeser"
+ }
+}

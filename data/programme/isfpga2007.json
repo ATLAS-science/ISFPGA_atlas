@@ -1,0 +1,270 @@
+{
+ "year": 2007,
+ "source": "https://www.isfpga.org/past/fpga2007/program.html",
+ "read": "2026-12-22",
+ "note": "Session chairs: Crossref records of the proceedings (https://doi.org/10.1145/1216919).",
+ "sessions": [
+  {
+   "title": "Pre-Conference Workshop on Grand Challenges in FPGA Research, W1: High-level CAD and Architecture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Grand Challenges in FPGA Research: High-level CAD and Architecture",
+     "authors": [
+      "Jason Cong {Jason Cong Dblpcxjasoncong} [speaker]",
+      "Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer} [speaker]",
+      "Grant Martin {Grant Martin Dblpedxchbb} [speaker]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pre-Conference Workshop on Grand Challenges in FPGA Research, W2: Low-level CAD and Architecture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Grand Challenges in FPGA Research: Low-level CAD and Architecture",
+     "authors": [
+      "Vaughn Betz {Vaughn Betz Dblphgxbfda} [speaker]",
+      "Steve Trimberger {Steven Trimberger Dblpjixbeii} [speaker]",
+      "Jonathan Rose {Jonathan Rose Dblprxjonathanrose} [speaker]",
+      "André DeHon {André DeHon Dblpdxadehon} [speaker]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Architecture And Technology",
+   "chairs": [
+    "Trevor Bauer {Trevor Bauer Dblpbfixicdh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A routing fabric for monolithically stacked 3D-FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of a logic element for implementing an asynchronous FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Designing efficient input interconnect blocks for LUT clusters using counting and entropy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A synthesizable datapath-oriented embedded FPGA fabric",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Implementation and Emulation",
+   "chairs": [
+    "Satnam Singh {Satnam Singh Dblpdbxdfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A versatile, low latency HyperTransport core",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An FPGA-based Pentium in a complete desktop system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 1000-word vocabulary, speaker-independent, continuous live-mode speech recognizer implemented in a single FPGA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: CAD",
+   "chairs": [
+    "Vaughn Betz {Vaughn Betz Dblphgxbfda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Variation-aware routing for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic physical synthesis for FPGAs with pre-routing interconnect uncertainty and process variation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Post-route LUT output polarity selection for timing optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: FPGA-based Computing",
+   "chairs": [
+    "Katherine Compton {Katherine Compton Dblpagxcdib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Synthesis of an application-specific soft multiprocessor system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-friendly code compression for horizontal microcoded custom IPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A practical FPGA-based framework for novel CMP research",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Evening Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "High-Level Languages for FPGAs: The Future, or a Passing Fad?",
+     "authors": [
+      "Michael Wirthlin {Michael J. Wirthlin Dblpfcxich} [organizer]",
+      "Misha Burich {Misha Burich Dblpbexcehe} [panelist]",
+      "Andrew Guyler {Andrew Guyler Dblpeixfacj} [panelist]",
+      "Brian von Herzen {Brian Von Herzen Dblpiixccde} [panelist]",
+      "Maya Gokhale {Maya B. Gokhale Dblphfxchd} [panelist]",
+      "Glenn Steiner [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Integrating FPGAs in High-Performance Computing (Invited Session)",
+   "chairs": [
+    "Paul Chow {Paul Chow Dblpcxpaulchow}",
+    "Mike Hutton {Mike Hutton Dblphxmhutton}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "High-Performance Computing Business Overview and Perspective",
+     "authors": [
+      "Dan Gibbons"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Integrating FPGAs in high-performance computing: the architecture and implementation perspective",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Integrating FPGAs in high-performance computing: programming models for parallel systems -- the programmer's perspective",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: CAD and Architecture",
+   "chairs": [
+    "Steve Trimberger {Steven Trimberger Dblpjixbeii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improved SAT-based Boolean matching using implicants for LUT-based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power-aware FPGA logic synthesis using binary decision diagrams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GlitchLess: an active glitch minimization technique for FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Variation & Yield",
+   "chairs": [
+    "Kia Bazargan {Kia Bazargan Dblpbxkiabazargan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance and yield enhancement of FPGAs with within-die variation using multiple configurations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parametric yield in FPGAs due to within-die delay variations: a quantitative analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient hardware checkpointing: concepts, overhead analysis, and implementation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Security",
+   "chairs": [
+    "Tom Kean {Tom Kean Dblpdbxfabb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The shunt: an FPGA-based accelerator for network intrusion prevention",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Attacking elliptic curve cryptosystems with special-purpose hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CReconfigurable finite field instruction set architecture",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpkxkurtkeutzer": "k/KurtKeutzer",
+  "Dblpedxchbb": "43/2711",
+  "Dblphgxbfda": "76/1530",
+  "Dblpjixbeii": "98/1488",
+  "Dblprxjonathanrose": "r/JonathanRose",
+  "Dblpdxadehon": "d/ADeHon",
+  "Dblpbfixicdh": "158/8237",
+  "Dblpdbxdfd": "31/353",
+  "Dblpagxcdib": "06/2381",
+  "Dblpfcxich": "52/827",
+  "Dblpbexcehe": "14/2474",
+  "Dblpeixfacj": "48/5029",
+  "Dblpiixccde": "88/2234",
+  "Dblphfxchd": "75/273",
+  "Dblpcxpaulchow": "c/PaulChow",
+  "Dblphxmhutton": "h/MHutton",
+  "Dblpbxkiabazargan": "b/KiaBazargan",
+  "Dblpdbxfabb": "31/5011"
+ }
+}

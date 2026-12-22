@@ -1,0 +1,22 @@
+# DS-FPGA 2026 (2nd DS-FPGA), held with ISFPGA 2026
+# source: https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Aman Arora {Aman Arora Dblphfxjbcyb} [organizer]; Abhishek Kumar Jain {Abhishek Kumar Jain Dblpbdcxibad} [organizer]; Andrew Schmidt {Andrew Schmidt Dblphfxghjf} [organizer]
+@session Presentations | 
+@talk Self-Implementing FPGA Modules: Seconds-Scale Compilation for the Agentic AI Era | Chris Lavin {Chris Lavin Dblpgjxjade}
+@talk Position: The Need for Ultrafast Training | Duc Hoang {Duc Hoang Dblpbgjxdaaf}
+@talk From HLS-Produced Dataflow Circuits to Efficient FPGA Designs | Lana Josipovic {Lana Josipovic Dblpcaaxcheg}
+@talk Long Distance FPGA Data Transfer Over NoC | Hossein Omidian {Hossein Omidian Dblpbebxjcia}
+@talk Redefining the FPGA Design Experience: What if EDA runtimes were no longer a problem? | Andrea Guerrieri {Andrea Guerrieri Dblpbjdxeedc}
+@talk zettEngine: Revisiting LLM Inference as a CXL FPGA-Assisted Memory Systems Problem | Yiwei Yang
+@talk Benchmarking StreamNTT with a Verilog-to-Routing Toolchain | Wei He
+@session Panel talks | 
+@talk The Datacenter is the Domain: Rethinking 'Domain-Specific' FPGAs for Hyperscale Infrastructure | Andrew Putnam {Andrew Putnam Dblpifxficc}
+@talk FPGA Debugging in the Cloud Era: A Ground Zero Perspective | Tushar Garg {Tushar Garg Dblpjgxcgbh}
+@talk Algorithms in Logic for Ultra Low Latency Trading | John Lockwood {John Lockwood Dblpdbxbhbe}
+@talk Versal Edge: Architecture and Applications | Srini Srinivasan {Srini Srinivasan Dblpahxdbbe}
+@talk Accelerating Bioinformatics on FPGAs: Lessons Learned and Open Challenges | Yatish Turakhia {Yatish Turakhia Dblpbcjxhfhh}
+@talk Heterogeneous Silicon for Electromagnetic Spectrum Operations | Jason Timpe
+@talk RISC-V Composable Custom Extensions for FPGA Accelerators | Jan Gray {Jan Gray Dblpbdbxeiga}

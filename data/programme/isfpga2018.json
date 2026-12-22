@@ -1,0 +1,486 @@
+{
+ "year": 2018,
+ "source": "https://www.isfpga.org/past/fpga2018/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "FPGA-based Accelerated Cloud Computing with AWS EC2 F1 and SDAccel",
+     "authors": [
+      "Parimal Patel {Parimal Patel Dblpdfxfbjh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "High-Speed FPGA Packet Processing using the new P4 Programming Language",
+     "authors": [
+      "Gordon Brebner {Gordon J. Brebner Dblpggxfhbj}",
+      "Stephen Ibanez {Stephen Ibanez Dblpcdgxhaga}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Doing Research on FPGAs in the Data Center",
+     "authors": [
+      "Paul Chow {Paul Chow Dblpcxpaulchow} [organizer]",
+      "Derek Chiou {Derek Chiou Dblpagxfcjf} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Training of Quantized Neural Networks",
+     "authors": [
+      "Thomas Preusser {Thomas B. Preußer Dblpigxecgj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Optimizing Quantized Neural Networks on FPGAs",
+     "authors": [
+      "Robert Green"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Special Session: Deep Learning",
+   "chairs": [
+    "Andrew Ling {Andrew Ling Dblpbjexdjga}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CausaLearn: Automated Framework for Scalable Streaming-based Causal Bayesian Learning using FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "C-LSTM: Enabling Efficient LSTM using Structured Compression Techniques on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DeltaRNN: A Power-efficient Recurrent Neural Network Accelerator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Lightweight YOLOv2: A Binarized CNN with A Parallel Support Vector Regression for an FPGA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Architecture",
+   "chairs": [
+    "Sinan Kaptanoglu {Sinan Kaptanoglu Dblpbjxdahe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Architecture and Circuit Design of an All-Spintronic FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Liquid Silicon: A Data-Centric Reconfigurable Architecture Enabled by RRAM Technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving FPGA Performance with a S44 LUT Structure",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: CAD",
+   "chairs": [
+    "Sabya Das {Sabya Das Dblpbhhxjeai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ParaDRo: A Parallel Deterministic Router Based on Spatial Partitioning and Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Routing Magic: Performing Computations Using Routing Networks and Voting Logic on Unary Encoded Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Full-System VM-HDL Co-Simulation Framework for Servers with PCIe-Connected FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Deep Learning",
+   "chairs": [
+    "Peter Cheung {Peter Y. K. Cheung Dblpfexbacj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards a Uniform Template-based Architecture for Accelerating 2D and 3D CNNs on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Customizable Matrix Multiplication Framework for the Intel HARPv2 Xeon+FPGA Platform: A Deep Learning Case Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Framework for Generating High Throughput CNN Implementations on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: High Level Synthesis 1",
+   "chairs": [
+    "Stephen Neuendorffer {Stephen Neuendorffer Dblpihxbdgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamically Scheduled High-level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Scalable Approach to Exact Resource-Constrained Scheduling Based on a Joint SDC and SAT Formulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "P4-Compatible High-Level Synthesis of Low Latency 100 Gb/s Streaming Packet Parsers in FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Banquet Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "The Computational Battle for Deep Learning",
+     "authors": [
+      "Vaughn Betz {Vaughn Betz Dblphgxbfda} [organizer]",
+      "Debbie Marr {Debbie Marr Dblpbhbxagib} [panelist]",
+      "Jeff Johnson [panelist]",
+      "Kees Vissers {Kees A. Vissers Dblpdbxfdh} [panelist]",
+      "Eric Chung {Eric S. Chung Dblpcjxdjfa} [panelist]",
+      "Song Han {Song Han Dblpiaxiagyd} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Applications 1",
+   "chairs": [
+    "John Lockwood {John W. Lockwood Dblpdbxbhbe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Combined Spatial and Temporal Blocking for High-Performance Stencil Computation on FPGAs Using OpenCL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A HOG-based Real-time and Multi-scale Pedestrian Detector Demonstration System on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Window Generation for the Intel Broadwell+Arria 10 and High-Bandwidth FPGA Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Performance QR Decomposition for FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: High Level Synthesis 2",
+   "chairs": [
+    "George Constantinides {George A. Constantinides Dblpdixbjgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ADAM: Automated Design Analysis and Merging for Speeding up FPGA Development",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph-Theoretically Optimal Memory Banking for Stencil-Based Computing Kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architecture Exploration for HLS-Oriented FPGA Debug Overlays",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Circuits and Computation Engines",
+   "chairs": [
+    "Nachiket Kapre {Nachiket Kapre Dblpehxfbag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Memory-Efficient Fast Fourier Transform on Streaming Data by Fusing Permutations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Degree-aware Hybrid Graph Traversal on FPGA-HMC Platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Graph Analytics by Co-Optimizing Storage and Access on an FPGA-HMC Platform",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Applications 2",
+   "chairs": [
+    "Lesley Shannon {Lesley Shannon Dblpecxbbej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Configurable FPGA Packet Parser for Terabit Networks with Guaranteed Wire-Speed Throughput",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FASTCF: FPGA-based Accelerator for STochastic-Gradient-Descent-based Collaborative Filtering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rosetta: A Realistic High-Level Synthesis Benchmark Suite for Software Programmable FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA Fastfood - A High Speed Systolic Implementation of a Large Scale Online Kernel Method",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimizations of Sequence Alignment on FPGA: A Case Study of Extended Sequence Alignment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Optimising CNN with Depthwise Separable Convolution on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuous Skyline Computation Accelerator with Parallelizing Dominance Relation Calculations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FastTrack: Exploiting Fast FPGA Wiring for Implementing NoC Shortcuts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Optimal Microarchitecture for Stencil Computation with Data Reuse and Fine-Grained Parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A FPGA Friendly Approximate Computing Framework with Hybrid Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "In-Package Domain-Specific ASICs for Intel® Stratix® 10 FPGAs: A Case Study of Accelerating Deep Learning Using TensorTile ASIC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of OpenCL Performance-oriented Optimizations for Streaming Kernels on the FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "K-Flow: A Programming and Scheduling Framework to Optimize Dataflow Execution on CPU-FPGA Platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-based LSTM Acceleration for Real-Time EEG Signal Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Performance Differences of FPGAs and GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Software/Hardware Co-design for Multichannel Scheduling in IEEE 802.11p MLME",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Solving Satisfiability Problem on Quantum Annealer: A Lesson from FPGA CAD Tools",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Domino: An Asynchronous and Energy-efficient Accelerator for Graph Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Serial-Equivalent Parallel Routing for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Comparison of Multiple Approaches of Status Register for Medium Density Memory Suitable for Implementation of a Lossless Compression Dictionary",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BoxPlacer: Force Directed-Based Timing-Driven Placement for Large-Scale FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DATuner: An Extensible Distributed Autotuning Framework for FPGA Design and Design Automation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mapping Large-Scale DNNs on Asymmetric FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Software-Defined FPGA-Based Accelerator for Deep Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of an MTJ-Based Nonvolatile LUT Circuit with a Data-Update Minimized Shift Operation for an Ultra-Low-Power FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Throughput Lossless Compression on Tightly Coupled CPU-FPGA Platforms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HexCell: a Hexagonal Cell for Evolvable Systolic Arrays on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Comparison of Multiples and Target Detection with Imager-driven Processing Mode for Ultrafast-Imager",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Power Deconvolutional Accelerator for Convolutional Neural Network Based Segmentation on FPGA: Abstract Only",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGAs in the Datacenters: the Case of Parallel Hybrid Super Scalar String Sample Sort (pHS5)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SIFT Keypoint Descriptor Matching Algorithm: A Fully Pipelined Accelerator on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FGC: A Tool-flow for Generating and Configuring Custom FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploration of Low Numeric Precision Deep Learning Inference Using Intel® FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LEOSoC: An Open-Source Cross-Platform Embedded Linux Library for Managing Hardware Accelerators in Heterogeneous System-on-Chips",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Self-adaptation Method of Fitting Convolutional Neural Network into FPGA: Abstract Only)",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdfxfbjh": "35/5197",
+  "Dblpggxfhbj": "66/5719",
+  "Dblpcdgxhaga": "236/7060",
+  "Dblpcxpaulchow": "c/PaulChow",
+  "Dblpagxfcjf": "06/5295",
+  "Dblpigxecgj": "86/4269",
+  "Dblpbjexdjga": "194/3960",
+  "Dblpbjxdahe": "19/3074",
+  "Dblpbhhxjeai": "177/9408",
+  "Dblpfexbacj": "54/1029",
+  "Dblpihxbdgg": "87/1366",
+  "Dblphgxbfda": "76/1530",
+  "Dblpbhbxagib": "171/0681",
+  "Dblpdbxfdh": "31/537",
+  "Dblpcjxdjfa": "29/3950",
+  "Dblpiaxiagyd": "80/806-3",
+  "Dblpdbxbhbe": "31/1714",
+  "Dblpdixbjgg": "38/1966",
+  "Dblpehxfbag": "47/5106",
+  "Dblpecxbbej": "42/1149"
+ }
+}

@@ -1,0 +1,3 @@
+# One row per edition of Spatial ML. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2024	1	isfpga	March 3, 2024	Monterey, CA, USA	https://sites.google.com/view/isfpga24-spatialml/schedule

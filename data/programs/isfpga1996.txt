@@ -1,0 +1,38 @@
+# ISFPGA 1996
+# source: https://dblp.org/db/conf/fpga/fpga1996.html (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://cecs.uci.edu/~papers/compendium94-03/papers/1996/fpga96/htmfiles/sun_sgi/frames/fpgatoc.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 22 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The speakers of the invited talks are not named.
+@session Novel FPGA Architectures | Jonathan Rose {Jonathan Rose Dblprxjonathanrose}
+Hybrid FPGA Architecture | Alireza Kaviani {Alireza Kaviani Dblpchxeeag}; Stephen Brown {Stephen Dean Brown Dblpbxstephendeanbrown}
+Plasma: An FPGA for Million Gate Systems | Rick Amerson {Rick Amerson Dblpagxdeej}; Richard J. Carter {Richard J. Carter Dblpacxbbgg}; W. Bruce Culbertson {W. Bruce Culbertson Dblpgdxbcdb}; Philip Kuekes {Philip Kuekes Dblpehxjhi}; Greg Snider {Greg Snider Dblpefxdajc}; Lyle Albertson {Lyle Albertson Dblpefxfbig}
+Flexible FPGA Architecture Realized of General Purpose SOG | Kengo Azegami {Kengo Azegami Dblpigxdcfh}; Shoichiro Kashiwakura {Shoichiro Kashiwakura Dblpjixcejd}; Koichi Yamashita {Koichi Yamashita Dblpfexdeee}
+@session Logic Module Design | Richard Rudell {Richard Rudell Dblpfixcgga}
+Using BDDs to Design ULMs for FPGAs | Zeljko Zilic {Zeljko Zilic Dblphfxbfig}; Zvonko G. Vranesic {Zvonko G. Vranesic Dblpvxzvonkogvranesic}
+Universal Logic Modules for Series-Parallel Functions | Shashidhar Thakur {Shashidhar Thakur Dblphjxcebd}; D. F. Wong {D. F. Wong Dblpwxmartindfwong}
+Combined Spectral Techniques for Boolean Matching | Endric Schubert {Endric Schubert Dblpaixhdfg}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}
+@session Performance Issues | Steve Trimberger {Steven Trimberger Dblpjixbeii}
+The Wave Pipeline Effect on LUT-Based FPGA Architectures | Eduardo I. Boemo {Eduardo I. Boemo Dblphcxefd}; Sergio López-Buedo {Sergio López-Buedo Dblpbdxehec}; Juan M. Meneses {Juan M. Meneses Dblpccxeade}
+Area-Speed Tradeoffs for Hierarchical Field-Programmable Gate Arrays | Vi Cuong Chan {Vi Cuong Chan Dblpiixgafc}; David M. Lewis {David M. Lewis Dblpfhxbbbd}
+Technology Mapping of Sequential Circuits for LUT-Based FPGAs for Performance | Peichen Pan {Peichen Pan Dblphcxbbe}; C. L. Liu {C. L. Liu Dblplxclliu}
+@session Theoretical Issues in Routing Architectures | Jason Cong {Jason Cong Dblpcxjasoncong}
+A Method for Generating Random Circuits and Its Application to Routability Measurement | Joel Darnauer {Joel Darnauer Dblpifxdbjd}; Wayne Wei-Ming Dai {Wayne Wei-Ming Dai Dblpdxwwmdai}
+Entropy, Counting, and Programmable Interconnect | André DeHon {André DeHon Dblpdxadehon}
+Universal Switch-Module Design for Symmetric-Array-Based FPGAs | Yao-Wen Chang {Yao-Wen Chang Dblpcxyaowenchang}; D. F. Wong {D. F. Wong Dblpwxmartindfwong}; C. K. Wong {C. K. Wong Dblpwxckwong}
+@session Panel | 
+@panel FPGAs vs. Gate Arrays and Processors: Who Will Win? | Jason Cong {Jason Cong Dblpcxjasoncong} [moderator]; Michael Ayukawa [panelist]; Bill Carter {William S. Carter Dblpdjxbfdb} [panelist]; Abbas El Gamal {Abbas El Gamal Dblpgxabbaselgamal} [panelist]; Mike Farmwald {Michael Farmwald Dblpchxffia} [panelist]; Jim Hively [panelist]; Gary Smith [panelist]
+@session Session 5A | Paul Chow {Paul Chow Dblpcxpaulchow}
+Design and Implementation of a Field Programmable Analogue Array | Adrian Bratt {Adrian Bratt Dblphgxfbbe}; Ian Macbeth {Ian Macbeth Dblphhxgagg}
+The EPAC Architecture: An Expert Cell Approach to Field Programmable Analog Devices | Hans W. Klein {Hans W. Klein Dblpddxbahc}
+@session Session 5B: Testing | Martine Schlag {Martine D. F. Schlag Dblpsxmartinedfschlag}
+Diagnosing Programmable Interconnect Systems for FPGAs | Fabrizio Lombardi {Fabrizio Lombardi Dblplxfabriziolombardi}; David Ashen {David Ashen Dblpfjxdhgg}; Xiao-Tao Chen {Xiao-Tao Chen Dblpffxgdji}; Wei-Kang Huang {Wei-Kang Huang Dblpdixbbba}
+Evaluation of FPGA Resources for Built-In Self-Test of Programmable Logic Blocks | Charles E. Stroud {Charles E. Stroud Dblpecxdfci}; Ping Chen {Ping Chen Dblpddxdghf}; Srinivasa Konala {Srinivasa Konala Dblpfjxdfga}; Miron Abramovici {Miron Abramovici Dblphgxfdcd}
+@session Invited Talks: The Future of Fuse and SRAM FPGA Technologies | Tim Southgate {Tim Southgate Dblpiaxffed}
+@session Applications | Dwight Hill {Dwight D. Hill Dblpbfxhdf}
+DPGA Utilization and Application | André DeHon {André DeHon Dblpdxadehon}
+Sequencing Run-Time Reconfigured Hardware with Software | Michael J. Wirthlin {Michael J. Wirthlin Dblpfcxich}; Brad L. Hutchings {Brad L. Hutchings Dblphxbradlhutchings}
+Computing the Discrete Fourier Transform on FPGA Based Systolic Arrays | Chris Dick {Chris Dick Dblpdaxbchb}
+@session Design Systems | Pak K. Chan {Pak K. Chan Dblpdgxcdfe}
+RASP: A General Logic Synthesis System for SRAM-Based FPGAs | Jason Cong {Jason Cong Dblpcxjasoncong}; John Peck {John Peck Dblpjjxcejc}; Yuzheng Ding {Yuzheng Ding Dblpcexefjb}
+Emerald: An Architecture-Driven Tool Compiler for FPGAs | Darren C. Cronquist {Darren C. Cronquist Dblpeexbggi}; Larry McMurchie {Larry McMurchie Dblpehxfhha}
+Structured Design Implementation: A Strategy for Implementing Regular Datapaths on FPGAs | Andreas Koch {Andreas Koch Dblpiexbjei}

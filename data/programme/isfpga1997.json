@@ -1,0 +1,203 @@
+{
+ "year": 1997,
+ "source": "https://cecs.uci.edu/~papers/compendium94-03/papers/1997/fpga97/htmfiles/sun_sgi/frames/fpgatoc.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "FPGA Architectures",
+   "chairs": [
+    "Rob A. Rutenbar {Rob A. Rutenbar Dblprxrobarutenbar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Architecture Issues and Solutions for a High-Capacity FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory-to-Memory Connection Structures in FPGAs with Embedded Memory Arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Laser Correcting Defects to Create Transparent Routing for Large Area FPGA's",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "FPGA Partitioning and Synthesis",
+   "chairs": [
+    "Richard Rudell {Richard Rudell Dblpfixcgga}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "I/O and Performance Tradeoffs with the FunctionBus During Multi-FPGA Partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partially-Dependent Functional Decomposition with Applications in FPGA Synthesis and Mapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "General Modeling and Technology-Mapping Technique for LUT-Based FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Rapid Prototyping and Emulation",
+   "chairs": [
+    "Carl Ebeling {Carl Ebeling Dblpexcarlebeling}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Transmogrifier-2: A 1 Million Gate Rapid Prototyping System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Signal Processing at 250 MHz Using High-Performance FPGA's",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Module Generation of Complex Macros for Logic-Emulation Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reconfigurable Computing",
+   "chairs": [
+    "Jonathan Rose {Jonathan Rose Dblprxjonathanrose}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Wormhole Run-Time Reconfiguration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Functional Density Through Run-Time Constant Propagation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "YARDS: FPGA/MPU Hybrid Architecture for Telecommunication Data Processing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Evening Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Is Reconfigurable Computing Commercially Viable (panel)?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "FPGA Floorplanning and Routing",
+   "chairs": [
+    "Dwight Hill {Dwight D. Hill Dblpbfxhdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Synthesis and Floorplanning for Large Hierarchical FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Driven Floorplanning for FPGA Based Designs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA Routing and Routability Estimation via Boolean Satisfiability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Challenges for One Million-Gate FPGAs and Beyond",
+   "chairs": [
+    "Jason Cong {Jason Cong Dblpcxjasoncong}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Architectural and Physical Design Challenges for One-Million Gate FPGAs and Beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Challenges in CAD for the One Million Gate FPGA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Studies of New FPGA Architectures",
+   "chairs": [
+    "Steve Trimberger {Steven Trimberger Dblpjixbeii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A CMOS Continuous-Time Field Programmable Analog Array",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Buffer Minimization and Time-Multiplexed I/O on Dynamically Reconfigurable FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generation of Synthetic Sequential Benchmark Circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Novel Design and Applications",
+   "chairs": [
+    "Pak K. Chan {Pak K. Chan Dblpdgxcdfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Synchronous Up/Down Binary Counter for LUT FPGAs with Counting Frequency Independent of Counter Size",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A FPGA-Based Implementation of a Fault-Tolerant Neural Architecture for Photon Identification",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblprxrobarutenbar": "r/RobARutenbar",
+  "Dblpfixcgga": "58/2660",
+  "Dblpexcarlebeling": "e/CarlEbeling",
+  "Dblprxjonathanrose": "r/JonathanRose",
+  "Dblpbfxhdf": "15/735",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpjixbeii": "98/1488",
+  "Dblpdgxcdfe": "36/2354"
+ }
+}

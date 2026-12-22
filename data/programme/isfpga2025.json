@@ -1,0 +1,419 @@
+{
+ "year": 2025,
+ "source": "https://www.isfpga.org/past/fpga2025/program/",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Architectures for AI",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1: AI for FPGAs",
+   "chairs": [
+    "Aman Arora {Aman Arora Dblphfxjbcyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FlightVGM: Efficient Video Generation Model Inference with Online Sparsification and Hybrid Precision on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TreeLUT: An Efficient Alternative to Deep Neural Networks for Inference Acceleration Using Gradient Boosted Decision Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Greater than the Sum of its LUTs: Scaling Up LUT-based Neural Networks with AmigoLUT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ReducedLUT: Table Decomposition with \"Don't Care\" Conditions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: CAD",
+   "chairs": [
+    "Wenyi Feng {Wenyi Feng Dblpdjxcicg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hercules: Efficient Verification of High-Level Synthesis Designs with FPGA Acceleration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Traversal Method for FPGA Interconnect Testing Based on Regular Routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Two-Phase Transistor Sizing for FPGAs via Bayesian Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TAPCA: An Interface-Aware Cache Management Framework for Task Partitioning on CPU-FPGA SoC Platforms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: High Level Synthesis 1",
+   "chairs": [
+    "Raymond Nijssen {Raymond X. Nijssen Dblpchxbdhd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ARIES: An Agile MLIR-Based Compilation Flow for Reconfigurable Devices with AI Engines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stream-HLS: Towards Automatic Dataflow Acceleration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Security",
+   "chairs": [
+    "George Constantinides {George A. Constantinides Dblpdixbjgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FAST: FPGA Acceleration of Fully Homomorphic Encryption with Efficient Bootstrapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OLA: An FPGA-based Overlay Accelerator for Privacy Preserving Machine Learning with Homomorphic Encryption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CIVIC-FPGA: A Trusted FPGA Design Validation by Multi-Tenant Cloud Providers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Banquet Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Will AI be all we need to program FPGAs by 2030?",
+     "authors": [
+      "Gabriel Weisz {Gabriel Weisz Dblpdexbajch} [moderator]",
+      "Andrew Putnam {Andrew Putnam Dblpifxficc} [panelist]",
+      "Jose Renau {Jose Renau Dblpibxgajh} [panelist]",
+      "Rama Venkata [panelist]",
+      "Zhiru Zhang {Zhiru Zhang Dblpibxecch} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Lessons from 40 Years of Reconfigurable Computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Architecture",
+   "chairs": [
+    "Ilya Ganusov {Ilya Ganusov Dblpiaxehad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FRIDA: Reconfigurable Arrays for Dynamically Scheduled High-Level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Systolic Sparse Tensor Slices: FPGA Building Blocks for Sparse and Dense AI Acceleration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tile-Level Pipeline for Linear Scalable Stencil Computation on AMD AI Engines",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: High Level Synthesis 2",
+   "chairs": [
+    "Peipei Zhou {Peipei Zhou Dblpbfaxjedg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Unified Framework for Automated Code Transformation and Pragma Insertion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Latency Insensitivity Testing for Dataflow HLS Designs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Loop Fusion in High-Level Synthesis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Applications",
+   "chairs": [
+    "Satwant Singh {Satwant Singh Dblpgfxeacg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HUMA: Heterogeneous, Ultra Low-Latency Model Accelerator for The Virtual Brain on a Versal Adaptive SoC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SAT-Accel: A Modern SAT Solver on a FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-Only Implementation of MIPI C-PHY Receiver Using Blind Oversampling CDR for CMOS Image Sensors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1",
+   "chairs": [
+    "Christophe Bobda {Christophe Bobda Dblpbxchristophebobda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "wa-hls4ml and lui-gnn: A Benchmark and GNN based Surrogate Model for hls4ml Resource and Latency Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "InTRRA: Inter-Task Resource-Repurposing Accelerator for Efficient Transformer Inference on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DPUV4E: High-Throughput DPU Architecture Design for CNN on Versal ACAP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Analysis of GEMM Workloads on the AMD Versal Platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HiGTR: High-Performance FPGA Implementation of Complete GNN-based Trajectory Reconstruction for HEP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA Implementation of a 1D-CNN Modulation Classifier for Radar Signals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RRNS Arith Lib - An Open-Source Redundant Residue Number System Arithmetic VHDL Library",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource Scheduling for Real-Time Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BAQET: BRAM-aware Quantization for Efficient Transformer Inference via Stream-based Architecture on an FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Network Inference in High-Performance Computing: Closing the Gap for FINN based Reconfigurable Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Empirical Comparision of LLM-based Hardware Design and High-level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-Oriented Design Space Exploration of a Real-Time Road Scene Semantic Segmentation Deep Neural Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FMC-LLM: Enabling FPGAs for Efficient Batched Decoding of 70B+ LLMs with a Memory-Centric Streaming Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2",
+   "chairs": [
+    "Ryan Kastner {Ryan Kastner Dblpbfxdcdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enhancing FPGAs with Analog In-Memory Computing Macros",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Measuring the Minimum Power Requirement of FPGA Architectural Specifications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Accelerator Customization in Real-time Safety-critical Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PipeLink: A Pipelined Resource Sharing System for Dataflow High-Level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High Throughput Low Latency Network Intrusion Detection on FPGAs: A Raw Packet Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HEDWIG: Homomorphic Encryption Accelerator Design Using BFV-HPS With HiGh-Speed Fixed-Point Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Seamless Acceleration of Fortran Intrinsics via AMD AI Engines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "No Time to Lose: Enabling Real-Time Fluorescence Lifetime Imaging on Resource-constrained FPGAs Through Efficient Scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Python-Based Accelerator Design and Programming with Allo",
+     "authors": [
+      "Hongzheng Chen {Hongzheng Chen Dblpcdgxggdb} [organizer]",
+      "Niansong Zhang {Niansong Zhang Dblpccjxaeij} [organizer]",
+      "Shaojie Xiang {Shaojie Xiang Dblpcbexjibb} [organizer]",
+      "Zhiru Zhang {Zhiru Zhang Dblpibxecch} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Mastering AI Optimization with Altera's FPGA AI Suite",
+     "authors": [
+      "Cinthya Rosales [organizer]",
+      "Rama Venkata [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Democratizing High-Level Synthesis Research: From Rapid Simulation Tools to ML-Ready Datasets",
+     "authors": [
+      "Cong Hao {Cong Hao Dblpbcjxcafj} [organizer]",
+      "Rishov Sarkar {Rishov Sarkar Dblpdbcxejec} [organizer]",
+      "Stefan Abi-Karam {Stefan Abi-Karam Dblpdbcxefjb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Smart Embedded Vision AI on Microchip FPGAs using VectorBlox Accelerator SDK",
+     "authors": [
+      "Navdhish Gupta [organizer]",
+      "Michie Shiroma [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Weightless Neural Networks: An Efficient Edge Inference Architecture",
+     "authors": [
+      "Lizy K. John {Lizy K. John Dblpjxlizykurianjohn} [organizer]",
+      "Priscila M. V. Lima {Priscila M. V. Lima Dblphfxgbbj} [organizer]",
+      "Felipe M. G. França {Felipe M. G. França Dblpfxfelipemaiagalvaofranca} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "CEDR: A Holistic Software and Hardware Design Environment for Hardware Agnostic Application Development and Deployment on FPGA-Integrated Heterogeneous Systems",
+     "authors": [
+      "Serhan Gener {Serhan Gener Dblpbjhxbcdj} [organizer]",
+      "Sahil Hassan [organizer]",
+      "Ali Akoglu {Ali Akoglu Dblpgdxcadb} [organizer]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphfxjbcyb": "75/912-1",
+  "Dblpdjxcicg": "39/2826",
+  "Dblpchxbdhd": "27/1373",
+  "Dblpdixbjgg": "38/1966",
+  "Dblpdexbajch": "34/10927",
+  "Dblpifxficc": "85/5822",
+  "Dblpibxgajh": "81/6097",
+  "Dblpibxecch": "81/4227",
+  "Dblpiaxehad": "80/4703",
+  "Dblpbfaxjedg": "150/9436",
+  "Dblpgfxeacg": "65/4026",
+  "Dblpbxchristophebobda": "b/ChristopheBobda",
+  "Dblpbfxdcdb": "15/3231",
+  "Dblpcdgxggdb": "236/6631",
+  "Dblpccjxaeij": "229/0489",
+  "Dblpcbexjibb": "214/9811",
+  "Dblpbcjxcafj": "129/2059",
+  "Dblpdbcxejec": "312/4942",
+  "Dblpdbcxefjb": "312/4591",
+  "Dblpjxlizykurianjohn": "j/LizyKurianJohn",
+  "Dblphfxgbbj": "75/6119",
+  "Dblpfxfelipemaiagalvaofranca": "f/FelipeMaiaGalvaoFranca",
+  "Dblpbjhxbcdj": "197/1239",
+  "Dblpgdxcadb": "63/2031"
+ }
+}
