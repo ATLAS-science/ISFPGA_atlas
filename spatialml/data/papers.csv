@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,spatialml2024.txt
+1,2024,talk,Organizing committee,George Constantinides (organizer); Christos-Savvas Bouganis (organizer); Andrew Boutros (organizer),Organizers,,spatialml2024.txt
+1,2024,session,Talks,,,,spatialml2024.txt
+1,2024,keynote,The Architecture and Programming Model for the Groq TSP/LPU,Satnam Singh,Talks,,spatialml2024.txt
+1,2024,keynote,AIR - Spatial Programming for Ryzen AI and Beyond,Samuel Bayliss,Talks,,spatialml2024.txt
+1,2024,talk,Representation Learning for Computation Graphs,Zhiru Zhang,Talks,,spatialml2024.txt
+1,2024,talk,Is it possible to build a multi-FPGA LLM?,Paul Chow,Talks,,spatialml2024.txt
+1,2024,talk,Dynamic DNNs and Runtime Resource Adaptation for Efficient On-Device Inference,Lei Xun,Talks,,spatialml2024.txt
+1,2024,talk,FPGA Architecture for Deep Learning,Vaughn Betz,Talks,,spatialml2024.txt
+1,2024,talk,Robust GNN-based Representation Learning for HLS,Atefeh Sohrabizadeh,Talks,,spatialml2024.txt
+1,2024,talk,FPGAConvNet: Automated Design of Convolutional Neural Network Accelerators for FPGAs,Alex Montgomerie,Talks,,spatialml2024.txt
+1,2024,session,Panel,,,,spatialml2024.txt
+1,2024,panel,Opportunities & Challenges for Working Across Abstraction Layers for DL,Jason Anderson (panelist); Jason Cong (panelist); Stephen Neuendorffer (panelist); Theo Drane (panelist); Wayne Luk (panelist),Panel,,spatialml2024.txt

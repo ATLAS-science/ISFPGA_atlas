@@ -1,0 +1,22 @@
+# Settings of the Spatial ML atlas. It has no repository of its own: it lives in the folder spatialml/ of the ISFPGA atlas,
+# and its page is docs/spatialml/ (build: ATLAS_SUB=spatialml).
+id: spatialml
+short: "Spatial ML"
+name: "Workshop on Spatial Machine Learning: Architectures, Designs, EDA, and Software"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ISFPGA_atlas
+site: https://atlas-science.github.io/ISFPGA_atlas/spatialml/
+intro: >-
+  Every circle is a person who took part in Spatial ML, the Workshop on Spatial Machine Learning: Architectures, Designs, EDA, and Software:
+  a workshop on machine learning on spatial hardware: chips where many small units work at the same time, each on its own part of the task. It met once, with ISFPGA 2024.
+  It has its own organizers. The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the talks come from the page of the workshop (https://sites.google.com/view/isfpga24-spatialml/schedule).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

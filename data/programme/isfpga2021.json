@@ -1,0 +1,397 @@
+{
+ "year": 2021,
+ "source": "https://www.isfpga.org/past/fpga2021/program/",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "FPGA Architecture",
+   "chairs": [
+    "Ilya Ganusov {Ilya Ganusov Dblpiaxehad}",
+    "Raymond Nijssen {Raymond X. Nijssen Dblpchxbdhd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Top-down Physical Design of Soft Embedded FPGA Fabrics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NetCracker: A Peek into the Routing Architecture of Xilinx 7-Series FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tensor Slices to the Rescue: Supercharging ML Acceleration on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Global Is the New Local: FPGA Architecture at 5nm and Beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FABulous: An Embedded FPGA Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stratix 10 NX Architecture and Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Paul Chow {Paul Chow Dblpcxpaulchow}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Scientific Applications of FPGAs at the LHC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Abstractions and Tools",
+   "chairs": [
+    "Eli Bozorgzadeh {Elaheh Bozorgzadeh Dblpbxelahehbozorgzadeh}",
+    "Sabya Das {Sabya Das Dblpbhhxjeai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ThunderGP: HLS-based Graph Processing Framework on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AutoBridge: Coupling Coarse-Grained Floorplanning and Pipelining for High-Frequency HLS Design on Multi-Die FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AutoSA: A Polyhedral Compiler for High-Performance Systolic Arrays on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Demystifying the Memory System of Modern Datacenter FPGAs for Software Programmers through Microbenchmarking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HBM Connect: High-Performance HLS Interconnect for FPGA HBM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PRGA: An Open-Source FPGA Research and Prototyping Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interactive Debugging at IP Block Interfaces in FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning and Supporting Algorithms",
+   "chairs": [
+    "Mohamed Abdelfattah {Mohamed S. Abdelfattah Dblpbcexhajf}",
+    "Caiwen Ding {Caiwen Ding Dblpbhfxceij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GraSU: A Fast Graph Update Library for FPGA-based Dynamic Graph Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Folded Integer Multiplication for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FracBNN: Accurate and FPGA-Efficient Binary Neural Networks with Fractional Activations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DYNAMAP: Dynamic Algorithm Mapping Framework for Low Latency CNN Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "S2N2: A FPGA Accelerator for Streaming Spiking Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CoDeNet: Efficient Deployment of Input-Adaptive Object Detection on Embedded FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient FPGA Modular Multiplication Implementation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Are We Alone? Searching for ET with FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Ann Ramirez",
+    "Satwant Singh {Satwant Singh Dblpgfxeacg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reconfigurable Acceleration of Short Read Mapping with Biological Consideration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An FPGA-based 7-ENOB 600 MSample/s ADC without any External Components",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Framework for Customizable FPGA-based Image Registration Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NASCENT: Near-Storage Acceleration of Database Sort on SmartSSD",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MOCHA: Multinode Cost Optimization in Heterogeneous Clouds with Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design Principles for Packet Deparsers on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Probabilistic Optimization for High-Level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Framework for Optimizing GCN Inference on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clockwork: Resource-Efficient Static Scheduling for Multi-Rate Image Processing Applications on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LEAP: A Deep Learning based Aging-Aware Architecture Exploration Framework for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling FPGA-Based Systems via Few-Shot Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "APCNN: Explore Multi-Layer Cooperation for CNN Optimization and Acceleration on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ScalaBFS: A Scalable BFS Accelerator on FPGA-HBM Platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AutoDSE: Enabling Software Programmers Design Efficient FPGA Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SWIFT: Small-World-based Structural Pruning to Accelerate DNN Inference on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fuzzing High-Level Synthesis Tools",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RIFL: A Reliable Link Layer Network Protocol for FPGA-to-FPGA Communication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Stealing Neural Network Structure through Remote FPGA Side-channel Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring PGAS Communication for Heterogeneous Clusters with FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extending High-Level Synthesis for Task-Parallel Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulating and Evaluating a Quaternary Logic FPGA Based on Floating-gate Memories and Voltage Division",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource Sharing in Dataflow Circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Triggered Scheduling: Efficient Detection of Dataflow Network Idleness on Heterogeneous Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Classifying Computations on Multi-Tenant FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NPE: An FPGA-based Overlay Processor for Natural Language Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PyLog: An Algorithm-Centric Python-Based FPGA Programming and Synthesis Flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MLBlocks: FPGA Blocks for Machine Learning Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "3M-AI: A Multi-task and Multi-core Virtualization Framework for Multi-FPGA AI Systems in the Cloud",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Enhancing and Simplifying HLS with Xilinx Vitis Open Source and Silexica Tools",
+     "authors": [
+      "Liam Fitzpatrick {Liam Fitzpatrick Dblphixdbdf} [organizer]",
+      "Luis G. Murillo {Luis Gabriel Murillo Dblpjdxfacj} [organizer]",
+      "Alexandre Isoard {Alexandre Isoard Dblpbgaxhhfg} [organizer]",
+      "Lin-Ya Yu {Lin-Ya Yu Dblpcafxhccd} [organizer]",
+      "DJ Wang [organizer]",
+      "Frederic Rivoallon [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "AI Optimized Intel Stratix 10 NX FPGA",
+     "authors": [
+      "Eriko Nurvitadhi {Eriko Nurvitadhi Dblpedxdaec} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "A Low-Cost Teaching and Research Platform Based on Xilinx RFSoC Technology and the PYNQ Framework",
+     "authors": [
+      "Patrick Lysaght {Patrick Lysaght Dblpaaxeiad} [organizer]",
+      "Robert W. Stewart {Robert W. Stewart Dblpdfxgehd} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Introduction to oneAPI with Intel FPGAs",
+     "authors": [
+      "Susannah Martin [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Neural Network Accelerator Co-Design with FINN",
+     "authors": [
+      "Michaela Blott {Michaela Blott Dblpeaxgeah} [organizer]",
+      "Yaman Umuroglu {Yaman Umuroglu Dblpbffxedjc} [organizer]",
+      "Zaid Al-Ars {Zaid Al-Ars Dblpdaxeebc} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Intel FPGA Devcloud",
+     "authors": [
+      "Lawrence Landis {Lawrence Landis Dblpdajxecji} [organizer]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpiaxehad": "80/4703",
+  "Dblpchxbdhd": "27/1373",
+  "Dblpcxpaulchow": "c/PaulChow",
+  "Dblpbxelahehbozorgzadeh": "b/ElahehBozorgzadeh",
+  "Dblpbhhxjeai": "177/9408",
+  "Dblpbcexhajf": "124/7095",
+  "Dblpbhfxceij": "175/2489",
+  "Dblpgfxeacg": "65/4026",
+  "Dblphixdbdf": "78/3135",
+  "Dblpjdxfacj": "93/5029",
+  "Dblpbgaxhhfg": "160/7756",
+  "Dblpcafxhccd": "205/7223",
+  "Dblpedxdaec": "43/3042",
+  "Dblpaaxeiad": "00/4803",
+  "Dblpdfxgehd": "35/6473",
+  "Dblpeaxgeah": "40/6407",
+  "Dblpbffxedjc": "155/4392",
+  "Dblpdaxeebc": "30/4412",
+  "Dblpdajxecji": "309/4298"
+ }
+}

@@ -1,0 +1,53 @@
+# ISFPGA 2000
+# source: https://dblp.org/db/conf/fpga/fpga2000.html (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://cecs.uci.edu/~papers/compendium94-03/papers/2000/fpga00/htmfiles/sun_sgi/frames/fpgatoc.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 23 papers of the proceedings placed in their sessions, 0 talks only in the programme, 17 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@poster Coarse-grained carry architecture for FPGA | Hyuk-Jun Lee {Hyuk-Jun Lee Dblphfxhac}; Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}
+@poster Cost minimization of partitioned circuits with complex resource constraints in FPGAs | Yu-Chung Lin {Yu-Chung Lin Dblphdxeeff}; Su-Feng Tseng {Su-Feng Tseng Dblphjxcfbh}; Tsai-Ming Hsieh {Tsai-Ming Hsieh Dblpcexbhb}
+@poster Algorithm analysis and mapping environment for adaptive computing systems | Eric K. Pauer {Eric K. Pauer Dblpjcxcaeb}; Paul D. Fiore {Paul D. Fiore Dblpchxcejf}; John M. Smith {John M. Smith Dblpjbxecaf}; Cory S. Myers {Cory S. Myers Dblpfaxggje}
+@poster Determining the optimum extended instruction-set architecture for application specific reconfigurable VLIW CPUs | Cesare Alippi {Cesare Alippi Dblpiexgddh}; William Fornaciari {William Fornaciari Dblpbgxejej}; Laura Pozzi {Laura Pozzi Dblppxlaurapozzi}; Mariagiovanna Sami {Mariagiovanna Sami Dblpagxbbab}
+@poster Design and implementation of an FPGA based processor for compressed images | V. S. Balakrishnan {V. S. Balakrishnan Dblpicxcaij}; Hardy J. Pottinger {Hardy J. Pottinger Dblpiaxcjc}; Fikret Erçal {Fikret Erçal Dblpeaxcich}; Mukesh Agarwal {Mukesh Agarwal Dblpaaxgjei}
+@poster An FPGA-based genetic algorithm machine | Barry Shackleford {Barry Shackleford Dblpdjxcfce}; Etsuko Okushi {Etsuko Okushi Dblpcbxdfjc}; Mitsuhiro Yasuda {Mitsuhiro Yasuda Dblpbixcgde}; Hisao Koizumi {Hisao Koizumi Dblphjxcheg}; Katsuhiko Seo {Katsuhiko Seo Dblpcaxgdbc}; Takashi Iwamoto {Takashi Iwamoto Dblpicxfjac}; Hiroto Yasuura {Hiroto Yasuura Dblpedxebej}
+@poster FPGA clock management for low power applications | Ian Brynjolfson {Ian Brynjolfson Dblpiaxbggb}; Zeljko Zilic {Zeljko Zilic Dblphfxbfig}
+@poster FPGA implementation and analysis of image restoration | F. S. Ogrenci {F. S. Ogrenci Dblpiexihb}; Aggelos K. Katsaggelos {Aggelos K. Katsaggelos Dblpkxaggeloskaggelos}; Majid Sarrafzadeh {Majid Sarrafzadeh Dblpsxmajidsarrafzadeh}
+@poster Improving the performance and efficiency of an adaptive amplification operation using configurable hardware | Michael J. Wirthlin {Michael J. Wirthlin Dblpfcxich}; Paul S. Graham {Paul S. Graham Dblpegxbjcb}
+@poster Low power digital design in FPGAs: a study of pipeline architectures implemented in a FPGA using a low supply voltage to reduce power consumption | Andrés D. García {Andrés D. García Dblpjjxcij}; Jean-Luc Danger {Jean-Luc Danger Dblpfcxegij}; Wayne P. Burleson {Wayne P. Burleson Dblpbxwaynepburleson}
+@poster Novel hardware-software architecture for the recursive merge filtering algorithm | Piyush Jamkhandi {Piyush Jamkhandi Dblpbbxcjhd}; Amar Mukherjee {Amar Mukherjee Dblpmxamarmukherjee}; Kunal Mukherjee {Kunal Mukherjee Dblpchxgdfe}; Robert Franceschini {Robert Franceschini Dblphexiia}
+@poster Real-time, frame-rate face detection on a configurable hardware system | Rob McCready {Rob McCready Dblphcxfbij}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}
+@poster Scalable interconnect and power distribution for island-style FPGAs | Herman Schmit {Herman Schmit Dblpsxhermanschmit}; David Whelihan {David Whelihan Dblpiaxdhf}; Peter Kamarchik {Peter Kamarchik Dblpfhxcie}; Frank Gennari {Frank Gennari Dblpidxbffg}
+@poster Reconfigurable target recognition system | Gábor Szedö {Gábor Szedö Dblpejxfjcd}; Sandeep Neema {Sandeep Neema Dblpeixcicf}; Jason Scott {Jason Scott Dblpcfxeife}; Ted Bapty {Ted Bapty Dblpajxfjjf}
+@poster Virtualization of FPGA via segmentation | William Fornaciari {William Fornaciari Dblpbgxejej}; Vincenzo Piuri {Vincenzo Piuri Dblpgcxfhh}; Luigi Ripamonti {Luigi Ripamonti Dblpbfxcgca}
+@poster Synthesis and domain-specific optimization of KressArray-based reconfigurable computing engines | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}; Michael Herz {Michael Herz Dblpbbxcie}; Thomas Hoffmann {Thomas Hoffmann Dblpjdxjbff}; Ulrich Nageldinger {Ulrich Nageldinger Dblphfxbegf}
+@poster Synthesizing full-systolic arrays for matrix product on Xilinx's XC4000(E, EX) FPGAs | Abdelkrim Kamel Oudjida {Abdelkrim Kamel Oudjida Dblpadxedef}; Sabrina Titri {Sabrina Titri Dblpejxgdhb}; Mustapha Hamerlain {Mustapha Hamerlain Dblphaxcbic}
+@session FPGA Architectures | Sinan Kaptanoglu {Sinan Kaptanoglu Dblpbjxdahe}
+The effect of LUT and cluster size on deep-submicron FPGA performance and density | Elias Ahmed {Elias Ahmed Dblpcbxdihf}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}
+Programmable memory blocks supporting content-addressable memory | Frank Heile {Frank Heile Dblphbxbbfc}; Andrew Leaver {Andrew Leaver Dblpijxbghe}; Kerry Veenstra {Kerry Veenstra Dblphjxfieb}
+A novel high throughput reconfigurable FPGA architecture | Amit Singh {Amit Singh Dblpdjxejiayb}; Luca Macchiarulo {Luca Macchiarulo Dblpafxfiac}; Arindam Mukherjee {Arindam Mukherjee Dblpjdxfdfgyb}; Malgorzata Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}
+@session Cryptography | Tom Kean {Tom Kean Dblpdbxfabb}
+An FPGA implementation and performance evaluation of the Serpent block cipher | Adam J. Elbirt {Adam J. Elbirt Dblpegxfeh}; Christof Paar {Christof Paar Dblppxchristofpaar}
+Factoring large numbers with programmable hardware | Hea Joung Kim {Hea Joung Kim Dblpefxggbj}; William H. Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}
+@session Technology Mapping | Mike Bershteyn {Michael Bershteyn Dblphixhia}
+Technology mapping for k/m-macrocell based FPGAs | Jason Cong {Jason Cong Dblpcxjasoncong}; Hui Huang {Hui Huang Dblpddxfhgdyb}; Xin Yuan {Xin Yuan Dblphixhbdyf}
+Technology mapping issues for an FPGA with lookup tables and PLA-like blocks | Alireza Kaviani {Alireza Kaviani Dblpchxeeag}; Stephen Brown {Stephen Dean Brown Dblpbxstephendeanbrown}
+Heterogeneous technology mapping for FPGAs with dual-port embedded memory arrays | Steven J. E. Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}
+Synthesis for FPGAs with embedded memory blocks | Jason Cong {Jason Cong Dblpcxjasoncong}; Kenneth Yan {Kenneth Yan Dblpcexcchb}
+@session Reconfigurable Computing Systems | David Lewis {David M. Lewis Dblpfhxbbbd}
+A reconfigurable multi-function computing cache architecture | Huesung Kim {Huesung Kim Dblpfexbahj}; Arun K. Somani {Arun K. Somani Dblpsxarunksomani}; Akhilesh Tyagi {Akhilesh Tyagi Dblpdcxbifb}
+A C compiler for a processor with a reconfigurable functional unit | Zhi Alex Ye {Zhi Alex Ye Dblpijxgdae}; U. Nagaraj Shenoy {U. Nagaraj Shenoy Dblpchxcagf}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
+@session Panel | 
+@panel The John Henry Syndrome (panel session): humans vs. machines as FPGA designers | Herman Schmit {Herman Schmit Dblpsxhermanschmit}; Ray Andraka {Ray Andraka Dblpedxeea}; Philip Friedin {Philip Friedin Dblpchxejdi}; Satnam Singh {Satnam Singh Dblpdbxdfd}; Tim Southgate {Tim Southgate Dblpiaxffed}
+@session Reconfigurable Computing Applications | Michael Butts {Michael Butts Dblpdgxgccc}
+A representation for dynamic graphs in reconfigurable hardware and its application to fundamental graph algorithms | Lorenz Huelsbergen {Lorenz Huelsbergen Dblpbixbjfg}
+The application of genetic algorithms to the design of reconfigurable reasoning VLSI chips | Moritoshi Yasunaga {Moritoshi Yasunaga Dblphcxeied}; Jung Hwan Kim {Jung Hwan Kim Dblpdbxbcid}; Ikuo Yoshihara {Ikuo Yoshihara Dblphixcfe}
+A benchmark suite for evaluating configurable computing systems--status, reflections, and future directions | S. Kumar {S. Kumar Dblpgexciji}; Luiz Pires {Luiz Pires Dblpgixdcii}; Subburajan Ponnuswamy {Subburajan Ponnuswamy Dblpggxbicb}; C. Nanavati {C. Nanavati Dblpgaxdhfc}; J. Golusky {J. Golusky Dblpiexgcci}; M. Vojta {M. Vojta Dblpgjxhii}; S. Wadi {S. Wadi Dblpgdxgieb}; D. Pandalai {D. Pandalai Dblphgxgffj}; Henk A. E. Spaanenburg {Henk A. E. Spaanenburg Dblpjixgfgd}
+@session Networks and Communications | Ray Andraka {Ray Andraka Dblpedxeea}
+Field programmable port extender (FPX) for distributed routing and queuing | John W. Lockwood {John W. Lockwood Dblpdbxbhbe}; Jonathan S. Turner {Jonathan S. Turner Dblptxjonathansturner}; David E. Taylor {David E. Taylor Dblpfjxgdji}
+Implementing a RAKE receiver for wireless communications on an FPGA-based computer system | Ali M. Shankiti {Ali M. Shankiti Dblpbixbiif}; Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}
+@session Issues in Programmable Routing | Russell Tessier {Russell Tessier Dblpcdxcdfd}
+Generating highly-routable sparse crossbars for PLDs | Guy G. Lemieux {Guy G. Lemieux Dblpjdxgded}; Paul Leventis {Paul Leventis Dblpdjxdgfg}; David M. Lewis {David M. Lewis Dblpfhxbbbd}
+New parallelization and convergence results for NC: a negotiation-based FPGA router | Pak K. Chan {Pak K. Chan Dblpdgxcdfe}; Martine D. F. Schlag {Martine D. F. Schlag Dblpsxmartinedfschlag}
+Automatic generation of FPGA routing architectures from high-level descriptions | Vaughn Betz {Vaughn Betz Dblphgxbfda}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}
+@session Fault Tolerance, Power Estimation, and Placement | Martine Schlag {Martine D. F. Schlag Dblpsxmartinedfschlag}
+Tolerating operational faults in cluster-based FPGAs | Vijay Lakamraju {Vijay Lakamraju Dblpbgxbhhe}; Russell Tessier {Russell Tessier Dblpcdxcdfd}
+Power estimation approach for SRAM-based FPGAs | Karlheinz Weiß {Karlheinz Weiß Dblpfixgdia}; Carsten Oetker {Carsten Oetker Dblpaixfbha}; Igor Katchan {Igor Katchan Dblpdixfhig}; Thorsten Steckstor {Thorsten Steckstor Dblpcgxejdf}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}
+Timing-driven placement for FPGAs | Alexander Marquardt {Alexander Marquardt Dblpggxdeca}; Vaughn Betz {Vaughn Betz Dblphgxbfda}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}

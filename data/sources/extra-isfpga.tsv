@@ -1,0 +1,7 @@
+# Papers of the proceedings that dblp lacks, found in Crossref on 2026-12-22. Read by tools/import_dblp.py.
+# year, key, type, title, authors (Name#dblp person id), pages, link, book
+2001	doi:10.1145/360276.360286	inproceedings	Timing-driven placement for hierarchical programmable logic devices.	Michael Hutton#h/MHutton;Khosrow Adibsamii#;Andrew Leaver#89/1674	3-11	https://doi.org/10.1145/360276.360286	conf/fpga/2001
+2003	doi:10.1145/611817.611836	inproceedings	Placement-driven technology mapping for LUT-based FPGAs.	Joey Y. Lin#04/309;Ashok Jagannathan#33/3802;Jason Cong#c/JasonCong	121-126	https://doi.org/10.1145/611817.611836	conf/fpga/2003
+2003	doi:10.1145/611817.611837	inproceedings	Verifying the correctness of FPGA logic synthesis algorithms.	Boris Ratchev#21/1987;Mike Hutton#h/MHutton;Gregg Baeckler#19/6969;Babette van Antwerpen#	127-135	https://doi.org/10.1145/611817.611837	conf/fpga/2003
+2003	doi:10.1145/611817.611838	inproceedings	Using logic duplication to improve performance in FPGAs.	Karl Schabas#;Stephen D. Brown#b/StephenDeanBrown	136-142	https://doi.org/10.1145/611817.611838	conf/fpga/2003
+2003	doi:10.1145/611817.611862	inproceedings	A high-speed successive erasure BCH decoder architecture.	Thomas Buerner#86/6689	241	https://doi.org/10.1145/611817.611862	conf/fpga/2003

@@ -1,0 +1,38 @@
+# ISFPGA 1995
+# source: https://dblp.org/db/conf/fpga/fpga1995.html (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://cecs.uci.edu/~papers/compendium94-03/papers/1995/fpga95/htmfiles/sun_sgi/frames/fpgatoc.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 24 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session General Purpose Architecture | Tim Southgate {Tim Southgate Dblpiaxffed}
+On Designing ULM-based FPGA Logic Modules | Shashidhar Thakur {Shashidhar Thakur Dblphjxcebd}; D. F. Wong {D. F. Wong Dblpwxmartindfwong}
+Using Architectural "Families" to Increase FPGA Speed and Density | Vaughn Betz {Vaughn Betz Dblphgxbfda}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}
+Design of FPGAs with Area I/O for Field Programmable MCM | Vijayshri Maheshwari {Vijayshri Maheshwari Dblpedxbaga}; Joel Darnauer {Joel Darnauer Dblpifxdbjd}; John Ramirez {John Ramirez Dblpcdxfbbe}; Wayne Wei-Ming Dai {Wayne Wei-Ming Dai Dblpdxwwmdai}
+@session Field-Programmable Systems | Carl Ebeling {Carl Ebeling Dblpexcarlebeling}
+TIERS: Topology Independent Pipelined Routing and Scheduling for VirtualWire Compilation | Charles Selvidge {Charles Selvidge Dblpcfxdbcb}; Anant Agarwal {Anant Agarwal Dblpaxaagarwal}; Matthew Dahl {Matthew Dahl Dblpbaxfgcb}; Jonathan Babb {Jonathan Babb Dblpiaxffhd}
+Logic Partition Orderings for Multi-FPGA Systems | Scott Hauck {Scott Hauck Dblphxscotthauck}; Gaetano Borriello {Gaetano Borriello Dblpbxgborriello}
+Hardware Assists for High Performance Computing Using a Mathematics of Arrays | H. Pottinger {H. Pottinger Dblpjaxfbhg}; W. Eatherton {W. Eatherton Dblpbixgdd}; J. Kelly {J. Kelly Dblphaxbgbj}; T. Schiefelbein {T. Schiefelbein Dblpbhxdigf}; L. R. Mullin {L. R. Mullin Dblpeixdjha}; R. Ziegler {R. Ziegler Dblpbgxgdhc}
+@session Applications I | Pak K. Chan {Pak K. Chan Dblpdgxcdfe}
+High-Energy Physics on DECPeRLe-1 Programmable Active Memory | Laurent Moll {Laurent Moll Dblpbexfaie}; Jean Vuillemin {Jean Vuillemin Dblpghxddf}; Philippe Boucard {Philippe Boucard Dblpchxbdb}
+HGA: A Hardware-Based Genetic Algorithm | Stephen D. Scott {Stephen D. Scott Dblpcexejcg}; Ashok Samal {Ashok Samal Dblpfcxeefe}; Sharad C. Seth {Sharad C. Seth Dblpbfxddhc}
+The Design of RPM: An FPGA-based Multiprocessor Emulator | Koray Öner {Koray Öner Dblphdxgbii}; Luiz André Barroso {Luiz André Barroso Dblpbxluizandrebarroso}; Sasan Iman {Sasan Iman Dblpfcxdbgf}; Jaeheon Jeong {Jaeheon Jeong Dblpgjxggf}; Krishnan Ramamurthy {Krishnan Ramamurthy Dblpbdxgada}; Michel Dubois {Michel Dubois Dblpiaxbidgyb}
+@session Logic Synthesis | Richard Rudell {Richard Rudell Dblpfixcgga}
+Simultaneous Depth and Area Minimization in LUT-based FPGA Mapping | Jason Cong {Jason Cong Dblpcxjasoncong}; Yean-Yow Hwang {Yean-Yow Hwang Dblpeaxdaij}
+Synthesis of Signal Processing Structured Datapaths for FPGAs Supporting RAMs and Busses | Baher Haroun {Baher Haroun Dblpggxbddf}; Behzad Sajjadi {Behzad Sajjadi Dblphexcjab}
+On Nominal Delay Minimization in LUT-based FPGA Technology Mapping | Jason Cong {Jason Cong Dblpcxjasoncong}; Yuzheng Ding {Yuzheng Ding Dblpcexefjb}
+@session Architecture of Special-Purpose Structures | Steve Trimberger {Steven Trimberger Dblpjixbeii}
+Revisiting the Cascade Circuit in Logic Cells of Lookup Table Based FPGAs | Nam Sung Woo {Nam Sung Woo Dblpefxdffh}
+Architecture of Centralized Field-Configurable Memory | Steven J. E. Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}; Zvonko G. Vranesic {Zvonko G. Vranesic Dblpvxzvonkogvranesic}
+A Field-Programmable Mixed-Analog-Digital Array | Paul Chow {Paul Chow Dblpcxpaulchow}; P. Glenn Gulak {P. Glenn Gulak Dblpgxpglenngulak}
+@session Placement, Routing & Testing | Jason Cong {Jason Cong Dblpcxjasoncong}
+PathFinder: A Negotiation-based Performance-driven Router for FPGAs | Larry McMurchie {Larry McMurchie Dblpehxfhha}; Carl Ebeling {Carl Ebeling Dblpexcarlebeling}
+Applications of Slack Neighborhood Graphs to Timing Driven Optimization Problems in FPGAs | Anmol Mathur {Anmol Mathur Dblpeexdhic}; Kuang-Chien Chen {Kuang-Chien Chen Dblpgaxbhaj}; C. L. Liu {C. L. Liu Dblplxclliu}
+Testing of Uncustomized Segmented Channel Field Programmable Gate Arrays | Tong Liu {Tong Liu Dblpdgxfffiyh}; Wei-Kang Huang {Wei-Kang Huang Dblpdixbbba}; Fabrizio Lombardi {Fabrizio Lombardi Dblplxfabriziolombardi}
+@session Multi-FPGA Partitioning | Martine Schlag {Martine D. F. Schlag Dblpsxmartinedfschlag}
+Spectral-Based Multi-Way FPGA Partitioning | Pak K. Chan {Pak K. Chan Dblpdgxcdfe}; Martine D. F. Schlag {Martine D. F. Schlag Dblpsxmartinedfschlag}; Jason Y. Zien {Jason Y. Zien Dblpcixgdjj}
+Multi-way System Partitioning into a Single Type or Multiple Types of FPGAs | Dennis J.-H. Huang {Dennis J.-H. Huang Dblphxdjhhuang}; Andrew B. Kahng {Andrew B. Kahng Dblpkxandrewbkahng}
+Multiple FPGA Partitioning with Performance Optimization | Kalapi Roy-Neogi {Kalapi Roy-Neogi Dblpaaxefbf}; Carl Sechen {Carl Sechen Dblpghxbajh}
+@session Applications and Bit-Serial Synthesis | Sinan Kaptanoglu {Sinan Kaptanoglu Dblpbjxdahe}
+Techniques for FPGA Implementation of Video Compression Systems | Brian Schoner {Brian Schoner Dblpifxgjii}; John D. Villasenor {John D. Villasenor Dblpigxfjae}; Steve Molloy {Steve Molloy Dblpigxbbbf}; Rajeev Jain {Rajeev Jain Dblpeixgeig}
+An SBus Monitor Board | H. A. Xie {H. A. Xie Dblpeaxfeaj}; Kevin E. Forward {Kevin E. Forward Dblpjhxfiae}; K. M. Adams {K. M. Adams Dblpagxffda}; D. Leask {D. Leask Dblpghxgigh}
+High-Level Bit-Serial Datapath Synthesis for Multi-FPGA Systems | Tsuyoshi Isshiki {Tsuyoshi Isshiki Dblpbbxbghi}; Wayne Wei-Ming Dai {Wayne Wei-Ming Dai Dblpdxwwmdai}
+@session Panel | 
+@panel The Architecture/Software Boundary: Motherhood and Lies | Jonathan Rose {Jonathan Rose Dblprxjonathanrose} [panelist]; Tim Southgate {Tim Southgate Dblpiaxffed} [panelist]; Steve Kelem {Steven H. Kelem Dblpafxfefe} [panelist]

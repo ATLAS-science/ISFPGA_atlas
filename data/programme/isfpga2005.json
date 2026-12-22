@@ -1,0 +1,241 @@
+{
+ "year": 2005,
+ "source": "https://www.isfpga.org/past/fpga2005/program.html",
+ "read": "2026-12-22",
+ "note": "Session chairs and poster sessions: Crossref records of the proceedings (https://doi.org/10.1145/1046192).",
+ "sessions": [
+  {
+   "title": "Session 1: New FPGA Architectures",
+   "chairs": [
+    "Carl Ebeling {Carl Ebeling Dblpexcarlebeling}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using bus-based connections to improve field-programmable gate array density for implementing datapath circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Stratix II logic and routing architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HARP: hard-wired routing pattern FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Advances in FPGA CAD",
+   "chairs": [
+    "Jonathan Rose {Jonathan Rose Dblprxjonathanrose}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Skew-programmable clock design for FPGA and skew-aware placement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The effect of post-layout pin permutation on timing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simultaneous timing-driven placement and duplication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Computation Algorithms for FPGAs",
+   "chairs": [
+    "Tom Kean {Tom Kean Dblpdbxfabb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sparse Matrix-Vector multiplication on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Floating-point sparse matrix-vector multiply for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "64-bit floating-point FPGA matrix multiplication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Computation Techniques for FPGAs",
+   "chairs": [
+    "John Wawrzynek {John Wawrzynek Dblpwxjohnwawrzynek}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Instruction set extension with shadow registers for configurable processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An FPGA-based VLIW processor with custom hardware execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Techniques for synthesizing binaries to an advanced register/memory structure",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "FPGA Startups: Diamonds or Dust?",
+     "authors": [
+      "Guy Lemieux {Guy G. Lemieux Dblpjdxgded} [chair]",
+      "John Lockwood {John W. Lockwood Dblpdbxbhbe} [chair]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: New Directions for Programmable Devices",
+   "chairs": [
+    "Steve Trimberger {Steven Trimberger Dblpjixbeii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design of programmable interconnect for sublithographic programmable logic arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of yield loss due to random photolithographic defects in the interconnect structure of FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Soft error rate estimation and mitigation for SRAM-based FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Synthesis and Timing Analysis for FPGAs",
+   "chairs": [
+    "Eric Sather {Eric Sather Dblpeaixgice}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automated synthesis for asynchronous FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient static timing analysis and applications using edge masks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating heuristics in automatically mapping multi-loop applications to FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: FPGA Circuit Design and Layout",
+   "chairs": [
+    "Vaughn Betz {Vaughn Betz Dblphgxbfda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Power modeling and architecture evaluation for FPGA with novel circuits for Vdd programmability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining low-leakage techniques for FPGA routing design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design, layout and verification of an FPGA using automated tools",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Novel FPGA Applications",
+   "chairs": [
+    "Katherine Compton {Katherine Compton Dblpagxcdib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hyper customized processors for bio-sequence database scanning on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient packet classification for network intrusion detection using FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CUSP: a modular framework for high speed network applications on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session: New CAD Techniques and Methods",
+   "chairs": [
+    "Jason Cong {Jason Cong Dblpcxjasoncong}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Poster Session: FPGA Architectures and Circuits",
+   "chairs": [
+    "Guy Lemieux {Guy G. Lemieux Dblpjdxgded}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Poster Session: Novel Applications of Reconfigurability",
+   "chairs": [
+    "Scott Hauck {Scott Hauck Dblphxscotthauck}"
+   ],
+   "items": []
+  }
+ ],
+ "dblp": {
+  "Dblpexcarlebeling": "e/CarlEbeling",
+  "Dblprxjonathanrose": "r/JonathanRose",
+  "Dblpdbxfabb": "31/5011",
+  "Dblpwxjohnwawrzynek": "w/JohnWawrzynek",
+  "Dblpjdxgded": "93/6343",
+  "Dblpdbxbhbe": "31/1714",
+  "Dblpjixbeii": "98/1488",
+  "Dblpeaixgice": "408/6824",
+  "Dblphgxbfda": "76/1530",
+  "Dblpagxcdib": "06/2381",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblphxscotthauck": "h/ScottHauck"
+ }
+}

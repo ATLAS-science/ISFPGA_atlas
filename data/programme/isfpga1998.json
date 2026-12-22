@@ -1,0 +1,236 @@
+{
+ "year": 1998,
+ "source": "https://cecs.uci.edu/~papers/compendium94-03/papers/1998/fpga98/htmfiles/sun_sgi/frames/fpgatoc.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "New FPGA Architectures",
+   "chairs": [
+    "Jonathan Rose {Jonathan Rose Dblprxjonathanrose}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Novel Predictable Segmented FPGA Routing Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "More Wires and Fewer LUTs: A Design Methodology for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizations for a Highly Cost-Efficient Programmable Logic Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Technology Mapping for FPGAs",
+   "chairs": [
+    "Fabrizio Lombardi {Fabrizio Lombardi Dblplxfabriziolombardi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Boolean Matching for Complex PLBs in LUT-based FPGAs with Application to Architecture Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A New Retiming-Based Technology Mapping Algorithm for LUT-based FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multi-FPGA Systems and Other Reprogrammable Architectures",
+   "chairs": [
+    "Steve Trimberger {Steven Trimberger Dblpjixbeii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Hybrid Complete-Graph Partial-Crossbar Routing Architecture for Multi-FPGA Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Managing Pipeline-Reconfigurable FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Configuration Prefetch for Single Context Reconfigurable Coprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Partitioning and Floor Planning for FPGAs",
+   "chairs": [
+    "Jason Cong {Jason Cong Dblpcxjasoncong}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Circuit Partitioning with Complex Resource Constraints in FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Timing Driven Floorplanning on Programmable Hierarchical Targets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fault Detection and Fault Tolerance for FPGAs",
+   "chairs": [
+    "Herman Schmit {Herman Schmit Dblpsxhermanschmit}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bridging Fault Detection in FPGA Interconnects Using IDDQ",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficiently Supporting Fault-Tolerance in FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Evening Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Constraints from Hell: How to Tell Makes a Good FPGA (Panel)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fast CAD Tools for FPGAs",
+   "chairs": [
+    "Carl Ebeling {Carl Ebeling Dblpexcarlebeling}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast Module Mapping and Placement for Datapaths in FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Integrated Tools for Circuit Design with FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fast Routability-Driven Router for FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Time Multiplexed FPGAs",
+   "chairs": [
+    "Sinan Kaptanoglu {Sinan Kaptanoglu Dblpbjxdahe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scheduling Designs into a Time-Multiplexed FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partitioning Sequential Circuits on Dynamically Reconfiguable FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Technology Mapping for FPGAs with Embedded Memory",
+   "chairs": [
+    "Scott Hauck {Scott Hauck Dblphxscotthauck}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SMAP: Heterogeneous Technology Mapping for Area Reduction in FPGAs with Embedded Memory Arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Technology Mapping for FPGAs with Embedded Memory Blocks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Novel FPGA Applications",
+   "chairs": [
+    "Michael Butts {Michael Butts Dblpdgxgccc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Survey of CORDIC Algorithms for FPGA Based Computers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-Based Sonar Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evolving Computer Programs Using Rapidly Reconfigurable Field-Programmable Gate Arrays and Genetic Programming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Programmable Architectures with Special Features",
+   "chairs": [
+    "Dwight Hill {Dwight D. Hill Dblpbfxhdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High-Performance Carry Chains for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Coarse-Grained FPGA Architecture for High-Performance FIR Filtering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An LPGA with Foldable PLA-style Logic Blocks",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblprxjonathanrose": "r/JonathanRose",
+  "Dblplxfabriziolombardi": "l/FabrizioLombardi",
+  "Dblpjixbeii": "98/1488",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpsxhermanschmit": "s/HermanSchmit",
+  "Dblpexcarlebeling": "e/CarlEbeling",
+  "Dblpbjxdahe": "19/3074",
+  "Dblphxscotthauck": "h/ScottHauck",
+  "Dblpdgxgccc": "36/6222",
+  "Dblpbfxhdf": "15/735"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "year": 2012,
+ "source": "http://tcfpga.org/fpga2012/",
+ "read": "2026-12-22",
+ "note": "The programme of 2012 was not found; only the workshop is known, from its own page.",
+ "sessions": [
+  {
+   "title": "Pre-Conference Workshop: FPGAs in 2032: Challenges and Opportunities in the Next 20 Years",
+   "chairs": [
+    "Vaughn Betz {Vaughn Betz Dblphgxbfda}",
+    "Lesley Shannon {Lesley Shannon Dblpecxbbej}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "FPGAs in 2032: Challenges and Opportunities in the Next 20 Years",
+     "authors": [
+      "Misha Burich {Misha Burich Dblpbexcehe} [speaker]",
+      "Bob Blainey {Bob Blainey Dblpbxbobblainey} [speaker]",
+      "Steve Teig {Steve Teig Dblpbdbxdcah} [speaker]",
+      "Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn} [speaker]",
+      "Ivo Bolsens {Ivo Bolsens Dblpdcxiia} [speaker]",
+      "Shep Siegel {Shepard Siegel Dblpbfxhigd} [speaker]",
+      "Peter Cheung {Peter Y. K. Cheung Dblpfexbacj} [speaker]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphgxbfda": "76/1530",
+  "Dblpecxbbej": "42/1149",
+  "Dblpbexcehe": "14/2474",
+  "Dblpbxbobblainey": "b/BobBlainey",
+  "Dblpbdbxdcah": "131/3207",
+  "Dblpfxmichaeljflynn": "f/MichaelJFlynn",
+  "Dblpdcxiia": "32/880",
+  "Dblpbfxhigd": "15/7863",
+  "Dblpfexbacj": "54/1029"
+ }
+}

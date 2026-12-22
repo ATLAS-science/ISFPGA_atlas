@@ -1,0 +1,456 @@
+{
+ "year": 2026,
+ "source": "https://www.isfpga.org/program/",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Industry Talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "An Introduction to Efinix, a new breed of FPGA company",
+     "authors": [
+      "Jay Schleicher {Jay Schleicher Dblpbfxcdbe}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session I: CAD",
+   "chairs": [
+    "Dana How {Dana How Dblpbhfxgcae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardware Accelerated FPGA Divide-and-Conquer Page Placement in Milliseconds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RND: A Mixed-Grained Parallel Routing Framework with Region-based Net Decomposition for UltraScale FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding and Understanding Bugs in FPGA Place-and-Route Engines",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session II: Machine Learning",
+   "chairs": [
+    "George Constantinides {George A. Constantinides Dblpdixbjgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "KANELÉ: Kolmogorov-Arnold Networks for Efficient LUT-based Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CXL-SpecKV: A Disaggregated FPGA Speculative KV-Cache for Datacenter LLM Serving",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling Efficient SpMM for Sparse Attention on GEMM-Optimized Hardware with Block Aggregation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HGQ: High Granularity Quantization for Real-time Neural Networks on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session III: High-Level Synthesis",
+   "chairs": [
+    "John Wickerson {John Wickerson Dblpcbxhjbf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Out with LSQs: Custom Circuits for Memory Access Reordering in Dynamic HLS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EagerlyElastic: Correct-by-Construction Eager Execution in Dynamically-Scheduled HLS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HACE: HLS-Tool-Agnostic CDFG Extraction from RTL Designs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HiLFS: FPGA-Orchestrated File System for High-Level Synthesis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session IV: Industry Track",
+   "chairs": [
+    "Satwant Singh {Satwant Singh Dblpgfxeacg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hyperscale FPGA Engineering Systems at Microsoft",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bridging the Gap: A Module-Context Modeling Methodology for Hyperscale FPGA Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AI-Assisted Copilot Automation for Reliable FPGA Verification at Hyperscale",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Industry Talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Democratizing FPGA-Accelerated Infrastructure for the AI Era: The MangoBoost Perspective",
+     "authors": [
+      "Eriko Nurvitadhi {Eriko Nurvitadhi Dblpedxdaec}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session V: Architecture",
+   "chairs": [
+    "Aman Arora {Aman Arora Dblphfxjbcyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "vFPGA: Towards Sub-µs Reconfiguration via 3D FPGA and Packaging Co-Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TDM Signal Grouping and Package Pin Assignment for 2.5D Multi-FPGA Systems with Lookahead Placement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "UDP: A Universal DSP Packing Framework for Low-bitwidth MAC Acceleration on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VI: Computing Engines",
+   "chairs": [
+    "Viktor Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SORCERI: Streaming Overlay Acceleration for Highly Contracted Electron Repulsion Integral Computations in Quantum Chemistry",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hummingbird+: Advancing FPGA-based LLM Deployment from Research Prototype to Edge Product",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TeLLMe: An Efficient End-to-End Ternary LLM Prefill and Decode Accelerator with Table-Lookup Matmul on Edge FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gatling-V: An FPGA-based RISC-V Vector Core with Single-Issue, Multiple In-Flight Instruction Execution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VII: Applications",
+   "chairs": [
+    "Zhenman Fang {Zhenman Fang Dblpeexbaadc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HERA: A Bandwidth-efficient Accelerator for Fully Homomorphic Encryption on HBM-enabled FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EdgeSort: A Sub-100 ns, Line-Rate FPGA Streaming Sorter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MegaTurbo: A Scalable FPGA-based Engine for MegaFlow Classifier in Open vSwitch",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1",
+   "chairs": [
+    "Andrea Guerrieri {Andrea Guerrieri Dblpbjdxeedc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Attest Like Software: Formally-Verified Software-Programmable Proof of Execution Architecture Using SoC FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A2H-MAS: An Algorithm-to-HLS Multi-Agent System for Automated and Reliable FPGA Implementation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chext: A Domain-specific Language for Safe and Agile Elastic Dataflow Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring Real-Time Power Electronics Simulation on AMD AIEs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Model-Hardware Co-design Framework for Robust and Efficient CNN-Based SAR ATR",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OpenPCIe: An Open-Source PCIe Controller",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CAD-in-the-Cloud: Protecting FPGA Design Privacy via Redacted Netlists",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Striking the Balance: GEMM Performance Optimization Across Generations of Ryzen™ AI NPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chrono-Fabric: A Decoupled Hierarchical Framework for Cycle-Accurate Coordination in Multi-FPGA Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PROM: Protection against Reverse Engineering Attacks through Programmable Logic Macros",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware Software Optimizations for Fast Model Recovery on Reconfigurable Architectures (FPGAs) for Edge and Physical AI",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2",
+   "chairs": [
+    "Tushar Garg {Tushar Garg Dblpjgxcgbh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A High-level Synthesis Toolchain for the Julia Language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Scheduling of Pipelined Dataflow Graphs in MLIR",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Port Memory with Bidirectional Ports for FPGAs Using XOR and LVT Methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NysX: An Accurate and Energy-Efficient FPGA Accelerator for Hyperdimensional Graph Classification at the Edge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Cloud-Native FPGA-Accelerated Framework and Methodology for Hardware Verification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HFRWKV: A High-Performance Fully On-Chip Hardware Accelerator for RWKV",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synchronized CPU-FPGA Tracing for Heterogeneous Platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MARU: An ML-Based Framework for Area Estimation from FPGA Resource Usage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Closing the Loop on FPGA Verification: An Iterative Framework for Maximizing Routing Resource Coverage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis and Optimization of Input-Dependent Stream Processing Pipelines on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 3",
+   "chairs": [
+    "DJ Park"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FARE: A Fine-grained Pipelined Reconfigurable FlashAttention Kernel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Area Efficiency in Synthesizable eFPGA with Multi-output Logic Cell and Domain-Specific Routing Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AgRefactor: Refactoring for HLS Compatibility with a Self-Evolving Agentic Workflow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ViM-Q: Energy Efficient Algorithm-Hardware Co-Design for Dynamically Quantized Vision Mamba Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modulation Recognition in a System-on-Chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CODESCA: Co-Design for Spectral Clustering Acceleration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FlexMSM: A Flexible FPGA-Based Accelerator for Multi-Scalar Multiplication with Reconfigurable Modular Arithmetic and Optimized Pippenger Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hierarchical Methodology for Hardware Design Comparison in HPC Workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RISCBench: Benchmarking RISC-V Orchestration Efficiency in FPGA and FPGA-Like Computing Engines: An Industry Evaluation of Control-Plane Bottlenecks and Sustained Throughput Metrics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "CEDR: A Holistic Software and Hardware Design Environment for Hardware Agnostic Application Development and Deployment on FPGA-Integrated Heterogeneous Systems",
+     "authors": [
+      "Serhan Gener {Serhan Gener Dblpbjhxbcdj} [organizer]",
+      "Sahil Hassan [organizer]",
+      "Ali Akoglu {Ali Akoglu Dblpgdxcadb} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "SODA Synthesizer: Accelerating Artificial Intelligence Applications with an End-to-End Compiler-Based Toolchain",
+     "authors": [
+      "Vito Giovanni Castellana {Vito Giovanni Castellana Dblpbbfxhdea} [organizer]",
+      "Fabrizio Ferrandi {Fabrizio Ferrandi Dblpjdxghad} [organizer]",
+      "Antonino Tumeo {Antonino Tumeo Dblpfdxdgfe} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "REMU: An FPGA-based Open-source Replayable EMUlator for System-level Evaluating and Debugging Processors",
+     "authors": [
+      "Ke Zhang {Ke Zhang Dblpcaxebfcybh} [organizer]",
+      "Guanghui Hu [organizer]",
+      "Panyu Wang {Panyu Wang Dblpdbcxdaae} [organizer]",
+      "Congrong Ye [organizer]",
+      "Congwu Zhang {Congwu Zhang Dblpdbcxdiji} [organizer]",
+      "Yazhou Wang {Yazhou Wang Dblpgcxigdh} [organizer]",
+      "Si Zhang [organizer]",
+      "Shiqi Liu [organizer]",
+      "Bibo Yang {Bibo Yang Dblpbhxfbeb} [organizer]",
+      "Mingyu Chen {Mingyu Chen Dblpgcxfffi} [organizer]"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Building an AI Video Pipeline for Real-Time Classification on Altera Agilex 5",
+     "authors": [
+      "Cinthya Rosales [organizer]",
+      "Rama Venkata [organizer]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbfxcdbe": "15/2314",
+  "Dblpbhfxgcae": "175/6204",
+  "Dblpdixbjgg": "38/1966",
+  "Dblpcbxhjbf": "21/7915",
+  "Dblpgfxeacg": "65/4026",
+  "Dblpedxdaec": "43/3042",
+  "Dblphfxjbcyb": "75/912-1",
+  "Dblppxviktorkprasanna": "p/ViktorKPrasanna",
+  "Dblpeexbaadc": "44/10032",
+  "Dblpbjdxeedc": "193/4432",
+  "Dblpjgxcgbh": "96/2617",
+  "Dblpbjhxbcdj": "197/1239",
+  "Dblpgdxcadb": "63/2031",
+  "Dblpbbfxhdea": "115/7340",
+  "Dblpjdxghad": "93/6703",
+  "Dblpfdxdgfe": "53/3654",
+  "Dblpcaxebfcybh": "20/4152-17",
+  "Dblpdbcxdaae": "312/3004",
+  "Dblpdbcxdiji": "312/3898",
+  "Dblpgcxigdh": "62/8637",
+  "Dblpbhxfbeb": "17/5141",
+  "Dblpgcxfffi": "62/5558"
+ }
+}

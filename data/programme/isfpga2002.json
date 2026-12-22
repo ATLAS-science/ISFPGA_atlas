@@ -1,0 +1,212 @@
+{
+ "year": 2002,
+ "source": "https://www.isfpga.org/past/fpga2002/AdvProg.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Session 1: Interconnect Architecture",
+   "chairs": [
+    "Steve Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interconnect enhancements for a high-speed PLD architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA switch block layout and evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Circuit design of routing switches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Arithmetic",
+   "chairs": [
+    "Tom Kean {Tom Kean Dblpdbxfabb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A faster distributed arithmetic architecture for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient architectures for implementing montgomery modular multiplication and RSA modular exponentiation on reconfigurable logic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A flexible floating-point format for optimizing data-paths and operators in FPGA based DSPs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Physical Design",
+   "chairs": [
+    "Russ Tessier {Russell Tessier Dblpcdxcdfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient circuit clustering for area and power reduction in FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integrated retiming and placement for field programmable gate arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SPFD-based global rewiring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EVE: a CAD tool for manual placement and pipelining assistance of FPGA circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Cellular and Cryptographic Applications",
+   "chairs": [
+    "Scott Hauck {Scott Hauck Dblphxscotthauck}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Application of FPGA technology to accelerate the finite-difference time-domain (FDTD) method",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA implementation of neighborhood-of-four cellular automata random number generators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cryptographic rights management of FPGA intellectual property cores",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Synthesis, Verification and Test",
+   "chairs": [
+    "Jason Cong {Jason Cong Dblpcxjasoncong}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Constrained clock shifting for field programmable gate arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Timing verification of dynamically reconfigurable logic for the xilinx virtex FPGA series",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA test time reduction through a novel interconnect testing scheme",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Architecture Analysis and Automation",
+   "chairs": [
+    "Vaughn Betz {Vaughn Betz Dblphgxbfda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the sensitivity of FPGA architectural conclusions to experimental assumptions, tools, and techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic power consumption in Virtex[tm]-II FPGA family",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic layout of domain-specific reconfigurable subsystems for system-on-a-chip",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Software for Reconfigurable Systems",
+   "chairs": [
+    "Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance-constrained pipelining of software loops onto reconfigurable hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Configuration prefetching techniques for partial reconfigurable coprocessor with relocation and defragmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of quasi-static scheduling techniques in a virtualized reconfigurable machine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incremental reconfiguration of multi-FPGA systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Innovative Applications",
+   "chairs": [
+    "Ray Andraka {Ray Andraka Dblpedxeea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel-beam backprojection: an FPGA implementation optimized for medical imaging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A dynamically reconfigurable adaptive viterbi decoder",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data reorganization engines for the next generation of system-on-a-chip FPGAs",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpwxstevenjewilton": "w/StevenJEWilton",
+  "Dblpdbxfabb": "31/5011",
+  "Dblpcdxcdfd": "23/2353",
+  "Dblphxscotthauck": "h/ScottHauck",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblphgxbfda": "76/1530",
+  "Dblplxmiriamleeser": "l/MiriamLeeser",
+  "Dblpedxeea": "43/440"
+ }
+}

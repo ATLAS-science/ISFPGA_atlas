@@ -1,0 +1,440 @@
+{
+ "year": 2017,
+ "source": "https://www.isfpga.org/past/fpga2017/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Special Session: The Role of FPGAs in Machine Learning",
+   "chairs": [
+    "Andrew Ling {Andrew Ling Dblpbjexdjga}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "The Role of FPGAs in Deep Learning",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Deep Learning: Tutorial and Recent Trends",
+     "authors": [
+      "Song Han {Song Han Dblpiaxiagyd}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Can FPGAs Beat GPUs in Accelerating Next-Generation Deep Neural Networks?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Binarized Convolutional Neural Networks with Software-Programmable FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving the Performance of OpenCL-based FPGA Accelerator for Convolutional Neural Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Frequency Domain Acceleration of Convolutional Neural Networks on CPU-FPGA Shared Memory System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Loop Operation and Dataflow in FPGA Acceleration of Deep Convolutional Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning",
+   "chairs": [
+    "Jason Cong {Jason Cong Dblpcxjasoncong}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An OpenCL™ Deep Learning Accelerator on Arria 10",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FINN: A Framework for Fast, Scalable Binarized Neural Network Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ESE: Efficient Speech Recognition Engine with Sparse LSTM on FPGA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Interconnect and Routing",
+   "chairs": [
+    "Sinan Kaptanoglu {Sinan Kaptanoglu Dblpbjxdahe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Quality-Time Tradeoffs in Component-Specific Mapping: How to Train Your Dynamically Reconfigurable Array of Gates with Outrageous Network-delays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synchronization Constraints for Interconnect Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Corolla: GPU-Accelerated FPGA Routing Based on Subgraph Dynamic Expansion",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture",
+   "chairs": [
+    "Steve Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Don't Forget the Memory: Automatic Block RAM Modelling, Optimization, and Architecture Exploration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Construction of Program-Optimized FPGA Memory Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NAND-NOR: A Compact, Fast, and Delay Balanced FPGA Logic Element",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "120-core microAptiv MIPS Overlay for the Terasic DE5-NET FPGA board",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "CAD Tools",
+   "chairs": [
+    "Lesley Shannon {Lesley Shannon Dblpecxbbej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Parallelized Iterative Improvement Approach to Area Optimization for LUT-Based Technology Mapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Parallel Bandit-Based Approach for Autotuning FPGA Compilation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Banquet Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "FPGAs in the Cloud",
+     "authors": [
+      "George Constantinides {George A. Constantinides Dblpdixbjgg} [chair]",
+      "Andrew Putnam {Andrew Putnam Dblpifxficc} [panelist]",
+      "Wei Qi [panelist]",
+      "Gaurav Singh {Gaurav Singh Dblpahxccacyi} [panelist]",
+      "Mark Shand {Mark Shand Dblpbcxbjeb} [panelist]",
+      "Ling Shao [panelist]",
+      "Richard Veitch [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "High-Level Synthesis -- Tools and Applications",
+   "chairs": [
+    "Stephen Neuendorffer {Stephen Neuendorffer Dblpihxbdgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardware Synthesis of Weakly Consistent C Concurrency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A New Approach to Automatic Memory Banking using Trace-Based Address Mining",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Hazard Resolution for Pipelining Irregular Loops in High-Level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Face Detection on Programmable SoC Using C-Based Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Packet Matching on FPGAs Using HMC Memory: Towards One Million Rules",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Processing Applications",
+   "chairs": [
+    "Nachiket Kapre {Nachiket Kapre Dblpehxfbag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Boosting the Performance of FPGA-based Graph Processor using Hybrid Memory Cube: A Case for Breadth First Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ForeGraph: Exploring Large-scale Graph Processing on Multi-FPGA Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-Accelerated Transactional Execution of Graph Workloads",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtualization and Applications",
+   "chairs": [
+    "John Lockwood {John W. Lockwood Dblpdbxbhbe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enabling Flexible Network FPGA Clusters in a Heterogeneous Cloud Data Center",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy Efficient Scientific Computing on FPGAs using OpenCL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Secure Function Evaluation Using an FPGA Overlay Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPGA Acceleration for Computational Glass-Free Displays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware Acceleration of the Pair-HMM Algorithm for DNA Variant Calling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Measuring the Power-Constrained Performance and Energy Gap between FPGAs and Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Mixed-Signal Data-Centric Reconfigurable Architecture enabled by RRAM Technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Framework for Iterative Stencil Algorithm Synthesis on FPGAs from OpenCL Programming Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scala Based FPGA Design Flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Thermal Flattening in 3D FPGAs Using Embedded Cooling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Machine Learning Framework for FPGA Placement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Precise Coincidence Detection on FPGAs: Three Case Studies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Efficient Design Space Exploration of FPGA-based Accelerators for Streaming HPC Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate and Efficient Hyperbolic Tangent Activation Function on FPGA using the DCT Interpolation Filter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An FPGA Overlay Architecture for Cost Effective Regular Expression Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Storage-Efficient Batching for Minimizing Bandwidth of Fully-Connected Neural Network Layers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Vivado-HLS for Structural Design: a NoC Case Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Generation of Hardware Sandboxes for Trojan Mitigation in Systems on Chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Financial Market Server through Hybrid List Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Modulo Scheduling and Memory Partitioning with Multi-Bank Memory for High-Level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Batch Normalization Free Binarized Convolutional Deep Neural Network on an FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 7.663-TOPS 8.2-W Energy-efficient FPGA Accelerator for Binary Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CPU-FPGA Co-Optimization for Big Data Applications: A Case Study of In-Memory Samtool Sorting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic-Based Multi-stage Streaming Realization of a Deep Convolutional Neural Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "fpgaConvNet: Automated Mapping of Convolutional Neural Networks on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPGA-based Hardware Accelerator for Image Reconstruction in Magnetic Resonance Imaging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ASAP: Accelerated Short Read Alignment on Programmable Hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RxRE: Throughput Optimization for High-Level Synthesis using Resource-Aware Regularity Extraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GRT 2.0: An FPGA-based SDR Platform for Cognitive Radio Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA Implementation of Non-Uniform DFT for Accelerating Wireless Channel Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Convolutional Neural Networks for Data-Flow Graph Mapping on Spatial Programmable Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache Timing Attacks from The SoCFPGA Coherency Port",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Partitioning for Library based Placement on Heterogeneous FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Energy-Efficient Design-Time Scheduler for FPGAs Leveraging Dynamic Frequency Scaling Emulation",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbjexdjga": "194/3960",
+  "Dblpiaxiagyd": "80/806-3",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpbjxdahe": "19/3074",
+  "Dblpwxstevenjewilton": "w/StevenJEWilton",
+  "Dblpecxbbej": "42/1149",
+  "Dblpdixbjgg": "38/1966",
+  "Dblpifxficc": "85/5822",
+  "Dblpahxccacyi": "07/2202-8",
+  "Dblpbcxbjeb": "12/1941",
+  "Dblpihxbdgg": "87/1366",
+  "Dblpehxfbag": "47/5106",
+  "Dblpdbxbhbe": "31/1714",
+  "Dblplxmiriamleeser": "l/MiriamLeeser"
+ }
+}

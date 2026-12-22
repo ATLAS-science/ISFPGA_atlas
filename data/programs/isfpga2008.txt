@@ -1,0 +1,69 @@
+# ISFPGA 2008
+# source: https://dblp.org/db/conf/fpga/fpga2008.html (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# taken from the programme or shown in the atlas of the workshop: Designing with extreme parallelism
+# taken from the programme or shown in the atlas of the workshop: Extreme parallel architectures for the masses
+# programme: https://www.isfpga.org/past/fpga2008/FPGA2008program.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 44 papers of the proceedings placed in their sessions, 6 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Pre-Conference Workshop: Designing with Extreme Parallelism | Guy Lemieux {Guy G. Lemieux Dblpjdxgded}; Tarek El-Ghazawi {Tarek A. El-Ghazawi Dblpextarekaelghazawi}
+@talk Overview | Tarek El-Ghazawi {Tarek A. El-Ghazawi Dblpextarekaelghazawi}
+@talk Catapult C Synthesis: Creating Parallel Hardware from C++ | Andres Takach
+@talk Hybrid CPU/FPGA Computing and Applications: Achieving Performance, Productivity, Portability | Michael Babst
+@talk The Mitrion Virtual Processor: Using FPGAs in HPC | Stefan Mohl {Stefan Mohl Dblpcexbgbd}
+@talk NVIDIA CUDA Software and GPU Parallel Computing Architecture | David Kirk {David Blair Kirk Dblpegxfcej}
+@session Session 1: Physical Design | Jason Cong {Jason Cong Dblpcxjasoncong}
+Architecture-specific packing for virtex-5 FPGAs | Taneem Ahmed {Taneem Ahmed Dblphdxbaeh}; Paul D. Kundarewich {Paul D. Kundarewich Dblpbjxfbig}; Jason Helge Anderson {Jason Helge Anderson Dblpegxehfd}; Brad L. Taylor {Brad L. Taylor Dblpcixbafj}; Rajat Aggarwal {Rajat Aggarwal Dblpdbxbjeg}
+High-quality, deterministic parallel placement for FPGAs on commodity hardware | Adrian Ludwin {Adrian Ludwin Dblpfixcbcf}; Vaughn Betz {Vaughn Betz Dblphgxbfda}; Ketan Padalia {Ketan Padalia Dblphbxgfha}
+Enforcing long-path timing closure for FPGA routing with path searches on clamped lexicographic spirals | Keith So {Keith So Dblpcgxfbff}
+@session Session 2: Technology Mapping | Deming Chen {Deming Chen Dblpdhxbcde}
+Beyond the arithmetic constraint: depth-optimal mapping of logic chains in LUT-based FPGAs | Michael T. Frederick {Michael T. Frederick Dblpjexdgeg}; Arun K. Somani {Arun K. Somani Dblpsxarunksomani}
+WireMap: FPGA technology mapping for improved routability | Stephen Jang {Stephen Jang Dblpeixich}; Billy Chan {Billy Chan Dblpgbxcfef}; Kevin Chung {Kevin Chung Dblpdixbebj}; Alan Mishchenko {Alan Mishchenko Dblpfaxjhg}
+Mapping for better than worst-case delays in LUT-based FPGA designs | Kirill Minkovich {Kirill Minkovich Dblpchxfgg}; Jason Cong {Jason Cong Dblpcxjasoncong}
+@session Session 3: Simulation Acceleration | John Wawrzynek {John Wawrzynek Dblpwxjohnwawrzynek}
+Lithographic aerial image simulation with FPGA-based hardwareacceleration | Jason Cong {Jason Cong Dblpcxjasoncong}; Yi Zou {Yi Zou Dblpbjxcedjyb}
+A complexity-effective architecture for accelerating full-system multiprocessor simulations using FPGAs | Eric S. Chung {Eric S. Chung Dblpcjxdjfa}; Eriko Nurvitadhi {Eriko Nurvitadhi Dblpedxdaec}; James C. Hoe {James C. Hoe Dblpddxdjga}; Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}; Ken Mai {Ken Mai Dblpcaxfbd}
+A-Ports: an efficient abstraction for cycle-accurate performance models on FPGAs | Michael Pellauer {Michael Pellauer Dblpccxdjgj}; Muralidaran Vijayaraghavan {Muralidaran Vijayaraghavan Dblpghxdaig}; Michael Adler {Michael Adler Dblpcbxcbib}; Arvind {Arvind Dblpaxarvind}; Joel S. Emer {Joel S. Emer Dblphdxccdb}
+@session Session 4: Synthesis at Higher-Level Abstractions | Satnam Singh {Satnam Singh Dblpdbxdfd}
+Efficient ASIP design for configurable processors with fine-grained resource sharing | Quang Dinh {Quang Dinh Dblpgexdahi}; Deming Chen {Deming Chen Dblpdhxbcde}; Martin D. F. Wong {D. F. Wong Dblpwxmartindfwong}
+Pattern-based behavior synthesis for FPGA resource reduction | Jason Cong {Jason Cong Dblpcxjasoncong}; Wei Jiang {Wei Jiang Dblpcbxdidjydf}
+C is for circuits: capturing FPGA circuits as sequential code for portability | Scott Sirowy {Scott Sirowy Dblpjixefib}; Greg Stitt {Greg Stitt Dblpbfxbggh}; Frank Vahid {Frank Vahid Dblpvxfrankvahid}
+@session Evening Panel | 
+@panel Extreme Parallel Architectures for the Masses | Guy Lemieux {Guy G. Lemieux Dblpjdxgded} [organizer]; Tarek El-Ghazawi {Tarek A. El-Ghazawi Dblpextarekaelghazawi} [organizer]; Martin Langhammer {Martin Langhammer Dblpigxeadg} [panelist]; David Kirk {David Blair Kirk Dblpegxfcej} [panelist]; Mike Butts {Michael Butts Dblpdgxgccc} [panelist]; Fabrizio Petrini {Fabrizio Petrini Dblpibxfbcd} [panelist]; Thomas Sterling {Thomas L. Sterling Dblpdexcgdf} [panelist]
+@session Session 5: Architecture Tools | Steve Trimberger {Steven Trimberger Dblpjixbeii}
+TORCH: a design tool for routing channel segmentation in FPGAs | Mingjie Lin {Mingjie Lin Dblpjcxdcca}; Abbas El Gamal {Abbas El Gamal Dblpgxabbaselgamal}
+Modeling routing demand for early-stage FPGA architecture development | Wei Mark Fang {Wei Mark Fang Dblpdgxbdfc}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}
+Area and delay trade-offs in the circuit and architecture design of FPGAs | Ian Kuon {Ian Kuon Dblpidxdahf}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}
+Trace-based framework for concurrent development of process and FPGA architecture considering process variation and reliability | Lerong Cheng {Lerong Cheng Dblpdexfacc}; Yan Lin {Yan Lin Dblpchxfigyb}; Lei He {Lei He Dblphfxfghdyb}
+@session Session 6: Architecture | Guy Lemieux {Guy G. Lemieux Dblpjdxgded}
+A novel FPGA logic block for improved arithmetic performance | Hadi Parandeh-Afshar {Hadi Parandeh-Afshar Dblpjcxdbfc}; Philip Brisk {Philip Brisk Dblpbcxchbb}; Paolo Ienne {Paolo Ienne Dblpixpienne}
+Architectural improvements for field programmable counter arrays: enabling efficient synthesis of fast compressor trees on FPGAs | Alessandro Cevrero {Alessandro Cevrero Dblpjcxgjbg}; Panagiotis Athanasopoulos {Panagiotis Athanasopoulos Dblpigxbhh}; Hadi Parandeh-Afshar {Hadi Parandeh-Afshar Dblpjcxdbfc}; Ajay Kumar Verma {Ajay Kumar Verma Dblpdexjhbg}; Philip Brisk {Philip Brisk Dblpbcxchbb}; Frank K. Gürkaynak {Frank K. Gürkaynak Dblpcixgchc}; Yusuf Leblebici {Yusuf Leblebici Dblplxyusufleblebici}; Paolo Ienne {Paolo Ienne Dblpixpienne}
+The amorphous FPGA architecture | Mingjie Lin {Mingjie Lin Dblpjcxdcca}
+@session Session 7: Reconfigurable Computing | Peter Cheung {Peter Y. K. Cheung Dblpfexbacj}
+Reconfigurable computing for learning Bayesian networks | Narges Bani Asadi {Narges Bani Asadi Dblpjfxbdih}; Teresa H. Meng {Teresa H. Meng Dblpmxteresahymeng}; Wing Hung Wong {Wing Hung Wong Dblpbbxgdcj}
+HybridOS: runtime support for reconfigurable accelerators | John H. Kelm {John H. Kelm Dblpjfxa}; Steven S. Lumetta {Steven S. Lumetta Dblplxstevenslumetta}
+Vector processing as a soft-core CPU accelerator | Jason Yu {Jason Yu Dblpjfxbeji}; Guy G. Lemieux {Guy G. Lemieux Dblpjdxgded}; Christopher Eagleston {Christopher Eagleston Dblpdfxdhff}
+@session Session 8: Random Number Generators | Steve Neuendorffer {Stephen Neuendorffer Dblpihxbdgg}
+FPGA-optimised high-quality uniform random number generators | David B. Thomas {David B. Thomas Dblpjdxedi}; Wayne Luk {Wayne Luk Dblplxwayneluk}
+A hardware framework for the fast generation of multiple long-period random number streams | Ishaan L. Dalal {Ishaan L. Dalal Dblpdgxceg}; Deian Stefan {Deian Stefan Dblpjbxgbbi}
+@session Poster Session 1: Architecture and CAD | Kia Bazargan {Kia Bazargan Dblpbxkiabazargan}
+@poster Efficient tiling patterns for reconfigurable gate arrays | Sumanta Chaudhuri {Sumanta Chaudhuri Dblpcgxgjgj}; Jean-Luc Danger {Jean-Luc Danger Dblpfcxegij}; Philippe Hoogvorst {Philippe Hoogvorst Dblpdhxeddb}; Sylvain Guilley {Sylvain Guilley Dblpigxcdjg}
+@poster FPGA interconnect design using logical effort | Haile Yu {Haile Yu Dblpgdxffjf}; Yuk Hei Chan {Yuk Hei Chan Dblpbdxcicc}; Philip Heng Wai Leong {Philip Heng Wai Leong Dblpfexccc}
+@poster Speed and yield enhancement by track swapping on critical paths utilizing random variations for FPGAs | Yuuri Sugihara {Yuuri Sugihara Dblpcgxbhcd}; Yohei Kume {Yohei Kume Dblpadxddbd}; Kazutoshi Kobayashi {Kazutoshi Kobayashi Dblpfjxdbff}; Hidetoshi Onodera {Hidetoshi Onodera Dblpdhxbejh}
+@poster Measuring and modeling FPGA clock variability | N. Pete Sedcole {N. Pete Sedcole Dblpjaxbbhi}; Justin S. J. Wong {Justin S. J. Wong Dblpcbexbaaj}; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}
+@poster High-throughput interconnect wave-pipelining for global communication in FPGAs | Terrence S. T. Mak {Terrence S. T. Mak Dblpegxfcia}; N. Pete Sedcole {N. Pete Sedcole Dblpjaxbbhi}; Peter Y. K. Cheung {Peter Y. K. Cheung Dblpfexbacj}; Wayne Luk {Wayne Luk Dblplxwayneluk}
+@poster Configurable decoders with application in fast partial reconfiguration of FPGAs | Matthew Collin Jordan {Matthew Collin Jordan Dblpeaxfjag}; Ramachandran Vaidyanathan {Ramachandran Vaidyanathan Dblpbcxfagc}
+@session Poster Session 2: Computing with Reconfigurable Technology | Mike Wirthlin {Michael J. Wirthlin Dblpfcxich}
+@poster When FPGAs are better at floating-point than microprocessors | Florent de Dinechin {Florent de Dinechin Dblphexbcae}; Jérémie Detrey {Jérémie Detrey Dblphdxcdea}; Octavian Cret {Octavian Cret Dblpaexdcae}; Radu Tudoran {Radu Tudoran Dblpfgxchdf}
+@poster Efficient FPGA implementation of qr decomposition using a systolic array architecture | Xiaojun Wang {Xiaojun Wang Dblpbdxeiib}; Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}
+@poster An integrated debugging environment for FPGA computing platforms | Kevin Camera {Kevin Camera Dblpedxccc}; Robert W. Brodersen {Robert W. Brodersen Dblpfdxdjbh}
+@poster CHiMPS: a high-level compilation flow for hybrid CPU-FPGA architectures | Andrew Putnam {Andrew Putnam Dblpifxficc}; Dave Bennett {Dave Bennett Dblpcixeiba}; Eric Dellinger {Eric Dellinger Dblpigxdbgc}; Jeff Mason {Jeff Mason Dblpfixgjjd}; Prasanna Sundararajan {Prasanna Sundararajan Dblpjcxcfcf}
+@poster Retrieving 3-d information with FPGA-based stream processing | Hidenori Matsubayashi {Hidenori Matsubayashi Dblpcexdcjf}; Shinsuke Nino {Shinsuke Nino Dblpjexbfbd}; Toru Aramaki {Toru Aramaki Dblpcjxdgeh}; Yuichiro Shibata {Yuichiro Shibata Dblphgxjja}; Kiyoshi Oguri {Kiyoshi Oguri Dblpcbxggcd}
+@poster Communication bottleneck in hardware-software partitioning | Maryam Moazeni {Maryam Moazeni Dblpbcxgjia}; Alireza Vahdatpour {Alireza Vahdatpour Dblpfbxficb}; Karthik Gururaj {Karthik Gururaj Dblphaxcffe}; Majid Sarrafzadeh {Majid Sarrafzadeh Dblpsxmajidsarrafzadeh}
+@poster A type system for static typing of a domain-specific language | Paul Edward McKechnie {Paul Edward McKechnie Dblpbcxgjcc}; Nathan A. Lindop {Nathan A. Lindop Dblphhxbdbg}; Wim Vanderbauwhede {Wim Vanderbauwhede Dblpbbxcibf}
+@session Poster Session 3: Applications and Implementations | Mike Hutton {Mike Hutton Dblphxmhutton}
+@poster FPGA based multiple-channel vibration analyzer for industrial applications with reconfigurable post-processing capabilities for automatic failure detection on machinery | Luis Miguel Contreras-Medina {Luis Miguel Contreras-Medina Dblpbbxdefg}; René de Jesús Romero-Troncoso {René de Jesús Romero-Troncoso Dblpcexfbba}; Jose de Jesus Rangel-Magdaleno {Jose de Jesus Rangel-Magdaleno Dblpeaxfefj}; Jesus Roberto Millan-Almaraz {Jesus Roberto Millan-Almaraz Dblphfxgdcb}
+@poster FPGA implementation of a novel algorithm for on-line bar breakage detection on induction motors | Jose de Jesus Rangel-Magdaleno {Jose de Jesus Rangel-Magdaleno Dblpeaxfefj}; René de Jesús Romero-Troncoso {René de Jesús Romero-Troncoso Dblpcexfbba}; Luis Miguel Contreras-Medina {Luis Miguel Contreras-Medina Dblpbbxdefg}; Arturo Garcia-Perez {Arturo Garcia-Perez Dblpdgxcfd}
+@poster Implementing high-speed string matching hardware for network intrusion detection systems | Atul Mahajan {Atul Mahajan Dblpjaxefg}; Benfano Soewito {Benfano Soewito Dblpjexegac}; Sai K. Parsi {Sai K. Parsi Dblpjfxggce}; Ning Weng {Ning Weng Dblpcexdebf}; Haibo Wang {Haibo Wang Dblphbxdfidyf}
+@poster Fpga-based data acquisition system for a positron emission tomography (PET) scanner | Michael Haselman {Michael Haselman Dblpcdxcdbi}; Robert Miyaoka {Robert Miyaoka Dblphjxegfj}; Thomas K. Lewellen {Thomas K. Lewellen Dblpfdxcbfa}; Scott Hauck {Scott Hauck Dblphxscotthauck}
+@poster A pipelined binary tree as a case study on designing efficient circuits for an FPGA in a bram aware design | David Sheldon {David Sheldon Dblpbcxehjb}; Frank Vahid {Frank Vahid Dblpvxfrankvahid}
+@poster From the bitstream to the netlist | Jean-Baptiste Note {Jean-Baptiste Note Dblpihxgigi}; Éric Rannaud {Éric Rannaud Dblpjexggfd}
+@poster Flexible FPGA-based parallel architecture for identification of repetitive sequences in interleaved pulse trains | Amin Ansari {Amin Ansari Dblpbcxchda}; Keyvan Amiri {Keyvan Amiri Dblpicxcjci}

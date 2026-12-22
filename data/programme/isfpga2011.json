@@ -1,0 +1,38 @@
+{
+ "year": 2011,
+ "source": "https://doi.org/10.1145/1950413",
+ "read": "2026-12-22",
+ "note": "The programme of 2011 is no longer on the site; only the workshop and the panel are known from the proceedings.",
+ "sessions": [
+  {
+   "title": "Pre-Conference Workshop",
+   "chairs": [
+    "Jonathan Rose {Jonathan Rose Dblprxjonathanrose}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "The role of FPGAs in a converged future with heterogeneous programmable processors: pre-conference workshop",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Evening Panel",
+   "chairs": [
+    "John Wawrzynek {John Wawrzynek Dblpwxjohnwawrzynek}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Should the academic community launch an open-source FPGA device and tools effort?: evening panel",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblprxjonathanrose": "r/JonathanRose",
+  "Dblpwxjohnwawrzynek": "w/JohnWawrzynek"
+ }
+}

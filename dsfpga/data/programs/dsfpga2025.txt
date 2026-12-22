@@ -1,0 +1,18 @@
+# DS-FPGA 2025 (1st DS-FPGA), held with ISFPGA 2025
+# source: https://sites.google.com/view/domain-spec-fpga-2025/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Abhishek Kumar Jain {Abhishek Kumar Jain Dblpbdcxibad} [organizer]; Aman Arora {Aman Arora Dblphfxjbcyb} [organizer]; Cong Hao {Cong Hao Dblpbcjxcafj} [organizer]; Andrew Schmidt {Andrew Schmidt Dblphfxghjf} [organizer]
+@session Talks | 
+@talk BYOL – Build Your Own Linter - Customized for FPGA PPA metrics | Srinivasan Venkatramanan {Srinivasan Venkatramanan Dblpcjxhigf}
+@talk Deep Learning Optimized FPGA Architecture | Aman Arora {Aman Arora Dblphfxjbcyb}
+@talk A Novel FPGA Simulator Accelerating Reinforcement Learning Based Design of Power Converters | Zhenyu Xu {Zhenyu Xu Dblphgxjdeyh}
+@talk FPGA Cluster-Based Accelerators: Advancing Scientific Computing for Inverse Design | Miaoxiang Yu {Miaoxiang Yu Dblpddjxijif}
+@talk Fast ML for Science benchmarks and architectural implications | Ben Hawks {Ben Hawks Dblpchexdahg}
+@talk Stream-HLS: Towards Automatic Dataflow Acceleration | Suhail Basalama {Suhail Basalama Dblpcidxgjae}
+@talk Seamless acceleration of Fortran intrinsics via AMD AI engines | Nick Brown {Nick Brown Dblpbcdxgbbhyc}
+@talk High-Order Field-Programmable Ising Arrays with In-Memory Computing | Tinish Bhattacharya {Tinish Bhattacharya Dblpcahxdjdf}
+@talk eFPGA++: Automate and Accelerate the Development of Domain Specific FPGAs | Xifan Tang {Xifan Tang Dblpbddxfjbe}
+@session Expert presentations and panel | 
+@panel Experts' presentations and panel on domain-specialized FPGAs | Zhiru Zhang {Zhiru Zhang Dblpibxecch} [panelist]; Philip Leong {Philip Leong Dblpfexccc} [panelist]; Nhan Tran {Nhan Tran Dblpfexfjef} [panelist]; Chris Lavin {Chris Lavin Dblpgjxjade} [panelist]; James Hoe {James Hoe Dblpddxdjga} [panelist]; Ryan Kastner {Ryan Kastner Dblpbfxdcdb} [panelist]; Gabriel Weisz {Gabriel Weisz Dblpdexbajch} [panelist]; Xifan Tang {Xifan Tang Dblpbddxfjbe} [panelist]; Suhaib Fahmy {Suhaib Fahmy Dblpidxcgga} [panelist]; Tao Wei {Tao Wei Dblpgexfajjyb} [panelist]

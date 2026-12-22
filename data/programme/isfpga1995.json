@@ -1,0 +1,219 @@
+{
+ "year": 1995,
+ "source": "https://cecs.uci.edu/~papers/compendium94-03/papers/1995/fpga95/htmfiles/sun_sgi/frames/fpgatoc.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "General Purpose Architecture",
+   "chairs": [
+    "Tim Southgate {Tim Southgate Dblpiaxffed}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On Designing ULM-based FPGA Logic Modules",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Architectural \"Families\" to Increase FPGA Speed and Density",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of FPGAs with Area I/O for Field Programmable MCM",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Field-Programmable Systems",
+   "chairs": [
+    "Carl Ebeling {Carl Ebeling Dblpexcarlebeling}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TIERS: Topology Independent Pipelined Routing and Scheduling for VirtualWire Compilation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Logic Partition Orderings for Multi-FPGA Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware Assists for High Performance Computing Using a Mathematics of Arrays",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications I",
+   "chairs": [
+    "Pak K. Chan {Pak K. Chan Dblpdgxcdfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High-Energy Physics on DECPeRLe-1 Programmable Active Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HGA: A Hardware-Based Genetic Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Design of RPM: An FPGA-based Multiprocessor Emulator",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Logic Synthesis",
+   "chairs": [
+    "Richard Rudell {Richard Rudell Dblpfixcgga}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Simultaneous Depth and Area Minimization in LUT-based FPGA Mapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesis of Signal Processing Structured Datapaths for FPGAs Supporting RAMs and Busses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Nominal Delay Minimization in LUT-based FPGA Technology Mapping",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture of Special-Purpose Structures",
+   "chairs": [
+    "Steve Trimberger {Steven Trimberger Dblpjixbeii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Revisiting the Cascade Circuit in Logic Cells of Lookup Table Based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architecture of Centralized Field-Configurable Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Field-Programmable Mixed-Analog-Digital Array",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Placement, Routing & Testing",
+   "chairs": [
+    "Jason Cong {Jason Cong Dblpcxjasoncong}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PathFinder: A Negotiation-based Performance-driven Router for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applications of Slack Neighborhood Graphs to Timing Driven Optimization Problems in FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Testing of Uncustomized Segmented Channel Field Programmable Gate Arrays",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multi-FPGA Partitioning",
+   "chairs": [
+    "Martine Schlag {Martine D. F. Schlag Dblpsxmartinedfschlag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Spectral-Based Multi-Way FPGA Partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-way System Partitioning into a Single Type or Multiple Types of FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiple FPGA Partitioning with Performance Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications and Bit-Serial Synthesis",
+   "chairs": [
+    "Sinan Kaptanoglu {Sinan Kaptanoglu Dblpbjxdahe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Techniques for FPGA Implementation of Video Compression Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An SBus Monitor Board",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Level Bit-Serial Datapath Synthesis for Multi-FPGA Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "The Architecture/Software Boundary: Motherhood and Lies",
+     "authors": [
+      "Jonathan Rose {Jonathan Rose Dblprxjonathanrose} [panelist]",
+      "Tim Southgate {Tim Southgate Dblpiaxffed} [panelist]",
+      "Steve Kelem {Steven H. Kelem Dblpafxfefe} [panelist]"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpiaxffed": "80/5543",
+  "Dblpexcarlebeling": "e/CarlEbeling",
+  "Dblpdgxcdfe": "36/2354",
+  "Dblpfixcgga": "58/2660",
+  "Dblpjixbeii": "98/1488",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpsxmartinedfschlag": "s/MartineDFSchlag",
+  "Dblpbjxdahe": "19/3074",
+  "Dblprxjonathanrose": "r/JonathanRose",
+  "Dblpafxfefe": "05/5454"
+ }
+}

@@ -1,0 +1,34 @@
+# One row per programme item of DS-FPGA. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://sites.google.com/view/domain-spec-fpga-2025/
+2025	talk	Organizing committee	Abhishek Kumar Jain [organizer]#132/8103;Aman Arora [organizer]#75/912-1;Cong Hao [organizer]#129/2059;Andrew Schmidt [organizer]#75/6795	https://sites.google.com/view/domain-spec-fpga-2025/
+2025	session	Talks		https://sites.google.com/view/domain-spec-fpga-2025/
+2025	talk	BYOL – Build Your Own Linter - Customized for FPGA PPA metrics	Srinivasan Venkatramanan#29/7865	https://sites.google.com/view/domain-spec-fpga-2025/
+2025	talk	Deep Learning Optimized FPGA Architecture	Aman Arora#75/912-1	https://sites.google.com/view/domain-spec-fpga-2025/
+2025	talk	A Novel FPGA Simulator Accelerating Reinforcement Learning Based Design of Power Converters	Zhenyu Xu#76/934-7	https://sites.google.com/view/domain-spec-fpga-2025/
+2025	talk	FPGA Cluster-Based Accelerators: Advancing Scientific Computing for Inverse Design	Miaoxiang Yu#339/8985	https://sites.google.com/view/domain-spec-fpga-2025/
+2025	talk	Fast ML for Science benchmarks and architectural implications	Ben Hawks#274/3076	https://sites.google.com/view/domain-spec-fpga-2025/
+2025	talk	Stream-HLS: Towards Automatic Dataflow Acceleration	Suhail Basalama#283/6904	https://sites.google.com/view/domain-spec-fpga-2025/
+2025	talk	Seamless acceleration of Fortran intrinsics via AMD AI engines	Nick Brown#123/6117-2	https://sites.google.com/view/domain-spec-fpga-2025/
+2025	talk	High-Order Field-Programmable Ising Arrays with In-Memory Computing	Tinish Bhattacharya#207/3935	https://sites.google.com/view/domain-spec-fpga-2025/
+2025	talk	eFPGA++: Automate and Accelerate the Development of Domain Specific FPGAs	Xifan Tang#133/5914	https://sites.google.com/view/domain-spec-fpga-2025/
+2025	session	Expert presentations and panel		https://sites.google.com/view/domain-spec-fpga-2025/
+2025	panel	Experts' presentations and panel on domain-specialized FPGAs	Zhiru Zhang [panelist]#81/4227;Philip Leong [panelist]#54/222;Nhan Tran [panelist]#54/5945;Chris Lavin [panelist]#69/9034;James Hoe [panelist]#33/3960;Ryan Kastner [panelist]#15/3231;Gabriel Weisz [panelist]#34/10927;Xifan Tang [panelist]#133/5914;Suhaib Fahmy [panelist]#83/2660;Tao Wei [panelist]#64/5099-1	https://sites.google.com/view/domain-spec-fpga-2025/
+2026	session	Organizers		https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	Organizing committee	Aman Arora [organizer]#75/912-1;Abhishek Kumar Jain [organizer]#132/8103;Andrew Schmidt [organizer]#75/6795	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	session	Presentations		https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	Self-Implementing FPGA Modules: Seconds-Scale Compilation for the Agentic AI Era	Chris Lavin#69/9034	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	Position: The Need for Ultrafast Training	Duc Hoang#169/3005	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	From HLS-Produced Dataflow Circuits to Efficient FPGA Designs	Lana Josipovic#200/2746	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	Long Distance FPGA Data Transfer Over NoC	Hossein Omidian#141/9280	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	Redefining the FPGA Design Experience: What if EDA runtimes were no longer a problem?	Andrea Guerrieri#193/4432	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	zettEngine: Revisiting LLM Inference as a CXL FPGA-Assisted Memory Systems Problem	Yiwei Yang#	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	Benchmarking StreamNTT with a Verilog-to-Routing Toolchain	Wei He#	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	session	Panel talks		https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	The Datacenter is the Domain: Rethinking 'Domain-Specific' FPGAs for Hyperscale Infrastructure	Andrew Putnam#85/5822	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	FPGA Debugging in the Cloud Era: A Ground Zero Perspective	Tushar Garg#96/2617	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	Algorithms in Logic for Ultra Low Latency Trading	John Lockwood#31/1714	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	Versal Edge: Architecture and Applications	Srini Srinivasan#07/3114	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	Accelerating Bioinformatics on FPGAs: Lessons Learned and Open Challenges	Yatish Turakhia#129/7577	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	Heterogeneous Silicon for Electromagnetic Spectrum Operations	Jason Timpe#	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials
+2026	talk	RISC-V Composable Custom Extensions for FPGA Accelerators	Jan Gray#131/4860	https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials

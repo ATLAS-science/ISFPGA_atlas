@@ -1,0 +1,107 @@
+{
+ "year": 2013,
+ "source": "https://doi.org/10.1145/2435264",
+ "read": "2026-12-22",
+ "note": "The programme of 2013 was not found; the sessions and their chairs are the Crossref records of the proceedings, which do not say which paper belongs to which session.",
+ "sessions": [
+  {
+   "title": "Tutorials on High-Level Synthesis",
+   "chairs": [
+    "James Hoe {James C. Hoe Dblpddxdjga}",
+    "Jason Anderson {Jason Helge Anderson Dblpegxehfd}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Building zynq® accelerators with Vivado® high level synthesis",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Cross-platform FPGA accelerator development using CoRAM and CONNECT",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Harnessing the power of FPGAs using altera's OpenCL compiler",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "High-level synthesis with LegUp: a crash course for users and researchers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Design Studies and Design Methodologies",
+   "chairs": [
+    "James Hoe {James C. Hoe Dblpddxdjga}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Computer-Aided Design Tools",
+   "chairs": [
+    "Deming Chen {Deming Chen Dblpdhxbcde}"
+   ],
+   "items": []
+  },
+  {
+   "title": "FPGA Architecture",
+   "chairs": [
+    "Peter Cheung {Peter Y. K. Cheung Dblpfexbacj}"
+   ],
+   "items": []
+  },
+  {
+   "title": "FPGA Circuitry and Security",
+   "chairs": [
+    "Lei He {Lei He Dblphfxfghdyb}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Applications I",
+   "chairs": [
+    "Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}"
+   ],
+   "items": []
+  },
+  {
+   "title": "CAD for High-Level Synthesis and Debug",
+   "chairs": [
+    "Kia Bazargan {Kia Bazargan Dblpbxkiabazargan}"
+   ],
+   "items": []
+  },
+  {
+   "title": "High-Level Abstractions and Tools",
+   "chairs": [
+    "Mike Hutton {Mike Hutton Dblphxmhutton}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Evening Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Are FPGAs suffering from the innovator's dilemna?",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpddxdjga": "33/3960",
+  "Dblpegxehfd": "46/4753",
+  "Dblpdhxbcde": "37/1234",
+  "Dblpfexbacj": "54/1029",
+  "Dblphfxfghdyb": "75/5673-1",
+  "Dblplxmiriamleeser": "l/MiriamLeeser",
+  "Dblpbxkiabazargan": "b/KiaBazargan",
+  "Dblphxmhutton": "h/MHutton"
+ }
+}

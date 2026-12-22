@@ -1,0 +1,223 @@
+{
+ "year": 2003,
+ "source": "https://www.isfpga.org/past/fpga2003/AdvProg.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Session 1: Novel Architectures",
+   "chairs": [
+    "Michael Butts {Michael Butts Dblpdgxgccc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Architectures and algorithms for synthesizable embedded programmable logic cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The StratixTM routing and logic architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A pipelined configurable gate array for embedded processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Placement",
+   "chairs": [
+    "Vaughn Betz {Vaughn Betz Dblphgxbfda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardware-assisted simulated annealing with application for fast FPGA placement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel placement for field-programmable gate arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "I/O placement for FPGAs with multiple I/O standards",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Routing",
+   "chairs": [
+    "Jason Cong {Jason Cong Dblpcxjasoncong}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Wire type assignment for FPGA routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PipeRoute: a pipelining-aware router for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic, spatial routing for hypergraphs, trees, and meshes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Prototyping, Verification, and Test",
+   "chairs": [
+    "Majid Sarrafzadeh {Majid Sarrafzadeh Dblpsxmajidsarrafzadeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Implementation of BEE: a real-time large-scale hardware emulation engine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-level modeling and FPGA prototyping of microprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing pin and area overhead in fault-tolerant FPGA-based designs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Attack of the Killer Gate Arrays",
+     "authors": [
+      "Michael Butts {Michael Butts Dblpdgxgccc} [moderator]",
+      "Herman Schmit {Herman Schmit Dblpsxhermanschmit} [panelist]",
+      "Steve Trimberger {Steven Trimberger Dblpjixbeii} [panelist]",
+      "Jonathan Rose {Jonathan Rose Dblprxjonathanrose} [panelist]",
+      "Ronnie Vasishta {Ronnie Vasishta Dblpgdxciag} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Logic Synthesis and Mapping",
+   "chairs": [
+    "Steve Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Placement-driven technology mapping for LUT-based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verifying the correctness of FPGA logic synthesis algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using logic duplication to improve performance in FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Device-Level Design",
+   "chairs": [
+    "Guy Lemieux {Guy G. Lemieux Dblpjdxgded}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A scalable 2 V, 20 GHz FPGA using SiGe HBT BiCMOS technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of FPGA interconnect for multilevel metalization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic transistor and physical design of FPGA tiles from an architectural specification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Architecture Analysis and Evaluation",
+   "chairs": [
+    "Sinan Kaptanoglu {Sinan Kaptanoglu Dblpbjxdahe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Architecture evaluation for power-efficient FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Post-placement C-slow retiming for the xilinx virtex FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An FPGA architecture with enhanced datapath functionality",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Innovative Applications",
+   "chairs": [
+    "Ray Andraka {Ray Andraka Dblpedxeea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A fully pipelined memoryless 17.8 Gbps AES-128 encryptor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy-efficient signal processing using FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A methodology to implement block ciphers in reconfigurable hardware and its application to fast and compact AES RIJNDAEL",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdgxgccc": "36/6222",
+  "Dblphgxbfda": "76/1530",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpsxmajidsarrafzadeh": "s/MajidSarrafzadeh",
+  "Dblpsxhermanschmit": "s/HermanSchmit",
+  "Dblpjixbeii": "98/1488",
+  "Dblprxjonathanrose": "r/JonathanRose",
+  "Dblpgdxciag": "63/2806",
+  "Dblpwxstevenjewilton": "w/StevenJEWilton",
+  "Dblpjdxgded": "93/6343",
+  "Dblpbjxdahe": "19/3074",
+  "Dblpedxeea": "43/440"
+ }
+}

@@ -1,0 +1,40 @@
+# ISFPGA 2001
+# source: https://dblp.org/db/conf/fpga/fpga2001.html (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://www.crossref.org/ (read 2026-12-22): 1 works that dblp lacks (data/sources/extra-isfpga.tsv)
+# taken from the programme or shown in the atlas of the workshop: Is marriage in the cards for programmable logic, microprocessors and ASICs?
+# programme: https://www.isfpga.org/past/fpga2001/FinalProg.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 24 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Session 1: Placement and Routing | Carl Ebeling {Carl Ebeling Dblpexcarlebeling}
+Timing-driven placement for hierarchical programmable logic devices | Michael Hutton {Mike Hutton Dblphxmhutton}; Khosrow Adibsamii; Andrew Leaver {Andrew Leaver Dblpijxbghe}
+LRoute: a delay minimal router for hierarchical CPLDs | K. K. Lee {K. K. Lee Dblpfbxifg}; D. F. Wong {D. F. Wong Dblpwxmartindfwong}
+A crosstalk-aware timing-driven router for FPGAs | Steven J. E. Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}
+Runtime and quality tradeoffs in FPGA placement and routing | Chandra Mulpuri {Chandra Mulpuri Dblpiexfcaj}; Scott Hauck {Scott Hauck Dblphxscotthauck}
+@session Session 2: Technology Mapping | Steven Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}
+Performance-driven mapping for CPLD architectures | Deming Chen {Deming Chen Dblpdhxbcde}; Jason Cong {Jason Cong Dblpcxjasoncong}; Milos D. Ercegovac {Milos D. Ercegovac Dblpexmdercegovac}; Zhijun Huang {Zhijun Huang Dblpidxghgg}
+Simultaneous logic decomposition with technology mapping in FPGA designs | Gang Chen {Gang Chen Dblpghxgdidyca}; Jason Cong {Jason Cong Dblpcxjasoncong}
+@session Session 3: Routing Architectures | Tom Kean {Tom Kean Dblpdbxfabb}
+Using sparse crossbars within LUT | Guy G. Lemieux {Guy G. Lemieux Dblpjdxgded}; David M. Lewis {David M. Lewis Dblpfhxbbbd}
+Detailed routing architectures for embedded programmable logic IP cores | Peter Hallschmid {Peter Hallschmid Dblpjgxdhad}; Steven J. E. Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}
+Mixing buffers and pass transistors in FPGA routing architectures | Mike Sheng {Mike Sheng Dblpaixdbda}; Jonathan Rose {Jonathan Rose Dblprxjonathanrose}
+@session Session 4: Applications | Ray Andraka {Ray Andraka Dblpedxeea}
+Reprogrammable network packet processing on the field programmable port extender (FPX) | John W. Lockwood {John W. Lockwood Dblpdbxbhbe}; Naji Naufel {Naji Naufel Dblpcaxjaj}; Jonathan S. Turner {Jonathan S. Turner Dblptxjonathansturner}; David E. Taylor {David E. Taylor Dblpfjxgdji}
+Fast implementations of secret-key block ciphers using mixed inner- and outer-round pipelining | Pawel Chodowiec {Pawel Chodowiec Dblpaaxdfae}; Po Khuon {Po Khuon Dblpejxhcc}; Kris Gaj {Kris Gaj Dblpacxbcig}
+Algorithmic transformations in the implementation of K- means clustering on reconfigurable hardware | Mike Estlick {Mike Estlick Dblpaaxdbje}; Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}; James Theiler {James Theiler Dblphdxfahc}; John J. Szymanski {John J. Szymanski Dblpjexbffg}
+@session Panel | 
+@panel Is Marriage in the Cards for Programmable Logic, Microprocessors, and ASICs? | Sinan Kaptanoglu {Sinan Kaptanoglu Dblpbjxdahe} [moderator]; John East {John East Dblphaxffa} [panelist]; Tim Garverick {Tim Garverick Dblpfjxbgji} [panelist]; Scott Hauck {Scott Hauck Dblphxscotthauck} [panelist]; David Papworth {David B. Papworth Dblpafxgcji} [panelist]; Danesh Tavana {Danesh Tavana Dblpcaxbjfh} [panelist]; Steve Trimberger {Steven Trimberger Dblpjixbeii} [panelist]; Ronnie Vasishta {Ronnie Vasishta Dblpgdxciag} [panelist]
+@session Session 5: Reconfigurable Computing Applications | Steve Trimberger {Steven Trimberger Dblpjixbeii}
+Attacking the semantic gap between application programming languages and configurable hardware | Greg Snider {Greg Snider Dblpefxdajc}; Barry Shackleford {Barry Shackleford Dblpdjxcfce}; Richard J. Carter {Richard J. Carter Dblpacxbbgg}
+Matching and searching analysis for parallel hardware implementation on FPGAs | Pablo Moisset {Pablo Moisset Dblpgixcchh}; Pedro C. Diniz {Pedro C. Diniz Dblpdxpedrocdiniz}; Joonseok Park {Joonseok Park Dblpggxhaed}
+Evaluation of the streams-C C-to-FPGA compiler: an applications perspective | Janette Frigo {Janette Frigo Dblpabxffaf}; Maya B. Gokhale {Maya B. Gokhale Dblphfxchd}; Dominique Lavenier {Dominique Lavenier Dblphjxbedf}
+The effect of reconfigurable units in superscalar processors | Jorge E. Carrillo {Jorge E. Carrillo Dblpgbxfjgf}; Paul Chow {Paul Chow Dblpcxpaulchow}
+@session Session 6: Pipelined Routing Architectures | Andre Dehon {André DeHon Dblpdxadehon}
+Interconnect pipelining in a throughput-intensive FPGA architecture | Amit Singh {Amit Singh Dblpdjxejiayb}; Arindam Mukherjee {Arindam Mukherjee Dblpjdxfdfgyb}; Malgorzata Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}
+The case for registered routing switches in field programmable gate arrays | Deshanand P. Singh {Deshanand P. Singh Dblphexdcbf}; Stephen Dean Brown {Stephen Dean Brown Dblpbxstephendeanbrown}
+@session Session 7: Issues in FPGA-Based Systems | Charles Stroud {Charles E. Stroud Dblpecxdfci}
+Configuration compression for FPGA-based embedded systems | Andreas Dandalis {Andreas Dandalis Dblphjxfijg}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
+A memory coherence technique for online transient error recovery of FPGA configurations | Wei-Je Huang {Wei-Je Huang Dblphbxfcje}; Edward J. McCluskey {Edward J. McCluskey Dblpmxedwardjmccluskey}
+Run-Time defect tolerance using JBits | Prasanna Sundararajan {Prasanna Sundararajan Dblpjcxcfcf}; Steve Guccione {Steve Guccione Dblpgxstevenaguccione}
+@session Session 8: Applications in Image/Video Compression | Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}
+A pipelined architecture for partitioned DWT based lossy image compression using FPGA's | Jörg Ritter {Jörg Ritter Dblpggxbhdiyc}; Paul Molitor {Paul Molitor Dblpmxpmolitor}
+An FPGA-based video compressor for H.263 compatible bit streams | Gerhard Lienhart {Gerhard Lienhart Dblpeaxbibc}; Reinhard Männer {Reinhard Männer Dblpmxrmanner}; Klaus-Henning Noffz {Klaus-Henning Noffz Dblpjfxbbdf}; Ralf Lay {Ralf Lay Dblpchxedaj}
+FPGA implementation of a novel, fast motion estimation algorithm for real-time video compression | Seetharaman Ramachandran {Seetharaman Ramachandran Dblpbgixghjh}; S. Srinivasan {S. Srinivasan Dblpagxgajiyb}

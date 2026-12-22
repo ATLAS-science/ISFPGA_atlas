@@ -1,0 +1,501 @@
+{
+ "year": 2009,
+ "source": "https://www.isfpga.org/past/fpga2009/FPGA2009program.html",
+ "read": "2026-12-22",
+ "note": "The programme does not name the session chairs.",
+ "sessions": [
+  {
+   "title": "Pre-Conference Workshop: Emerging Application Domains: Research Challenges and Opportunities for FPGAs",
+   "chairs": [
+    "Jason Anderson {Jason Helge Anderson Dblpegxehfd}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Can FPGAs Accelerate Data Analytics? A Skeptic's View",
+     "authors": [
+      "Maya Gokhale {Maya B. Gokhale Dblphfxchd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Searching For E.T. With FPGAs",
+     "authors": [
+      "Dan Werthimer {Dan Werthimer Dblpaexigc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Reconfigurable Computing For Personalized Medicine",
+     "authors": [
+      "Narges Bani Asadi {Narges Bani Asadi Dblpjfxbdih}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Fast And Very Accurate Computer System Simulation Via FPGA-Based Acceleration",
+     "authors": [
+      "Derek Chiou {Derek Chiou Dblpagxfcjf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Implementing Line-Rate Services For Gigabit Networks With The NetFPGA",
+     "authors": [
+      "John Lockwood {John W. Lockwood Dblpdbxbhbe}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Low Power Programmable Logic",
+     "authors": [
+      "Ted Speers {Ted Speers Dblpddjxiiga}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1: CAD Tools 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Clock power reduction for virtex-5 FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards automated ECOs in FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Choose-your-own-adventure routing: lightweight load-time defect avoidance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Paper Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SmartOpt: an industrial strength framework for logic synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cholesky decomposition using fused datapath synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diagonal tracks in FPGAs: a performance evaluation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Architecture 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Architectural enhancements in Stratix-IIITM and Stratix-IVTM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards reliable 5Gbps wave-pipelined and 3Gbps surfing interconnect in 65nm FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A comparison of via-programmable gate array logic cell circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: High Performance Computing Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A comparison of CPUs, GPUs, FPGAs, and massively parallel processor arrays for random number generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A high-performance FPGA architecture for restricted boltzmann machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A multi-fpga 10x-real-time high-speed search engine for a 5000-word vocabulary speech recognizer",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Paper Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A high performance fpga-based implementation of position specific iterated blast",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A communication architecture for complex runtime reconfigurable systems and its implementation on spartan-3 FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PERG-Rx: a hardware pattern-matching engine supporting limited regular expressions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-performance, energy-efficient platforms using in-socket FPGA accelerators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Novel Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPGA-based front-end electronics for positron emission tomography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fpga-based face detection system using Haar classifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 17ps time-to-digital converter implemented in 65nm FPGA technology",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Evening Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "CMOS vs. Nano: Comrades or Rivals?",
+     "authors": [
+      "Deming Chen {Deming Chen Dblpdhxbcde} [chair]",
+      "Russell Tessier {Russell Tessier Dblpcdxcdfd} [chair]",
+      "Kaustav Banerjee {Kaustav Banerjee Dblpbjxcjga} [panelist]",
+      "Mojy C. Chian {Mojy C. Chian Dblpajxeggd} [panelist]",
+      "André DeHon {André DeHon Dblpdxadehon} [panelist]",
+      "Shinobu Fujita {Shinobu Fujita Dblpahxgcha} [panelist]",
+      "James Hutchby {James Hutchby Dblpbdxddcc} [panelist]",
+      "Steve Trimberger {Steven Trimberger Dblpjixbeii} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: CAD Tools 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Making good points: application-specific pareto-point generation for design space exploration using statistical methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VPR 5.0: FPGA cad and architecture exploration tools with single-driver routing, heterogeneity and process scaling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA technology mapping with encoded libraries andstaged priority cuts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable don't-care-based logic optimization and resynthesis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Paper Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HW/SW methodologies for synchronization in FPGA multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic bus macro placement for partially reconfigurable FPGA designs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bus mastering PCI express in an FPGA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Architecture 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPCNA: a field programmable carbon nanotube array",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flexible multi-mode embedded floating-point unit for field programmable gate arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wirelength modeling for homogeneous and heterogeneous FPGA architectural development",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: High Level Synthesis Tools",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SPR: an architecture-adaptive CGRA mapping tool",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesis of reconfigurable high-performance multicore systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Intel® atomTM processor core made FPGA-synthesizable",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Network Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Large-scale wire-speed packet classification on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and scalable packet classification using perfect hash functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1: Processors & CAD Tools",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Soft vector processors vs FPGA custom hardware: measuring and reducing the gap",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data streaming and simd support for the microblaze architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Small scale multiprocessor soft IP (SSM IP): single FPGA chip area and performance evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Customizable bit-width in an OpenMP-based circuit design tool",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revisiting bitwidth optimizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A clustering framework for task partitioning based on function-level data usage analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An intermediate hardware model with load/store unit for C to FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "N-port memory mapping for LUT-based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel placement for FPGAs revisited",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2: Applications 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Simultaneous multi-channel data acquisition with variable sampling frequencies using a scalable adaptive synchronous controller",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance and power of cache-based reconfigurable computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computation reuse in domain-specific optimization of signal recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The input-aware dynamic adaptation of area and performance for reconfigurable accelerator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementation of the reconfiguration port scheduling on the erlangen slot machine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HMMer acceleration using systolic array based reconfigurable architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA implementation of real-time skin color detection with mean-based surface flattening",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Streaming implementation of a sequential decompression algorithm on an FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A parallel/vectorized double-precision exponential core to accelerate computational science applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "32-bit floating-point FPGA gaussian elimination",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Secure True Random Number Generator with Embedded Randomness Testing",
+     "authors": [
+      "Viktor Fischer {Viktor Fischer Dblpfjxcjcg}",
+      "Milos Drutarovsky {Milos Drutarovský Dblpfbxdfhb}",
+      "Nathalie Bochard {Nathalie Bochard Dblpcaxdchi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 3: Architectures & Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FPGAs with time-division multiplexed wiring: an architectural exploration and area analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A novel BIST approach for testing input/output buffers in FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Impact and compensation of correlated process variation on ring oscillator based puf",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A novel minloop SB design to improve FPGA routability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-performance, cost-effective heterogeneous 3D FPGA architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Measuring and modeling variabilityusing low-cost FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "3D configuration caching for 2D FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementation of a genetic algorithm on a virtex-ii pro FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Closed-loop modeling of power and temperature profiles of FPGAs",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpegxehfd": "46/4753",
+  "Dblphfxchd": "75/273",
+  "Dblpaexigc": "04/862",
+  "Dblpjfxbdih": "95/1387",
+  "Dblpagxfcjf": "06/5295",
+  "Dblpdbxbhbe": "31/1714",
+  "Dblpddjxiiga": "339/8860",
+  "Dblpdhxbcde": "37/1234",
+  "Dblpcdxcdfd": "23/2353",
+  "Dblpbjxcjga": "19/2960",
+  "Dblpajxeggd": "09/4663",
+  "Dblpdxadehon": "d/ADeHon",
+  "Dblpahxgcha": "07/6270",
+  "Dblpbdxddcc": "13/3322",
+  "Dblpjixbeii": "98/1488",
+  "Dblpfjxcjcg": "59/2926",
+  "Dblpfbxdfhb": "51/3571",
+  "Dblpcaxdchi": "20/3278"
+ }
+}

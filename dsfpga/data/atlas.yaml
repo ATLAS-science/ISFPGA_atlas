@@ -1,0 +1,22 @@
+# Settings of the DS-FPGA atlas. It has no repository of its own: it lives in the folder dsfpga/ of the ISFPGA atlas,
+# and its page is docs/dsfpga/ (build: ATLAS_SUB=dsfpga).
+id: dsfpga
+short: "DS-FPGA"
+name: "Workshop on Domain-Specialized FPGAs"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ISFPGA_atlas
+site: https://atlas-science.github.io/ISFPGA_atlas/dsfpga/
+intro: >-
+  Every circle is a person who took part in DS-FPGA, the Workshop on Domain-Specialized FPGAs:
+  a workshop on FPGAs made for one field of work, for example for neural networks or for trading. It met with ISFPGA in 2025 and 2026.
+  It has its own organizers. The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the talks come from the pages of the workshop (https://sites.google.com/view/domain-spec-fpga-2025/ and https://sites.google.com/view/domain-specialized-fpgas-2026/program-materials).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the titles of the talks of the invited experts of 2025.
+talks_note: >-
+  Keynotes, talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

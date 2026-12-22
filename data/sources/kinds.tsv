@@ -1,0 +1,841 @@
+# Records of dblp that are not full papers. Read by tools/import_dblp.py. Everything not listed here is a paper.
+# poster: one page, "(abstract only)", or shown in a poster session; skip: the programme of the year says it better (all speakers).
+# dblp key, kind, year, pages, title
+conf/fpga/Schmit97	panel	1997	101	Is Reconfigurable Computing Commercially Viable (panel)?
+conf/fpga/RoseKMSVT98	panel	1998	117-119	Constraints from Hell: How to Tell Makes a Good FPGA (Panel).
+conf/fpga/IsshikiSOAK98	poster	1998	255	A New FPGA Architecture for High-Performance bit-Serial Pipeline Datapath (Abstract).
+conf/fpga/Sasaki98	poster	1998	255	A Fast FPGA (FFPGA) Using Active Interconnect (Abstract).
+conf/fpga/WeissKKR98	poster	1998	255	Advantages of the XC6000 Architecture for Embedded System Design (Abstract).
+conf/fpga/ChiricescuV98	poster	1998	256	Design of a Three-Dimensional FPGA for Reconfigurable Computing Machines (Abstract).
+conf/fpga/JeffersonRLNCMZMC98	poster	1998	256	A 100 MHz PLL Implemented on a 100K Gate Programmable Logic Device (Abstract).
+conf/fpga/KrupnovaBS98	poster	1998	256	Block and IP Wrapping for Efficient Design on FPGAs (Abstract).
+conf/fpga/DepreitereMC98	poster	1998	257	GART: A New, Flexible Placement and Routing Tool for Research on FPGA Architectures (Abstract).
+conf/fpga/KoudaK98	poster	1998	257	FPGA Circuit Optimization Based on Block Integration (Abstract).
+conf/fpga/LeeSS98	poster	1998	257	FPGA Logic Block Architecture for Digit-Serial DSP Applications (Abstract).
+conf/fpga/FummiMPS98	poster	1998	258	Minimizing the Application Time for Manufacturer Testing of FPGA (Abstract).
+conf/fpga/LigonMMSSU98	poster	1998	258	Implementation of IEEE Single-Precision Floating-Point Operations on FPGAs (Abstract).
+conf/fpga/MosanyaPS98	poster	1998	258	Hardware Implementation of Generalized Profile Search on the GENSTROM Machine (Abstract).
+conf/fpga/ZhangNY98	poster	1998	258	High-Level Synthesis Using Genetic Algorithms for Dynamically Reconfigurable FPGAs (Abstract).
+conf/fpga/DiesselE98	poster	1998	259	Partial FPGA Rearrangement by Local Repacking (Abstract).
+conf/fpga/JimenezWS98	poster	1998	259	Mapping Multiplication Algorithms into a Family of LUT-based FPGAs (Abstract).
+conf/fpga/ArrigoPCT98	poster	1998	260	Reconfigurable Processing for Robust Navigation and Control (Abstract).
+conf/fpga/MakW98	poster	1998	260	Performance-Driven Board-Level Routing for FPGA-Based Logic Emulation (Abstract).
+conf/fpga/MtibaaAT98	poster	1998	260	Rapid Prototyping of Multi-Recommendation Modem (Abstract).
+conf/fpga/HaenniBMS98	poster	1998	261	RENCO: A Reconfigurable Network Computer (Abstract).
+conf/fpga/MiyamoriO98	poster	1998	261	REMARC: Reconfigurable Multimedia Array Coprocessor (Abstract).
+conf/fpga/NaganoSN98	poster	1998	261	Soft Decision Maximum Likelihood Decoders for Binary Linear Block Codes Implemented on FPGAs (Abstract).
+conf/fpga/CrespoDM98	poster	1998	262	FPGA Implementation of an ATM Traffic Shaper: ATS (Abstract).
+conf/fpga/Carro99	poster	1999	245	Architecture Considerations for Mixed Signals FPGAs.
+conf/fpga/KornmesserKKMRSS99	poster	1999	245	ATLANTIS - A Hybrid Approach Combining the Power of FPGA and RISC Processors Based on CompactPCI.
+conf/fpga/NewA99	poster	1999	245	400-MHz Frequency Counter: A Case Study in Semi-Synchronous Design.
+conf/fpga/NakkarBHSFC99	poster	1999	246	Dynamically Programmable Cache Evaluation and Virtualization.
+conf/fpga/PloogRT99	poster	1999	246	Design Issues in the Development of a JAVA-Processor for Small Embedded Applications.
+conf/fpga/PoskarCM99	poster	1999	246	A Computational Intelligence Based Coarse-Grained Reconfigurable Element.
+conf/fpga/JeongYC99	poster	1999	247	Exploiting Early Partial Reconfiguration of Run-Time Reconfigurable FPGAs in Embedded Systems Design.
+conf/fpga/LachMP99	poster	1999	247	Efficient Support of Hardware Debugging Through FPGA Physical Design Partitioning.
+conf/fpga/Schmit99	poster	1999	247	Extra-Dimensional Island-Style FPGAs.
+conf/fpga/FilippiMPT99	poster	1999	248	FPGA Design Experiences Using the CSELT VIP (TM) Library.
+conf/fpga/LecerfVOA99	poster	1999	248	FPGA Based Computer Vision Camera.
+conf/fpga/SklyarovFMOMLKSNF99	poster	1999	248	FPGA-Targeted Development System for Embedded Applications.
+conf/fpga/AnandKB99	poster	1999	249	Hardware/Software Partitioning Between Microprocessor and Reconfigurable Hardware.
+conf/fpga/Dick99	poster	1999	249	High-Performance 2-D FPGA DCTs Using Polynomial Transforms.
+conf/fpga/NavinerDL99	poster	1999	249	High-Performance Low-Cost Implementation of Two-Dimensional DCT Processor nn FPGA.
+conf/fpga/HwangPM99	poster	1999	250	Hierarchical Placement Directives for Parametric IP Blocks.
+conf/fpga/McCluskey99	poster	1999	250	High Speed Calculation of Cyclic Redundancy Codes.
+conf/fpga/YangF99	poster	1999	250	Implementing an Artificial CPG Using Fine-Grain FPGAs.
+conf/fpga/HoW99	poster	1999	251	Module Generation of High Performance FPGA-Based Multipliers.
+conf/fpga/KrupnovaS99	poster	1999	251	Partitioning Large Designs by Filling PFGA Devices with Hierarchy Blocks.
+conf/fpga/MatsuuraNN99	poster	1999	251	A Method for Implementing Fractal Image Compression on Reconfigurable Architecture.
+conf/fpga/GuccioneL99	poster	1999	252	Run-Time Parameterizable Cores.
+conf/fpga/McCluskey99a	poster	1999	252	Practical Applications of Recursive VHDL Components in FPGA Synthesis.
+conf/fpga/Soulard99	poster	1999	252	Prototyping Board and Development Environment for Rapid Prototyping of Real Time and Regular Digital Signal Processing Application.
+conf/fpga/LalaB99	poster	1999	253	Self-Checking Logic Design for LUT-Based FPGAs.
+conf/fpga/SrinivasanV99	poster	1999	253	Throughput Optimization with Design Space Exploration During Partitioning for Multi-FPGA Architectures.
+conf/fpga/Tommiska99	poster	1999	253	Special Arithmetic Operations on FPGAs.
+conf/fpga/DinechinLM99	poster	1999	254	Towards Adaptable Hierarchical Placement for FPGAs.
+conf/fpga/Koch99	poster	1999	254	Unified Access to Heterogeneous Module Generators.
+conf/fpga/WuSC99	poster	1999	254	Universal Switch Blocks for Three-Dimensional FPGA Design.
+conf/fpga/MurookaTM99	poster	1999	255	Why a CAD-Verified FPGA Makes Routing so Simple and Fast! A Result of Co-Designing FPGAs and CAD Algorithms.
+conf/fpga/NunezFBJ99	poster	1999	255	The X-MatchLITE FPGA-Based Data Compressor.
+conf/fpga/SchmitAFSS00	panel	2000	101	The John Henry Syndrome (panel session)(abstract only): humans vs. machines as FPGA designers.
+conf/fpga/LeeF00	poster	2000	217	Coarse-grained carry architecture for FPGA (poster abstract).
+conf/fpga/LinTH00	poster	2000	217	Cost minimization of partitioned circuits with complex resource constraints in FPGAs (poster abstract).
+conf/fpga/PauerFSM00	poster	2000	217	Algorithm analysis and mapping environment for adaptive computing systems (poster abstract).
+conf/fpga/AlippiFPS00	poster	2000	218	Determining the optimum extended instruction-set architecture for application specific reconfigurable VLIW CPUs (poster abstract).
+conf/fpga/BalakrishnanPEA00	poster	2000	218	Design and implementation of an FPGA based processor for compressed images (poster abstract).
+conf/fpga/ShacklefordOYKSIY00	poster	2000	218	An FPGA-based genetic algorithm machine (poster abstract).
+conf/fpga/BrynjolfsonZ00	poster	2000	219	FPGA clock management for low power applications (poster abstract).
+conf/fpga/OgrenciKS00	poster	2000	219	FPGA implementation and analysis of image restoration.
+conf/fpga/WirthlinG00	poster	2000	219	Improving the performance and efficiency of an adaptive amplification operation using configurable hardware (poster abstract).
+conf/fpga/GarciaDB00	poster	2000	220	Low power digital design in FPGAs (poster abstract): a study of pipeline architectures implemented in a FPGA using a low supply voltage to reduce power consumption.
+conf/fpga/JamkhandiMMF00	poster	2000	220	Novel hardware-software architecture for the recursive merge filtering algorithm (poster abstract).
+conf/fpga/McCreadyR00	poster	2000	221	Real-time, frame-rate face detection on a configurable hardware system (poster abstract).
+conf/fpga/SchmitWKG00	poster	2000	221	Scalable interconnect and power distribution for island-style FPGAs (poster abstract).
+conf/fpga/SzedoNSB00	poster	2000	221	Reconfigurable target recognition system (poster abstract).
+conf/fpga/FornaciariPR00	poster	2000	222	Virtualization of FPGA via segmentation (poster abstract).
+conf/fpga/HartensteinHHN00	poster	2000	222	Synthesis and domain-specific optimization of KressArray-based reconfigurable computing engines (poster abstract).
+conf/fpga/OudjidaTH00	poster	2000	222	Synthesizing full-systolic arrays for matrix product on Xilinx's XC4000(E, EX) FPGAs (poster abstract).
+conf/fpga/KaptanogluEGHTTV01	skip	2001	111	Is marriage in the cards for programmable logic, microprocessors and ASICs?
+conf/fpga/AzharD03	poster	2003	237	FPGA-based design of an evolutionary controller for collision-free robot navigation.
+conf/fpga/BahlP03	poster	2003	237	FPGA implementation of a fast Hadamard transformer for WCDMA.
+conf/fpga/BanerjeeSUHNKBPTA03	poster	2003	237	Making area-performance tradeoffs at the high level using the AccelFPGA compiler for FPGAs.
+conf/fpga/BenkridBD03	poster	2003	238	A logic based approach to hardware abstraction.
+conf/fpga/BenkridCB03	poster	2003	238	Design framework for the implementation of the 2-D orthogonal discrete wavelet transform on FPGA.
+conf/fpga/BenkridSCB03	poster	2003	238	A single-FPGA implementation of image connected component labelling.
+conf/fpga/BilavarnGP03	poster	2003	239	An estimation and exploration methodology from system-level specifications: application to FPGAs.
+conf/fpga/BingemerZG03	poster	2003	239	A granularity-based classification model for systems-on-a-chip.
+conf/fpga/BonatoMFFM03	poster	2003	240	Design of a fingerprint system using a hardware/software environment.
+conf/fpga/BozorgzadehS03	poster	2003	240	Customized regular channel design in FPGAs.
+conf/fpga/CarlettaVKF03	poster	2003	241	Implementation of digital fixed-point approximations to continuous-time IIR filters.
+conf/fpga/ComptonH03	poster	2003	241	Track placement: orchestrating routing structures to maximize routability.
+doi:10.1145/611817.611862	poster	2003	241	A high-speed successive erasure BCH decoder architecture.
+conf/fpga/DehkordiB03	poster	2003	242	Recursive circuit clustering for minimum delay and area.
+conf/fpga/DinizP03	poster	2003	242	Using FPGAs for data and reorganization engines: preliminary results for spatial pointer-based data structures.
+conf/fpga/ElGindyF03	poster	2003	242	On hiding latency in reconfigurable systems: the case of merge-sort for an FPGA-based system.
+conf/fpga/FanZ03	poster	2003	243	Testing for bit error rate in FPGA communication interfaces.
+conf/fpga/GhiasiNBS03	poster	2003	243	On computation and resource management in an FPGA-based computation environment.
+conf/fpga/GuoT03	poster	2003	243	A SC-based novel configurable analog cell.
+conf/fpga/HiltonTH03	poster	2003	244	FPGAs in critical hardware/software systems.
+conf/fpga/HonoreCC03	poster	2003	244	Power-aware architectures and circuits for FPGA-based signal processing.
+conf/fpga/JonesB03	poster	2003	244	An automated and power-aware framework for utilization of IP cores in hardware generated from C descriptions targeting FPGAs.
+conf/fpga/Kocan03	poster	2003	245	Reconfigurable randomized K-way graph partitioning.
+conf/fpga/KundarewichR03	poster	2003	245	Synthetic circuit generation using clustering and iteration.
+conf/fpga/LalaK03	poster	2003	245	An FPGA architecture with built-in error correction capability.
+conf/fpga/PohlMKTL03	poster	2003	246	Lattice adaptive filter implementation for FPGA.
+conf/fpga/QuaglioMVMMPZ03	poster	2003	246	Wireless sensor networks: a power-scalable motion estimation IP for hybrid video coding.
+conf/fpga/RouvroySQL03	poster	2003	247	Design strategies and modified descriptions to optimize cipher FPGA implementations: fast and compact results for DES and triple-DES.
+conf/fpga/SuarisWGC03	poster	2003	247	A physical retiming algorithm for field programmable gate arrays.
+conf/fpga/Tahoori03	poster	2003	248	A high resolution diagnosis technique for open and short defects in FPGA interconnects.
+conf/fpga/Tahoori03a	poster	2003	248	Application-dependent testing of FPGAs for bridging faults.
+conf/fpga/ZhouCYGCMMKG03	poster	2003	248	A four-bit full adder implemented on fast SiGe FPGAs with novel power control scheme.
+conf/fpga/DeHonHRHNRS04	panel	2004	119	What is the right model for programming and using modern FPGAs?
+conf/fpga/Chmelar04	poster	2004	245	Subframe multiplexing for FPGA manufacturing test configuration.
+conf/fpga/RuslanovJ04	poster	2004	245	An FPGA implementation of bene permutation networks.
+conf/fpga/SaifAN04	poster	2004	245	An FPGA implementation of block truncation coding for gray and color images.
+conf/fpga/CarboneS04	poster	2004	246	A flexible hardware architecture for 2-D discrete wavelet transform.
+conf/fpga/LodiGCCTC04	poster	2004	246	Routing architecture for multi-context FPGAs.
+conf/fpga/WozS04	poster	2004	246	A VHDL MPEG-7 shape descriptor extractor.
+conf/fpga/DenningDI04	poster	2004	247	Hardware co-simulation in system generator of the AES-128 encryption algorithm.
+conf/fpga/HinkelbeinKKMM04	poster	2004	247	Using an FPGA coprocessor for improving execution speed of TRT-LUT: one of the feature extraction algorithms for ATLAS LVL2 trigger.
+conf/fpga/SteckenbillerK04	poster	2004	247	Buffer schemes for runtime reconfiguration of function variants in communication systems.
+conf/fpga/CaffarenaBLPN04	poster	2004	248	High-speed systolic array for gene matching.
+conf/fpga/DossR04	poster	2004	248	FPGA-based implementation of single-precision exponential unit.
+conf/fpga/GuoYCHZEDGKM04	poster	2004	248	The gigahertz FPGA: design consideration and applications.
+conf/fpga/JiangTB04	poster	2004	249	High level area, delay and power estimation for FPGAs.
+conf/fpga/KuonER04	poster	2004	249	Transistor grouping and metal layer trade-offs in automatic tile layout of FPGAs.
+conf/fpga/LeeS04	poster	2004	249	Bit-level super-systolic array for FIR filter with a FPGA-based bit-serial semi-systolic multiplier.
+conf/fpga/LiuCCMCS04	poster	2004	250	Fast adders in modern FPGAs.
+conf/fpga/TanakaYK04	poster	2004	250	SPFD-based one-to-many rewiring.
+conf/fpga/ZambrenoSC04	poster	2004	250	Addressing application integrity attacks using a reconfigurable architecture.
+conf/fpga/ChangH04	poster	2004	251	Least-significant bit optimization techniques for FPGAs.
+conf/fpga/DanekK04	poster	2004	251	FPGA modelling for high-performance algorithms.
+conf/fpga/ManojJK04	poster	2004	251	SHAPER: synthesis for hybrid FPGA architectures containing PLA elements using reconvergence analysis.
+conf/fpga/GalanisTTSG04	poster	2004	252	A novel coarse-grain reconfigurable data-path for accelerating DSP kernels.
+conf/fpga/Wirthlin04	poster	2004	252	Improving the reliability of FPGA circuits using triple-modular redundancy (TMR) & efficient voter placement.
+conf/fpga/WolinskiKG04	poster	2004	252	A constraints programming approach to communication scheduling on SoPC architectures.
+conf/fpga/BerubeAM04	poster	2004	253	An FPGA prototype for the experimental evaluation of a multizone network cache.
+conf/fpga/KuonADEC04	poster	2004	253	FPGA-based supercomputing: an implementation for molecular dynamics.
+conf/fpga/SelvakkumaranRRK04	poster	2004	253	Multi-resource aware partitioning algorithms for FPGAs with heterogeneous resources.
+conf/fpga/SadasivamH04	poster	2004	254	Dynamically reconfigurable architecture for high-throughput processing of data centric applications.
+conf/fpga/VinhB04	poster	2004	254	An algorithmic approach by heuristics to dynamical reconfiguration of logic resources on reconfigurable FPGAs.
+conf/fpga/KrishnanGB04	poster	2004	255	Low energy FPGA interconnect design.
+conf/fpga/MehrotraSPCH04	poster	2004	255	FPGA implementation of a high speed network interface card for optical burst switched networks.
+conf/fpga/WunderlichH04	poster	2004	255	In-system FPGA prototyping of an itanium microarchitecture.
+conf/fpga/JaganathanSS04	poster	2004	256	Automatic discovery, selection, and specialization of modules in RCADE.
+conf/fpga/LeonardYS04	poster	2004	256	Online placement infrastructure to support run-time reconfiguration.
+conf/fpga/RoySB04	poster	2004	256	An algorithm for trading off quantization error with hardware resources for MATLAB based FPGA design.
+conf/fpga/KawanamiHNTNSK04	poster	2004	257	Preliminary performance analysis of flex power FPGA, a power reconfigurable device with fine granularity.
+conf/fpga/VermaD04	poster	2004	257	Roving testing using new built-in-self-tester designs for FPGAs.
+conf/fpga/PionteckSSKG04	poster	2004	258	On the design of a function-specific reconfigurable: hardware accelerator for the MAC-layer in WLANs.
+conf/fpga/YangKM04	poster	2004	258	Divide and concatenate: a scalable hardware architecture for universal MAC.
+conf/fpga/BajracharyaSGE04	poster	2004	259	Implementation of elliptic curve cryptosystems over GF(2n) in optimal normal basis on a reconfigurable computer.
+conf/fpga/SantAnnaLM04	poster	2004	259	A left-edge algorithm approach for scheduling and allocation of hardware contexts in dynamically reconfigurable architectures.
+conf/fpga/TodorovichBCV04	poster	2004	259	Power analysis and estimation tool integrated with XPOWER.
+conf/fpga/NasiDKP05	poster	2005	262	Figaro: an automatic tool flow for designs with dynamic reconfiguration (abstract only).
+conf/fpga/SantAnnaLMVFN05	poster	2005	262	A petri-net based Pre-runtime scheduler for dynamically self-reconfiguration of FPGAs (abstract only).
+conf/fpga/AbabeiMB05	poster	2005	263	3D FPGAs: placement, routing, and architecture evaluation (abstract only).
+conf/fpga/KafkaKMM05	poster	2005	263	VPart: an automatic partitioning tool for dynamic reconfiguration (abstract only).
+conf/fpga/OuYangT05	poster	2005	263	A New Universal Test Pattern Auto-generating Approach for FPGA Logic Resources (abstract only).
+conf/fpga/CordesDLG05	poster	2005	264	Enabling a RealTime Solution for Neuron Detection with Reconfigurable Hardware (abstract only).
+conf/fpga/RautelaK05	poster	2005	264	Efficient utilization of heterogeneous routing resources for FPGAs (abstract only).
+conf/fpga/HasegawaADSA05	poster	2005	265	Time-multiplexed execution on the dynamically reconfigurable processor: a performance/cost evaluation.
+conf/fpga/ReddyCSKN05	poster	2005	265	Efficient methodology for detection and correction of SEU-based interconnect errors in FPGAs using partial reconfiguration (abstract only).
+conf/fpga/SharmaEH05	poster	2005	266	Architecture Adaptive Routability-Driven Placement for FPGAs (abstract only).
+conf/fpga/TaghaviGS05	poster	2005	266	Routing algorithms: enhancing routability & enabling ECO (abstract only).
+conf/fpga/FuC05	poster	2005	267	An execution environment for reconfigurable computing (abstract only).
+conf/fpga/HassanAE05	poster	2005	267	A leakage-aware CAD flow for MTCMOS FPGA architectures (abstract only).
+conf/fpga/KrishnanMG05	poster	2005	268	Energy-efficient FPGA interconnect architecture design (abstract only).
+conf/fpga/SmithCC05	poster	2005	268	Exploration of heterogeneous reconfigurable architectures (abstract only).
+conf/fpga/NajibiSNPS05	poster	2005	269	Prototyping globally asynchronous locally synchronous circuits on commercial synchronous FPGAs (abstract only).
+conf/fpga/YujieTC05	poster	2005	269	Domain Specific Non-Uniform Routing Architecture for Embedded Programmable IP Core (abstract only).
+conf/fpga/BenoitTSRC05	poster	2005	270	Dynamic hardware multiplexing for coarse grain reconfigurable architectures.
+conf/fpga/KimRL05	poster	2005	270	3D-SoftChip: a novel 3D vertically integrated adaptive computing system (abstract only).
+conf/fpga/JinPRSK05	poster	2005	271	Soft multiprocessor systems for network applications (abstract only).
+conf/fpga/LyseckyMVV05	poster	2005	271	Firm-core Virtual FPGA for Just-in-Time FPGA Compilation (abstract only).
+conf/fpga/KumarA05	poster	2005	272	Dual-Vt FPGA design for leakage power reduction (abstract only).
+conf/fpga/MondalMD05	poster	2005	272	Hierarchical LUT structures for leakage power reduction (abstract only).
+conf/fpga/MathurAMGBB05	poster	2005	273	SMPS: an FPGA-based prototyping environment for multiprocessor embedded systems (abstract only).
+conf/fpga/BartosinskiDHM05	poster	2005	274	Dynamic reconfiguration in FPGA-based SoC designs (abstract only).
+conf/fpga/RiceKRY05	poster	2005	274	Configurable hardware solutions for computing autocorrelation coefficients: a case study (abstract only).
+conf/fpga/NascimentoMLSF05	poster	2005	275	A partial reconfigurable FPGA implementation for industrial controllers using SFC-petri net description (abstract only).
+conf/fpga/Yong-gangT05	poster	2005	275	Design and implementation of packet classification with FPGA (abstract only).
+conf/fpga/BrownIW05	poster	2005	276	Rapid prototyping of a test harness for forward error correcting codes (abstract only).
+conf/fpga/SimardBLM05	poster	2005	276	A 2005 review of FPGA arithmetic (abstract only).
+conf/fpga/TaherEEG05	poster	2005	276	Image processing library for reconfigurable computers (abstract only).
+conf/fpga/AttigL05	poster	2005	277	A framework for rule processing in reconfigurable network systems (abstract only).
+conf/fpga/HeitheckerE05	poster	2005	277	An FPGA based SDRAM controller with complex QoS scheduling and traffic shaping (abstract only).
+conf/fpga/BenkridB05	poster	2005	278	An integrated framework for the high level design of high performance signal processing circuits on FPGAs (abstract only).
+conf/fpga/El-GhazawiGAMFTECS05	poster	2005	278	Reconfigurable computers: an empirical analysis (abstract only).
+conf/fpga/MorenoPC05	poster	2005	278	A VLIW-based cryptoprocessor on FPGAs architecture and performance issues (abstract only).
+conf/fpga/CatanzaroN05	poster	2005	279	Choice of base revisited: higher radices for FPGA-based floating-point computation (abstract only).
+conf/fpga/LiPS05	poster	2005	279	Accelerating mutual information-based 3D medical image registration with An FPGA computing platform (abstract only).
+conf/fpga/LiberatiPMP05	poster	2005	280	An FPGA generator for multipoint distributed random variables (abstract only).
+conf/fpga/YangJK05	poster	2005	280	A constant array multiplier core generator with dynamic partial evaluation architecture selection (abstract only).
+conf/fpga/HiokiKTNSK06	poster	2006	223	Evaluation of granularity on threshold voltage control in flex power FPGA.
+conf/fpga/MatsumotoKM06	poster	2006	223	FPGAs with multidimensional mesh topology.
+conf/fpga/NakaharaKION06	poster	2006	224	Autonomous-repair cell for fault tolerant dynamic-reconfigurable devices.
+conf/fpga/SioziosTST06	poster	2006	224	A novel methodology for designing high-performance and low-energy FPGA routing architecture.
+conf/fpga/MrabetMSM06	poster	2006	225	A multilevel hierarchical interconnection structure for FPGA.
+conf/fpga/RoseS06	poster	2006	225	A programmable majority logic array using molecular scale electronics.
+conf/fpga/TehranipoorR06	poster	2006	226	Fine-grained island style architecture for molecular electronic devices.
+conf/fpga/TehranipoorR06a	poster	2006	226	Test and recovery for fine-grained nanoscale architectures.
+conf/fpga/FengG06	poster	2006	227	Post-placement interconnect entropy.
+conf/fpga/YlvisakerEE06	poster	2006	227	A type architecture for hybrid micro-parallel computers.
+conf/fpga/HanHK06	poster	2006	228	Jaguar: a compiler infrastructure for Java reconfigurable computing.
+conf/fpga/NiamatNJ06	poster	2006	228	Testing embedded RAM modules in SRAM-based FPGAs.
+conf/fpga/KobataIS06	poster	2006	229	Effective clustering technique to optimize routability of outer cluster nets.
+conf/fpga/ZiedHH06	poster	2006	229	Configuration tools for a new multilevel hierarchical FPGA.
+conf/fpga/SubramaniyanTGS06	poster	2006	230	Simulative analysis of dynamic scheduling heuristics for reconfigurable computing of parallel applications.
+conf/fpga/MirzaeiHK06	poster	2006	231	High speed FIR filter implementation using add and shift method.
+conf/fpga/TranKT06	poster	2006	231	Manifold similarity search of DNA sequences with reconfigurable hardware.
+conf/fpga/GilroyIB06	poster	2006	232	FPGA based RAID 6 hardware accelerator.
+conf/fpga/SaldanaSC06	poster	2006	232	The routability of multiprocessor network topologies in FPGAs.
+conf/fpga/SimsI06	poster	2006	232	A real-time implementation of Richardson-Lucy deconvolution.
+conf/fpga/ChongKB06	poster	2006	233	Building a flexible and scalable DRAM interface for networking applications on FPGAs.
+conf/fpga/NoseworthyL06	poster	2006	233	Efficient use of communications between an FPGA's embedded processor and its reconfigurable logic.
+conf/fpga/SingarajuC06	poster	2006	233	A generic lookup cache architecture for network processing applications.
+conf/fpga/CoutureK06	poster	2006	234	Periodic licensing of FPGA based intellectual property.
+conf/fpga/ScrofanoP06	poster	2006	234	A Performance model for accelerating scientific applications on reconfigurable computers.
+conf/fpga/AggarwalGS06	poster	2006	235	Reconfigurable computing with multiscale data fusion for remote sensing.
+conf/fpga/NguyenMC06	poster	2006	235	A reconfigurable architecture for network intrusion detection using principal component analysis.
+conf/fpga/TachibanaMSYI06	poster	2006	236	Flexible implementation of genetic algorithms on FPGAs.
+conf/fpga/TichyNG06	poster	2006	236	GSFAP adaptive filtering using log arithmetic for resource-constrained embedded systems.
+conf/fpga/ChoML06	poster	2006	237	Context-free-grammar based token tagger in reconfigurable devices.
+conf/fpga/WirthlinBGH07	skip	2007	127	High-level languages: the future or a passing fad?
+conf/fpga/ChowH07	skip	2007	131	Integrating FPGAs in high-performance computing: introduction.
+conf/fpga/Woods07	invited	2007	132	Integrating FPGAs in high-performance computing: the architecture and implementation perspective.
+conf/fpga/Singh07	invited	2007	133-135	Integrating FPGAs in high-performance computing: programming models for parallel systems -- the programmer's perspective.
+conf/fpga/LemieuxE08	skip	2008	1-2	Designing with extreme parallelism.
+conf/fpga/El-GhazawiL08	skip	2008	127-128	Extreme parallel architectures for the masses.
+conf/fpga/ChaudhuriDHG08	poster	2008	257	Efficient tiling patterns for reconfigurable gate arrays.
+conf/fpga/SugiharaKKO08	poster	2008	257	Speed and yield enhancement by track swapping on critical paths utilizing random variations for FPGAs.
+conf/fpga/YuCL08	poster	2008	257	FPGA interconnect design using logical effort.
+conf/fpga/MakSCL08	poster	2008	258	High-throughput interconnect wave-pipelining for global communication in FPGAs.
+conf/fpga/McKechnieLV08	poster	2008	258	A type system for static typing of a domain-specific language.
+conf/fpga/SedcoleWC08	poster	2008	258	Measuring and modeling FPGA clock variability.
+conf/fpga/JordanV08	poster	2008	259	Configurable decoders with application in fast partial reconfiguration of FPGAs.
+conf/fpga/CameraB08	poster	2008	260	An integrated debugging environment for FPGA computing platforms.
+conf/fpga/DinechinDCT08	poster	2008	260	When FPGAs are better at floating-point than microprocessors.
+conf/fpga/WangL08	poster	2008	260	Efficient FPGA implementation of qr decomposition using a systolic array architecture.
+conf/fpga/MatsubayashiNASO08	poster	2008	261	Retrieving 3-d information with FPGA-based stream processing.
+conf/fpga/PutnamBDMS08	poster	2008	261	CHiMPS: a high-level compilation flow for hybrid CPU-FPGA architectures.
+conf/fpga/MoazeniVGS08	poster	2008	262	Communication bottleneck in hardware-software partitioning.
+conf/fpga/Contreras-MedinaRRM08	poster	2008	263	FPGA based multiple-channel vibration analyzer for industrial applications with reconfigurable post-processing capabilities for automatic failure detection on machinery.
+conf/fpga/Rangel-MagdalenoRCG08	poster	2008	263	FPGA implementation of a novel algorithm for on-line bar breakage detection on induction motors.
+conf/fpga/HaselmanMLH08	poster	2008	264	Fpga-based data acquisition system for a positron emission tomography (PET) scanner.
+conf/fpga/MahajanSPWW08	poster	2008	264	Implementing high-speed string matching hardware for network intrusion detection systems.
+conf/fpga/NoteR08	poster	2008	264	From the bitstream to the netlist.
+conf/fpga/SheldonV08	poster	2008	264	A pipelined binary tree as a case study on designing efficient circuits for an FPGA in a bram aware design.
+conf/fpga/AnsariA08	poster	2008	265	Flexible FPGA-based parallel architecture for identification of repetitive sequences in interleaved pulse trains.
+conf/fpga/Anderson09	skip	2009	1-2	Emerging application domains: research challenges and opportunities for FPGAs.
+conf/fpga/ChenTCTFDC09	skip	2009	121-122	CMOS vs Nano: comrades or rivals?
+conf/fpga/MarksP09	poster	2009	277	Data streaming and simd support for the microblaze architecture.
+conf/fpga/YiannacourasSR09	poster	2009	277	Soft vector processors vs FPGA custom hardware: measuring and reducing the gap.
+conf/fpga/BeattyAK09	poster	2009	278	Customizable bit-width in an OpenMP-based circuit design tool.
+conf/fpga/CongGLLZZZ09	poster	2009	278	Revisiting bitwidth optimizations.
+conf/fpga/LiH09	poster	2009	278	Small scale multiprocessor soft IP (SSM IP): single FPGA chip area and performance evaluation.
+conf/fpga/OstadzadehMSB09	poster	2009	279	A clustering framework for task partitioning based on function-level data usage analysis.
+conf/fpga/WangSZJL09	poster	2009	279	N-port memory mapping for LUT-based FPGAs.
+conf/fpga/YamawakiI09	poster	2009	279	An intermediate hardware model with load/store unit for C to FPGA.
+conf/fpga/Ababei09	poster	2009	280	Parallel placement for FPGAs revisited.
+conf/fpga/AbdallahEA09	poster	2009	281	Simultaneous multi-channel data acquisition with variable sampling frequencies using a scalable adaptive synchronous controller.
+conf/fpga/DemertziDHGW09	poster	2009	281	Computation reuse in domain-specific optimization of signal recognition.
+conf/fpga/PutnamEBDMSSW09	poster	2009	281	Performance and power of cache-based reconfigurable computing.
+conf/fpga/YanWC09	poster	2009	281	The input-aware dynamic adaptation of area and performance for reconfigurable accelerator.
+conf/fpga/DittmannWM09	poster	2009	282	Implementation of the reconfiguration port scheduling on the erlangen slot machine.
+conf/fpga/SunLGWLL09	poster	2009	282	HMMer acceleration using systolic array based reconfigurable architecture.
+conf/fpga/JinKPJ09	poster	2009	283	FPGA implementation of real-time skin color detection with mean-based surface flattening.
+conf/fpga/MittalZB09	poster	2009	283	Streaming implementation of a sequential decompression algorithm on an FPGA.
+conf/fpga/ZhangGSW09	poster	2009	283-284	32-bit floating-point FPGA gaussian elimination.
+conf/fpga/FrancisM09	poster	2009	285	FPGAs with time-division multiplexed wiring: an architectural exploration and area analysis.
+conf/fpga/LeiQP09	poster	2009	285	A novel BIST approach for testing input/output buffers in FPGAs.
+conf/fpga/MaitiS09	poster	2009	285	Impact and compensation of correlated process variation on ring oscillator based puf.
+conf/fpga/PottathuparambilS09	poster	2009	285	A parallel/vectorized double-precision exponential core to accelerate computational science applications.
+conf/fpga/BrownBGR09	poster	2009	286	Measuring and modeling variabilityusing low-cost FPGAs.
+conf/fpga/CevreroAPBLIS09	poster	2009	286	3D configuration caching for 2D FPGAs.
+conf/fpga/LeRB09	poster	2009	286	High-performance, cost-effective heterogeneous 3D FPGA architectures.
+conf/fpga/YuL09	poster	2009	286	A novel minloop SB design to improve FPGA routability.
+conf/fpga/GulatiKL09	poster	2009	287	Closed-loop modeling of power and temperature profiles of FPGAs.
+conf/fpga/VavourasPP09	poster	2009	287	Implementation of a genetic algorithm on a virtex-ii pro FPGA.
+conf/fpga/SiegelW10	talk	2010	1	FPGA-2010 pre-conference workshop on open-source for FPGA.
+conf/fpga/VissersVKBMC10	panel	2010	145	Programming high performance signal processing systems in high level languages.
+conf/fpga/DaigneaultD10	poster	2010	283	Towards 5ps resolution TDC on a dynamically reconfigurable FPGA (abstract only).
+conf/fpga/DuttonK10	poster	2010	283	An architecture for graphics processing in an FPGA (abstract only).
+conf/fpga/WangGCTH10	poster	2010	283	A multi-FPGA based platform for emulating a 100m-transistor-scale processor with high-speed peripherals (abstract only).
+conf/fpga/BhattachryaBM10	poster	2010	284	FPGA based chip emulation system for test development and verification of analog and mixed signal circuits (abstract only).
+conf/fpga/KimR10	poster	2010	284	FPGA implementation of highly parallelized decoder logic for network coding (abstract only).
+conf/fpga/StevensCFMS10	poster	2010	284	Application of a reconfigurable computing cluster to ultra high throughput genome resequencing (abstract only).
+conf/fpga/LeYP10	poster	2010	285	Memory efficient string matching: a modular approach on FPGAs (abstract only).
+conf/fpga/SchneiderDLMS10	poster	2010	285	Implementing dynamic information flow tracking on microprocessors with integrated FPGA fabric (abstract only).
+conf/fpga/YanXCGWLH10	poster	2010	285	LambdaRank acceleration for relevance ranking in web search engines (abstract only).
+conf/fpga/ChandrasekaranSM10	poster	2010	286	A dependency graph based methodology for parallelizing HLL applications on FPGA (abstract only).
+conf/fpga/GoehringerHBB10	poster	2010	286	A semi-automatic toolchain for reconfigurable multiprocessor systems-on-chip: architecture development and application partitioning (abstract only).
+conf/fpga/JacobBC10	poster	2010	286	Design space exploration of throughput-optimized arrays from recurrence abstractions (abstract only).
+conf/fpga/FarisiBDS10	poster	2010	287	Automatic tool flow for shift-register-LUT reconfiguration: making run-time reconfiguration fast and easy (abstract only).
+conf/fpga/HamidL10	poster	2010	287	Multiplier architectures for FPGA double precision functions (abstract only).
+conf/fpga/JinPF10	poster	2010	287	Reconfigurable custom floating-point instructions (abstract only).
+conf/fpga/CongM10	poster	2010	288	LUT-based FPGA technology mapping for reliability (abstract only).
+conf/fpga/GharehbaghiAF10	poster	2010	288	Aggressive overclocking support using a novel timing error recovery technique on FPGAs (abstract only).
+conf/fpga/JamiesonK10	poster	2010	288	Odin II: an open-source verilog HDL synthesis tool for FPGA cad flows (abstract only).
+conf/fpga/TakataM10	poster	2010	289	A heuristic algorithm for LUT-based FPGA technology mapping using the lower bound for DAG covering problem (abstract only).
+conf/fpga/LamoureuxMS10	poster	2010	290	Fine-grained vs. coarse-grained shift-and-add arithmetic in FPGAs (abstract only).
+conf/fpga/LinM10	poster	2010	290	Scalable architecture for programmable quantum gate array (abstract only).
+conf/fpga/PanZ10	poster	2010	290	DRAM-based FPGA enabled by three-dimensional (3d) memory stacking (abstract only).
+conf/fpga/ParvezMM10	poster	2010	290	Heterogeneous-ASIF: an application specific inflexible FPGA using heterogeneous logic blocks (abstract only).
+conf/fpga/LeemWJH10	poster	2010	291	Nano-magnetic non-volatile CMOS circuits for nano-scale FPGAs (abstract only).
+conf/fpga/NiamatPR10	poster	2010	291	Modeling and simulation of nano quantum FPGAs (abstract only).
+conf/fpga/YasudaTIKANF10	poster	2010	291	High-performance FPGA based on novel DSS-MOSFET and non-volatile configuration memory (abstract only).
+conf/fpga/BruggeK10	poster	2010	292	Design and evaluation of a parameterizable NoC router for FPGAs (abstract only).
+conf/fpga/LiuPF10	poster	2010	292	Energy reduction with run-time partial reconfiguration (abstract only).
+conf/fpga/LiuPF10a	poster	2010	292	Minimizing partial reconfiguration overhead with fully streaming DMA engines and intelligent ICAP controller (abstract only).
+conf/fpga/DaiVSPPTPMKA10	poster	2010	293	FPGA-based prototyping of a 2D MESH / TORUS on-chip interconnect (abstract only).
+conf/fpga/RoseL11	talk	2011	1-2	The role of FPGAs in a converged future with heterogeneous programmable processors: pre-conference workshop.
+conf/fpga/Wawrzynek11	panel	2011	3-4	Should the academic community launch an open-source FPGA device and tools effort?: evening panel.
+conf/fpga/LombardoRS11	poster	2011	277	An accelerated and energy-efficient traffic monitor using the NetFPGA (abstract only).
+conf/fpga/Richfield11	poster	2011	277	Dealing with the "itanium effect" (abstract only).
+conf/fpga/SchinkePSF11	poster	2011	277	Low power interconnect design for fpgas with bidirectional wiring using nanocrystal floating gate devices (abstract only).
+conf/fpga/CongZ11	poster	2011	278	Resolving implicit barrier synchronizations in FPGA HLS (abstract only).
+conf/fpga/HaastregtNVK11	poster	2011	278	High level synthesis for FPGAs applied to a sphere decoder channel preprocessor (abstract only).
+conf/fpga/YuXL11	poster	2011	278	On timing yield improvement for FPGA designs using architectural symmetry (abstract only).
+conf/fpga/GrossmannL11	poster	2011	279	A prototype FPGA for subthreshold-optimized CMOS (abstract only).
+conf/fpga/JingLZTMH11	poster	2011	279	Fault modeling and characteristics of SRAM-based FPGAs (abstract only).
+conf/fpga/KesturDN11	poster	2011	281	A streaming FPGA implementation of a steerable filter for real-time applications (abstract only).
+conf/fpga/LinCW11	poster	2011	281	Using many-core architectural templates for FPGA-based computing (abstract only).
+conf/fpga/YamaguchiTL11	poster	2011	281	A comparison of FPGAs, GPUS and CPUS for Smith-Waterman algorithm (abstract only).
+conf/fpga/ZhuWYYHP11	poster	2011	281	A chip-level path-delay-distribution based Dual-VDD method for low power FPGA (abstract only).
+conf/fpga/LowSXY11	poster	2011	282	Variation tolerant asynchronous FPGA (abstract only).
+conf/fpga/HillBH11	poster	2011	283	FPGA-based fine-grain parallel computing (abstract only).
+conf/fpga/ObeidatK11	poster	2011	283	Microblaze: an application-independent fpga-based profiler (abstract only).
+conf/fpga/PaulB11	poster	2011	283	Memory based computing: reshaping the fine-grained logic in a reconfigurable framework (abstract only).
+conf/fpga/CaiHMBM11	poster	2011	284	FPGA-based nand flash memory error characterization and solid-state drive prototyping platform (abstract only).
+conf/fpga/ChenZ11	poster	2011	284	Regular fabric for regular FPGA (abstract only).
+conf/fpga/LevineSCC11	poster	2011	284	Health monitoring of live circuits in FPGAs based on time delay measurement (abstract only).
+conf/fpga/SavarbaghiB11	poster	2011	284	FPGA placement by graph isomorphism (abstract only).
+conf/fpga/BuiNT11	poster	2011	285	BBFEX: a bloom-bloomier filter extension for long patterns in FPGA-based pattern matching system (abstract only).
+conf/fpga/ChandraS11	poster	2011	285	Towards automated optimisation of tool-generated HW/SW sopc designs (abstract only).
+conf/fpga/ChenSM12	poster	2012	265	Accelerating short read mapping on an FPGA (abstract only).
+conf/fpga/PourhashemiZ12	poster	2012	265	Timing yield improvement of FPGAs utilizing enhanced architectures and multiple configurations under process variation (abstract only).
+conf/fpga/WenWYZZ12	poster	2012	265	The masala machine: accelerating thread-intensive and explicit memory management programs with dynamically reconfigurable FPGAs (abstract only).
+conf/fpga/AnanthanarayananRGK12	poster	2012	266	EmPower: FPGA based emulation of dynamic power management algorithms for multi-core systems on chip (abstract only).
+conf/fpga/WalshD12	poster	2012	266	A field programmable array core for image processing (abstract only).
+conf/fpga/FuWCL12	poster	2012	267	A novel full coverage test method for CLBs in FPGA (abstract only).
+conf/fpga/SavageSMM12	poster	2012	267	Adaptive FPGA-based robotics state machine architecture derived with genetic algorithms (abstract only).
+conf/fpga/SeffrinH12	poster	2012	267	Constraint-driven automatic generation of interconnect for partially reconfigurable architectures (abstract only).
+conf/fpga/CongX12	poster	2012	268	FPGA-RR: an enhanced FPGA architecture with RRAM-based reconfigurable interconnects (abstract only).
+conf/fpga/HuangHHC12	poster	2012	268	Thermal-aware logic block placement for 3D FPGAs considering lateral heat dissipation (abstract only).
+conf/fpga/LokeH12	poster	2012	268	Power-aware FPGA technology mapping for programmable-VT architectures (abstract only).
+conf/fpga/PandaH12	poster	2012	269	Dataflow-driven execution control in a coarse-grained reconfigurable array (abstract only).
+conf/fpga/SahaHBBKA12	poster	2012	269	Efficient in-system RTL verification and debugging using FPGAs (abstract only).
+conf/fpga/WangL12	poster	2012	269	Parallel FPGA placement based on individual LUT placement (abstract only).
+conf/fpga/ChinC12	poster	2012	269-270	OpenCL memory infrastructure for FPGAs (abstract only).
+conf/fpga/LinWS12	poster	2012	270	Operation scheduling and architecture co-synthesis for energy-efficient dataflow computations on FPGAs (abstract only).
+conf/fpga/AkinMFH12	poster	2012	271	Algorithm and architecture optimization for large size two dimensional discrete fourier transform (abstract only).
+conf/fpga/AndradeGLMPRTWY12	poster	2012	271	Early timing estimation for system-level design using FPGAs (abstract only).
+conf/fpga/FujitaY12	poster	2012	271	Post-silicon debugging targeting electrical errors with patchable controllers (abstract only).
+conf/fpga/YangEP12	poster	2012	272	Scalable architecture for 135 GBPS IPv6 lookup on FPGA (abstract only).
+conf/fpga/NeuendorfferM13	talk	2013	1-2	Building zynq® accelerators with Vivado® high level synthesis.
+conf/fpga/ChungPWH13	talk	2013	3-4	Cross-platform FPGA accelerator development using CoRAM and CONNECT.
+conf/fpga/SinghCL13	talk	2013	5-6	Harnessing the power of FPGAs using altera's OpenCL compiler.
+conf/fpga/AndersonBCC13	talk	2013	7-8	High-level synthesis with LegUp: a crash course for users and researchers.
+conf/fpga/BetzC13	panel	2013	135-136	Are FPGAs suffering from the innovator's dilemna?
+conf/fpga/ChungP13	poster	2013	265	Towards automatic customization of interconnect and memory in the CoRAM abstraction (abstract only).
+conf/fpga/MaoZYL13	poster	2013	265	FPGA bitstream compression and decompression using LZ and golomb coding (abstract only).
+conf/fpga/YangTA13	poster	2013	265	Indirect connection aware attraction for FPGA clustering (abstract only).
+conf/fpga/BunkerS13	poster	2013	266	A latency-optimized hybrid network for clustering FPGAs (abstract only).
+conf/fpga/OngLA13	poster	2013	266	Hardware implemented real-time operating system (abstract only).
+conf/fpga/WangLZMC13	poster	2013	266	Genome sequencing using mapreduce on FPGA with multiple hardware accelerators (abstract only).
+conf/fpga/HoangF13	poster	2013	266-267	Hybrid masking using intra-masking dual-rail memory on LUT for SCA-Resistant AES implementation on FPGA (abstract only).
+conf/fpga/KyrkouBT13	poster	2013	267	FPGA-based acceleration of cascaded support vector machines for embedded applications (abstract only).
+conf/fpga/ZhouCW13	poster	2013	267	Precision fault injection method based on correspondence between configuration bitstream and architecture (abstract only).
+conf/fpga/WangLZJZ13	poster	2013	268	Custom instruction generation and mapping for reconfigurable instruction set processors (abstract only).
+conf/fpga/ZemcikJMMH13	poster	2013	268	High performance architecture for object detection in streamed video (abstract only).
+conf/fpga/LoveA13	poster	2013	269	FPGA meta-data management system for accelerating implementation time with incremental compilation (abstract only).
+conf/fpga/WangLZZC13	poster	2013	269	Automatic multidimensional memory partitioning for FPGA-based accelerators (abstract only).
+conf/fpga/ZhuLWL13	poster	2013	269	A novel multithread routing method for FPGAs (abstract only).
+conf/fpga/BaigL13	poster	2013	270	A novel run-time auto-reconfigurable FPGA architecture for fast fault recovery with backward compatibility (abstract only).
+conf/fpga/GorenTOYU13	poster	2013	270	Achieving modular dynamic partial reconfiguration with a difference-based flow (abstract only).
+conf/fpga/VenugopalS13	poster	2013	270	Hardware acceleration of TEA and XTEA algorithms on FPGA, GPU and multi-core processors (abstract only).
+conf/fpga/0004WLZ13	poster	2013	271	Acceleration of the long read mapping on a PC-FPGA architecture (abstract only).
+conf/fpga/ChenSZ13	poster	2013	271	An FPGA-based transient error simulator for evaluating resilient system designs (abstract only).
+conf/fpga/ZhaoIAIKS13	poster	2013	271	A novel FPGA design framework with VLSI post-routing performance analysis (abstract only).
+conf/fpga/BaiFLR13	poster	2013	273	Exploiting algorithmic-level memory parallelism in distributed logic-memory architecture through hardware-assisted dynamic graph (abstract only).
+conf/fpga/DengZ13	poster	2013	273	A memory-efficient hardware architecture for real-time feature detection of the SIFT algorithm (abstract only).
+conf/fpga/JiangHL13	poster	2013	273	Effect of fixed-point arithmetic on deep belief networks (abstract only).
+conf/fpga/HariaP13	poster	2013	274	AutoMapper: an automated tool for optimal hardware resource allocation for networking applications on FPGA (abstract only).
+conf/fpga/SilvaBDTCL13	poster	2013	274	Performance and toolchain of a combined GPU/FPGA desktop (abstract only).
+conf/fpga/UlianaKA13	poster	2013	274	FPGA-based HPC application design for non-experts (abstract only).
+conf/fpga/DaigneaultD13	poster	2013	274-275	Hardware description and synthesis of control-intensive reconfigurable dataflow architectures (abstract only).
+conf/fpga/NiuCJLL13	poster	2013	275	Automating resource optimisation in reconfigurable design (abstract only).
+conf/fpga/AyorindeC13	poster	2013	277	Circuit optimizations to minimize energy in the global interconnect of a low-power-FPGA (abstract only).
+conf/fpga/CongHZ13	poster	2013	277	Efficient system-level mapping from streaming applications to FPGAs (abstract only).
+conf/fpga/WeiZP13	poster	2013	277	Low power FPGA design using post-silicon device aging (abstract only).
+conf/fpga/CongX13	poster	2013	277-278	Defect recovery in nanodevice-based programmable interconnects (abstract only).
+conf/fpga/CookeFHS13	poster	2013	278	A high-performance, low-energy FPGA accelerator for correntropy-based feature tracking (abstract only).
+conf/fpga/NiP13	poster	2013	278	Co-simulation framework of SystemC SoC virtual prototype and custom logic (abstract only).
+conf/fpga/QuP13	poster	2013	278	Scalable high-throughput architecture for large balanced tree structures on FPGA (abstract only).
+conf/fpga/JoGMF13	poster	2013	279	Rectification of advanced microprocessors without changing routing on FPGAs (abstract only).
+conf/fpga/Parandeh-AfsharZNPI13	poster	2013	279	Shadow AICs: reaping the benefits of and-inverter cones with minimal architectural impact (abstract only).
+conf/fpga/AbusultanK14	poster	2014	241	FPGA LUT design for wide-band dynamic voltage and frequency scaled operation (abstract only).
+conf/fpga/GaillardonAM14	poster	2014	241	A new basic logic structure for data-path computation (abstract only).
+conf/fpga/KachrisSS14	poster	2014	241	A configurable mapreduce accelerator for multi-core FPGAs (abstract only).
+conf/fpga/AbdellatifCMMT14	poster	2014	242	Towards high performance GHASH for pipelined AES-GCM using FPGAs (abstract only).
+conf/fpga/GharibianSJ14	poster	2014	242	A methodology for identifying and placing heterogeneous cluster groups based on placement proximity data (abstract only).
+conf/fpga/LamTY14	poster	2014	242	A scalable routability-driven analytical placer with global router integration for FPGAs (abstract only).
+conf/fpga/LiangCZL14	poster	2014	243	Hierarchical library-based power estimator for versatile FPGAs (abstract only).
+conf/fpga/DuarteB14	poster	2014	245	Pushing the performance boundary of linear projection designs through device specific optimisations (abstract only).
+conf/fpga/LiPCC14	poster	2014	245	Transformations for throughput optimization in high-level synthesis (abstract only).
+conf/fpga/ZhangMX14	poster	2014	245	On hybrid memory allocation for FPGA behavioral synthesis (abstract only).
+conf/fpga/PusB14	poster	2014	246	Application specific processor with high level synthesized instructions (abstract only).
+conf/fpga/YuAL14	poster	2014	246	Optimally mitigating BTI-induced FPGA device aging with discriminative voltage scaling (abstract only).
+conf/fpga/ZhangTT14	poster	2014	246	Accelerating massive short reads mapping for next generation sequencing (abstract only).
+conf/fpga/BaiAG14	poster	2014	247	A power-efficient adaptive heapsort for fpga-based image coding application (abstract only).
+conf/fpga/ShilaV14	poster	2014	247	Design, implementation and security analysis of hardware trojan threats in FPGA (abstract only).
+conf/fpga/WangLZCC14	poster	2014	247	Big data genome sequencing on Zynq based clusters (abstract only).
+conf/fpga/MaoCZL14	poster	2014	248	BMP: a fast B*-tree based modular placer for FPGAs (abstract only).
+conf/fpga/ViswanathanADNN14	poster	2014	248	Redefining the role of FPGAs in the next generation avionic systems (abstract only).
+conf/fpga/WangLZCB14	poster	2014	248	Co-processing with dynamic reconfiguration on heterogeneous MPSoC: practices and design tradeoffs (abstract only).
+conf/fpga/WangYSS14	poster	2014	249	Control signal aware slice-level window based legalization method for FPGA placement (abstract only).
+conf/fpga/AlzahraniD14	poster	2014	251	Non-adaptive sparse recovery and fault evasion using disjunct design configurations (abstract only).
+conf/fpga/Ben-AsherGHSS14	poster	2014	251	1K manycore FPGA shared memory architecture for SOC (abstract only).
+conf/fpga/TangTM14	poster	2014	251	Future inter-FPGA communication architecture for multi-FPGA based prototyping (abstract only).
+conf/fpga/HussainPUCAVR14	poster	2014	252	APMC: advanced pattern based memory controller (abstract only).
+conf/fpga/LiWL14	poster	2014	252	Novel FPGA clock network with low latency and skew (abstract only).
+conf/fpga/SilwalN14	poster	2014	252	Asynchronous physical unclonable function using FPGA-based self-timed ring oscillator (abstract only).
+conf/fpga/AiASOZM14	poster	2014	253	Producing high-quality real-time HDR video system with FPGA (abstract only).
+conf/fpga/LambertiSV14	poster	2014	253	xDEFENSE: an extended DEFENSE for mitigating next generation intrusions (abstract only).
+conf/fpga/MaA14	poster	2014	253	On energy efficiency and amdahl's law in FPGA based chip heterogeneous multiprocessor systems (abstract only).
+conf/fpga/MengMNIY14	poster	2014	254	Pipelining FPPGA-based defect detction in FPDs (abstract only).
+conf/fpga/ZhangCXZW14	poster	2014	254	Coordinating routing resources for hex pips test in island-style FPGAs (abstract only).
+conf/fpga/GongCWYLCW14	poster	2014	255	EPEE: an efficient PCIe communication library with easy-host-integration property for FPGA accelerators (abstract only).
+conf/fpga/Ni14	poster	2014	255	Methodology to generate multi-dimensional systolic arrays for FPGAs using openCL (abstract only).
+conf/fpga/WangYYC14	poster	2014	255	Implementing FPGA-based energy-efficient dense optical flow computation with high portability in C (abstract only).
+conf/fpga/NacciRSS14	poster	2014	256	Improving the security and the scalability of the AES algorithm (abstract only).
+conf/fpga/PusKZ14	poster	2014	256	Using DSP blocks to compute CRC hash in FPGA (abstract only).
+conf/fpga/RethinagiriPCU14	poster	2014	256	Power estimation tool for system on programmable chip based platforms (abstract only).
+conf/fpga/HinkfothJS14	poster	2014	257	Exploring duty cycle distortions along signal paths in FPGAs (abstract only).
+conf/fpga/SchmidtZT14	poster	2014	257	An automatic netlist and floorplanning approach to improve the MTTR of scrubbing techniques (abstract only).
+conf/fpga/Martinez-VallinaS15	talk	2015	27	Unlocking FPGAs Using High Level Synthesis Compiler Technologies.
+conf/fpga/Chang15	keynote	2015	36	The BEEcube Story: Lessons Learned from Running a FPGA Startup for the Past 7 Years.
+conf/fpga/LockwoodAMCSCT15	skip	2015	160	Growing a Healthy FPGA Ecosystem.
+conf/fpga/BourgeMR15	poster	2015	261	A Novel Method for Enabling FPGA Context-Switch (Abstract Only).
+conf/fpga/FakihEJ15	poster	2015	261	An Efficient and Flexible FPGA Implementation of a Face Detection System (Abstract Only).
+conf/fpga/ZhangSPLLMJC15	poster	2015	261	FPGA Acceleration for Simultaneous Image Reconstruction and Segmentation based on the Mumford-Shah Regularization (Abstract Only).
+conf/fpga/GaillardonKTAM15	poster	2015	262	Towards More Efficient Logic Blocks By Exploiting Biconditional Expansion (Abstract Only).
+conf/fpga/PapadopoulosTKT15	poster	2015	262	Real-Time Obstacle Avoidance for Mobile Robots via Stereoscopic Vision Using Reconfigurable Hardware (Abstract Only).
+conf/fpga/VansteenkisteSS15	poster	2015	262	Logic Gates in the routing network of FPGAs (Abstract Only).
+conf/fpga/AmooKAJEG15	poster	2015	263	An Automated Design Framework for Floating Point Scientific Algorithms using Field Programmable Gate Arrays (FPGAs) (Abstract Only).
+conf/fpga/TamiyaTIK15	poster	2015	263	Sequence-based In-Circuit Breakpoints for Post-Silicon Debug (Abstract Only).
+conf/fpga/YangLYW15	poster	2015	263	Cost-Effective Memory Architecture to Achieve Flexible Configuration and Efficient Data Transmission for Coarse-Grained Reconfigurable Array (Abstract Only).
+conf/fpga/FordKAS15	poster	2015	264	Formal Verification ATPG Search Engine Emulator (Abstract Only).
+conf/fpga/RahmanikiaANM15	poster	2015	264	Exploring Efficiency of Ring Oscillator-Based Temperature Sensor Networks on FPGAs (Abstract Only).
+conf/fpga/SalomonJH15	poster	2015	265	Platform-Independent Gigabit Communication for Low-Cost FPGAs (Abstract Only).
+conf/fpga/IshigakiLTMK15	poster	2015	266	An FPGA-Based Accelerator for the 2D Implicit FDM and Its Application to Heat Conduction Simulations (Abstract Only).
+conf/fpga/LiCKS15	poster	2015	266	An FPGA Implementation of a Timing-Error Tolerant Discrete Cosine Transform (Abstract Only).
+conf/fpga/ViswanathanADNN15	poster	2015	266	A Parallel And Scalable Multi-FPGA based Architecture for High Performance Applications (Abstract Only).
+conf/fpga/LiuCWZYW15	poster	2015	267	A Mixed-Grained Reconfigurable Computing Platform for Multiple-Standard Video Decoding (Abstract Only).
+conf/fpga/MutigweKA15	poster	2015	267	FiT: An Automated Toolkit for Matching Processor Architecture to Applications (Abstract Only).
+conf/fpga/NojiriMY15	poster	2015	267	FPGA-based BLOB Detection Using Dual-pipelining (Abstract Only).
+conf/fpga/0010ZWZLZS15	poster	2015	268	300 Thousand Gates Single Event Effect Hardened SRAM-based FPGA for Space Application (Abstract Only).
+conf/fpga/TakasuTAK15	poster	2015	268	An FPGA Implementation of Multi-stream Tracking Hardware using 2D SIMD Array (Abstract Only).
+conf/fpga/BaiTMMSTBOIH15	poster	2015	269	Architecture of Reconfigurable-Logic Cell Array with Atom Switch: Cluster Size & Routing Fabrics (Abstract Only).
+conf/fpga/WangL15	poster	2015	269	REPROC: A Dynamically Reconfigurable Architecture for Symmetric Cryptography (Abstract Only).
+conf/fpga/ZhengZCWZL15	poster	2015	269	A Novel Method for FPGA Test Based on Partial Reconfiguration and Sorting Algorithm (Abstract Only).
+conf/fpga/WangLZYW15	poster	2015	270	A Novel Composite Method to Accelerate Control Flow on Reconfigurable Architecture (Abstract Only).
+conf/fpga/ChaiYWZZ15	poster	2015	271	An Embedded FPGA Operating System Optimized for Vision Computing (Abstract Only).
+conf/fpga/JacovicCPKD15	poster	2015	271	FPGA Implementation of Trained Coarse Carrier Frequency Offset Estimation and Correction for OFDM Signals (Abstract Only).
+conf/fpga/KimHGA15	poster	2015	271	Acceleration of Synthetic Aperture Radar (SAR) Algorithms using Field Programmable Gate Arrays (FPGAs) (Abstract Only).
+conf/fpga/AlawadL15	poster	2015	272	Energy-Efficient High-Order FIR Filtering through Reconfigurable Stochastic Processing (Abstract Only).
+conf/fpga/Czajkowski15	poster	2015	272	Silicon Verification using High-Level Design Tools (Abstract Only).
+conf/fpga/GarciaCORB15	poster	2015	272	A Hardware Implementation of a Unit for Geometric Algebra Operations With Parallel Memory Arrays (Abstract Only).
+conf/fpga/KuppannagariP15	poster	2015	273	Efficient Generation of Energy and Performance Pareto Front for FPGA Designs (Abstract Only).
+conf/fpga/QianM15	poster	2015	273	A Novel Coefficient Address Generation Algorithm for Split-Radix FFT (Abstract Only).
+conf/fpga/WangLGZ15	poster	2015	273	RapidPath: Accelerating Constrained Shortest Path Finding in Graphs on FPGA (Abstract Only).
+conf/fpga/MatiasGAS15	poster	2015	274	Low-Resource Bluespec Design of a Modular Acquisition and Stimulation System for Neuroscience (Abstract Only).
+conf/fpga/NasiriSMVC15	poster	2015	274	High Level Programming of Document Classification Systems for Heterogeneous Environments using OpenCL (Abstract Only).
+conf/fpga/CheemaNAK15	poster	2015	275	MedianPipes: An FPGA based Highly Pipelined and Scalable Technique for Median Filtering (Abstract Only).
+conf/fpga/DingH15	poster	2015	275	An Automatic Design Flow for Hybrid Parallel Computing on MPSoCs (Abstract Only).
+conf/fpga/MomeniTSK15	poster	2015	275	Bridging Architecture and Programming for Throughput-Oriented Vision Processing (Abstract Only).
+conf/fpga/MohammadiAR15	poster	2015	276	Optimized Fixed-Point FPGA Implementation of SVPWM for a Two-Level Inverter (Abstract Only).
+conf/fpga/TangL15	poster	2015	276	Area Optimization of Arithmetic Units by Component Sharing for FPGAs (Abstract Only).
+conf/fpga/WangC15	poster	2015	276	Customizable and High Performance Matrix Multiplication Kernel on FPGA (Abstract Only).
+conf/fpga/WuGCLPWH15	poster	2015	276	Toward Wave Digital Filter based Analog Circuit Emulation on FPGA (Abstract Only).
+conf/fpga/Fujita15	poster	2015	277	On Implementation of LUT with Large Numbers of Inputs (Abstract Only).
+conf/fpga/MalazgirtSYUC15	poster	2015	277	Accelerating Complete Decision Support Queries Through High-Level Synthesis Technology (Abstract Only).
+conf/fpga/SiddharthaK15	poster	2015	277	FPGA Acceleration of Irregular Iterative Computations using Criticality-Aware Dataflow Optimizations (Abstract Only).
+conf/fpga/BaikJO15	poster	2015	278	Design of a Loeffler DCT using Xilinx Vivado HLS (Abstract Only).
+conf/fpga/SoW16	skip	2016	1	OLAF'16: Second International Workshop on Overlay Architectures for FPGAs.
+conf/fpga/Baeckler16	talk	2016	2	HyperPipelining of High-Speed Interface Logic.
+conf/fpga/Shanker16	talk	2016	3	Spatial Debug & Debug Without Re-programming in FPGAs: On-Chip debugging in FPGAs.
+conf/fpga/KathailHSCSC16	talk	2016	4	SDSoC: A Higher-level Programming Environment for Zynq SoC and Ultrascale+ MPSoC.
+conf/fpga/AlkalayACCFHHHH16	talk	2016	15	Agile Co-Design for a Reconfigurable Datacenter.
+conf/fpga/Chiou16	skip	2016	148	Intel Acquires Altera: How Will the World of FPGAs be Affected?
+conf/fpga/GhasemiC16	poster	2016	274	A Scalable Heterogeneous Dataflow Architecture For Big Data Analytics Using FPGAs (Abstract Only).
+conf/fpga/IbraheemAHHG16	poster	2016	274	A Low DDR Bandwidth 100FPS 1080p Video 2D Discrete Wavelet Transform Implementation on FPGA (Abstract Only).
+conf/fpga/WangCPHZ16	poster	2016	274	Accelerating Database Query Processing on OpenCL-based FPGAs (Abstract Only).
+conf/fpga/ZhaJX16	poster	2016	274	An Improved Global Stereo-Matching on FPGA for Real-Time Applications (Abstract Only).
+conf/fpga/GoswamiB16	poster	2016	275	Floorplanning of Partially Reconfigurable Design on Heterogeneous FPGA (Abstract Only).
+conf/fpga/HinkfothS16	poster	2016	275	Increasing the Utility of Self-Calibration Methods in High-Precision Time Measurement Systems (Abstract Only).
+conf/fpga/QianBKB16	poster	2016	275	ENFIRE: An Energy-efficient Fine-grained Spatio-temporal Reconfigurable Computing Fabric (Abstact Only).
+conf/fpga/DavisHLSCC16	poster	2016	276	Knowledge is Power: Module-level Sensing for Runtime Optimisation (Abstact Only).
+conf/fpga/KogtaPM16	poster	2016	276	Re-targeting Optimization Sequences from Scalar Processors to FPGAs in HLS compilers (Abstract Only).
+conf/fpga/TingWK16	poster	2016	276	Machine-Learning driven Auto-Tuning of High-Level Synthesis for FPGAs (Abstract Only).
+conf/fpga/DeshpandeB16	poster	2016	277	An Activity Aware Placement Approach For 3D FPGAs (Abstract Only).
+conf/fpga/LeiCLC16	poster	2016	277	A High-throughput Architecture for Lossless Decompression on FPGA Designed Using HLS (Abstract Only).
+conf/fpga/WangPJ16	poster	2016	277	an Extensible Heterogeneous Multi-FPGA Framework for Accelerating N-body Simulation (Abstract Only).
+conf/fpga/PengWJW16	poster	2016	278	An FPGA-SOC Based Accelerating Solution for N-body Simulations in MOND (Abstract Only).
+conf/fpga/YangGFCR16	poster	2016	278	Automated Verification Code Generation in HLS Using Software Execution Traces (Abstract Only).
+conf/fpga/ZereenLKC16	poster	2016	278	An FPGA-Based Controller for a 77 GHz MEMS Tri-Mode Automotive Radar (Abstract Only).
+conf/fpga/BaiL16	poster	2016	279	Stochastic-Based Spin-Programmable Gate Array with Emerging MTJ Device Technology (Abstract Only).
+conf/fpga/BellonFMMR16	poster	2016	279	Evaluating the Impact of Environmental Factors on Physically Unclonable Functions (Abstract Only).
+conf/fpga/YeH016	poster	2016	279	DCPUF: Placement and Routing Constraint based Dynamically Configured Physical Unclonable Function on FPGA (Abstact Only).
+conf/fpga/YangWYL16	poster	2016	280	Testing FPGA Local Interconnects Based on Repeatable Configuration Modules (Abstract Only).
+conf/fpga/ChenCFZ16	poster	2016	281	ARAPrototyper: Enabling Rapid Prototyping and Evaluation for Accelerator-Rich Architecture (Abstact Only).
+conf/fpga/TangGM16	poster	2016	281	A Full-Capacity Local RoutingArchitecture for FPGAs (Abstract Only).
+conf/fpga/VisserHC16	poster	2016	281	A 1 GSa/s, Reconfigurable Soft-core FPGA ADC (Abstract Only).
+conf/fpga/0002BC16	poster	2016	282	Enhanced TERO-PUF Implementations and Characterization on FPGAs (Abstract Only).
+conf/fpga/LandyS16	poster	2016	282	Doubling FPGA Throughput via a Soft SerDes Architecture for Full-Bandwidth Serial Pipelining (Abstract Only).
+conf/fpga/YuH16	poster	2016	282	FPGA Power Estimation Using Automatic Feature Selection (Abstract Only).
+conf/fpga/AlawadL16	poster	2016	283	Stochastic-Based Convolutional Networks with Reconfigurable Logic Fabric (Abstract Only).
+conf/fpga/Sharifymoghaddam16	poster	2016	283	Low-Swing Signaling for FPGA Power Reduction (Abstract Only).
+conf/fpga/ZhangAC16	poster	2016	283	HGum: Messaging Framework for Hardware Accelerators (Abstact Only).
+conf/fpga/AgashiwalaUB16	poster	2016	284	t-QuadPlace: Timing Driven Quadratic Placement using Quadrisection Partitioning for FPGAs (Abstact Only).
+conf/fpga/SoW17	skip	2017	1	OLAF'17: Third International Workshop on Overlay Architectures for FPGAs.
+conf/fpga/LingA17	talk	2017	3	The Role of FPGAs in Deep Learning.
+conf/fpga/Constantinides17	skip	2017	167	FPGAs in the Cloud.
+conf/fpga/YeG17	poster	2017	285	Measuring the Power-Constrained Performance and Energy Gap between FPGAs and Processors (Abstract Only).
+conf/fpga/ZhaZWL17	poster	2017	285	A Mixed-Signal Data-Centric Reconfigurable Architecture enabled by RRAM Technology (Abstract Only).
+conf/fpga/WangL17	poster	2017	285-286	A Framework for Iterative Stencil Algorithm Synthesis on FPGAs from OpenCL Programming Model (Abstract Only).
+conf/fpga/DeshpandeB17	poster	2017	286	Thermal Flattening in 3D FPGAs Using Embedded Cooling (Abstract Only).
+conf/fpga/GrewalAWAZ17	poster	2017	286	A Machine Learning Framework for FPGA Placement (Abstract Only).
+conf/fpga/LiuLXLCQG17	poster	2017	286	Scala Based FPGA Design Flow (Abstract Only).
+conf/fpga/AbdelsalamLC17	poster	2017	287	Accurate and Efficient Hyperbolic Tangent Activation Function on FPGA using the DCT Interpolation Filter (Abstract Only).
+conf/fpga/KoraeiJF17	poster	2017	287	Towards Efficient Design Space Exploration of FPGA-based Accelerators for Streaming HPC Applications (Abstract Only).
+conf/fpga/SalomonJ17	poster	2017	287	Precise Coincidence Detection on FPGAs: Three Case Studies (Abstract Only).
+conf/fpga/LuinaudSL17	poster	2017	287-288	An FPGA Overlay Architecture for Cost Effective Regular Expression Search (Abstract Only).
+conf/fpga/BobdaWKKN17	poster	2017	289	Automatic Generation of Hardware Sandboxes for Trojan Mitigation in Systems on Chip (Abstract Only).
+conf/fpga/ZhaoH17	poster	2017	289	Using Vivado-HLS for Structural Design: a NoC Case Study (Abstract Only).
+conf/fpga/FuHRGLZLZY17	poster	2017	289-290	Accelerating Financial Market Server through Hybrid List Design (Abstract Only).
+conf/fpga/LuYYXLW17	poster	2017	290	Joint Modulo Scheduling and Memory Partitioning with Multi-Bank Memory for High-Level Synthesis (Abstract Only).
+conf/fpga/NakaharaYIM17	poster	2017	290	A Batch Normalization Free Binarized Convolutional Deep Neural Network on an FPGA (Abstract Only).
+conf/fpga/LiLXYR17	poster	2017	290-291	A 7.663-TOPS 8.2-W Energy-efficient FPGA Accelerator for Binary Convolutional Neural Networks (Abstract Only).
+conf/fpga/AlawadL17	poster	2017	291	Stochastic-Based Multi-stage Streaming Realization of a Deep Convolutional Neural Network (Abstract Only).
+conf/fpga/CongFHW017	poster	2017	291	CPU-FPGA Co-Optimization for Big Data Applications: A Case Study of In-Memory Samtool Sorting (Abstract Only).
+conf/fpga/VenierisB17	poster	2017	291-292	fpgaConvNet: Automated Mapping of Convolutional Neural Networks on FPGAs (Abstract Only).
+conf/fpga/PezzottiINCVA17	poster	2017	293	FPGA-based Hardware Accelerator for Image Reconstruction in Magnetic Resonance Imaging (Abstract Only).
+conf/fpga/ShenFM17	poster	2017	293	Storage-Efficient Batching for Minimizing Bandwidth of Fully-Connected Neural Network Layers (Abstract Only).
+conf/fpga/BanerjeeELCKCI17	poster	2017	293-294	ASAP: Accelerated Short Read Alignment on Programmable Hardware (Abstract Only).
+conf/fpga/LotfiG17	poster	2017	294	RxRE: Throughput Optimization for High-Level Synthesis using Resource-Aware Regularity Extraction (Abstract Only).
+conf/fpga/WuWLDLJLL17	poster	2017	294-295	GRT 2.0: An FPGA-based SDR Platform for Cognitive Radio Networks (Abstract Only).
+conf/fpga/SiripurapuGGC17	poster	2017	295	FPGA Implementation of Non-Uniform DFT for Accelerating Wireless Channel Simulations (Abstract Only).
+conf/fpga/YinLSLLW17	poster	2017	295	Learning Convolutional Neural Networks for Data-Flow Graph Mapping on Spatial Programmable Architectures (Abstract Only).
+conf/fpga/Chaudhuri17	poster	2017	295-296	Cache Timing Attacks from The SoCFPGA Coherency Port (Abstract Only).
+conf/fpga/LokeK17	poster	2017	296	An Energy-Efficient Design-Time Scheduler for FPGAs Leveraging Dynamic Frequency Scaling Emulation (Abstract Only).
+conf/fpga/MaoZHL17	poster	2017	296	Dynamic Partitioning for Library based Placement on Heterogeneous FPGAs (Abstract Only).
+conf/fpga/JinY18	poster	2018	285	Optimizations of Sequence Alignment on FPGA: A Case Study of Extended Sequence Alignment (Abstact Only).
+conf/fpga/KoizumiHI18	poster	2018	285	Continuous Skyline Computation Accelerator with Parallelizing Dominance Relation Calculations: (Abstract Only).
+conf/fpga/ZhaoNL18	poster	2018	285	Automatic Optimising CNN with Depthwise Separable Convolution on FPGA: (Abstact Only).
+conf/fpga/ChiZC18	poster	2018	286	An Optimal Microarchitecture for Stencil Computation with Data Reuse and Fine-Grained Parallelism: (Abstract Only).
+conf/fpga/KapreK18	poster	2018	286	FastTrack: Exploiting Fast FPGA Wiring for Implementing NoC Shortcuts (Abstract Only).
+conf/fpga/SongSLDJLJ18	poster	2018	286	A FPGA Friendly Approximate Computing Framework with Hybrid Neural Networks: (Abstract Only).
+conf/fpga/CongFH018	poster	2018	287	K-Flow: A Programming and Scheduling Framework to Optimize Dataflow Execution on CPU-FPGA Platforms: (Abstract Only).
+conf/fpga/JinF18	poster	2018	287	Evaluation of OpenCL Performance-oriented Optimizations for Streaming Kernels on the FPGA: (Abstract Only).
+conf/fpga/NurvitadhiCMMNC18	poster	2018	287	In-Package Domain-Specific ASICs for Intel® Stratix® 10 FPGAs: A Case Study of Accelerating Deep Learning Using TensorTile ASIC(Abstract Only).
+conf/fpga/ChenHBC18	poster	2018	288	FPGA-based LSTM Acceleration for Real-Time EEG Signal Processing: (Abstract Only).
+conf/fpga/CongFLWXZ18	poster	2018	288	Understanding Performance Differences of FPGAs and GPUs: (Abtract Only).
+conf/fpga/DingZMG18	poster	2018	289	Software/Hardware Co-design for Multichannel Scheduling in IEEE 802.11p MLME: (Abstract Only).
+conf/fpga/ShenZXL18	poster	2018	289	Towards Serial-Equivalent Parallel Routing for FPGAs: (Abstract Only).
+conf/fpga/SuH18	poster	2018	289	Solving Satisfiability Problem on Quantum Annealer: A Lesson from FPGA CAD Tools: (Abstract Only).
+conf/fpga/XuWZGLZ18	poster	2018	289	Domino: An Asynchronous and Energy-efficient Accelerator for Graph Processing: (Abstract Only).
+conf/fpga/BartikUKB18	poster	2018	290	Performance Comparison of Multiple Approaches of Status Register for Medium Density Memory Suitable for Implementation of a Lossless Compression Dictionary: (Abstract Only).
+conf/fpga/LiuUXXLZ18	poster	2018	290	DATuner: An Extensible Distributed Autotuning Framework for FPGA Design and Design Automation: (Abstract Only).
+conf/fpga/ShenZXL18a	poster	2018	290	BoxPlacer: Force Directed-Based Timing-Driven Placement for Large-Scale FPGAs: (Abstract Only).
+conf/fpga/DuLWG18	poster	2018	291	Software-Defined FPGA-Based Accelerator for Deep Convolutional Neural Networks: (Abstract Only).
+conf/fpga/QiaoDFWLCC18	poster	2018	291	High-Throughput Lossless Compression on Tightly Coupled CPU-FPGA Platforms: (Abstract Only).
+conf/fpga/SuzukiH18	poster	2018	291	Design of an MTJ-Based Nonvolatile LUT Circuit with a Data-Update Minimized Shift Operation for an Ultra-Low-Power FPGA: (Abstract Only).
+conf/fpga/ZhangZSXL18	poster	2018	291	Mapping Large-Scale DNNs on Asymmetric FPGAs: (Abstract Only).
+conf/fpga/HusseinDR18	poster	2018	293	HexCell: a Hexagonal Cell for Evolvable Systolic Arrays on FPGAs: (Abstract Only).
+conf/fpga/LiuNL18	poster	2018	293	A Low-Power Deconvolutional Accelerator for Convolutional Neural Network Based Segmentation on FPGA: Abstract Only.
+conf/fpga/YuY18	poster	2018	293	Performance Comparison of Multiples and Target Detection with Imager-driven Processing Mode for Ultrafast-Imager: (Abstract Only).
+conf/fpga/AsiaticiMI18	poster	2018	294	FPGAs in the Datacenters: the Case of Parallel Hybrid Super Scalar String Sample Sort (pHS5)(Abstract Only).
+conf/fpga/AyorindeQC18	poster	2018	294	FGC: A Tool-flow for Generating and Configuring Custom FPGAs(Abstract Only).
+conf/fpga/ColangeloNNMMN18	poster	2018	294	Exploration of Low Numeric Precision Deep Learning Inference Using Intel® FPGAs: (Abstract Only).
+conf/fpga/DaoudLR18	poster	2018	294	SIFT Keypoint Descriptor Matching Algorithm: A Fully Pipelined Accelerator on FPGA(Abstract Only).
+conf/fpga/GuerrieriKALBI18	poster	2018	295	LEOSoC: An Open-Source Cross-Platform Embedded Linux Library for Managing Hardware Accelerators in Heterogeneous System-on-Chips(Abstract Only).
+conf/fpga/MaoHWZDYY18	poster	2018	295	A Self-adaptation Method of Fitting Convolutional Neural Network into FPGA: Abstract Only).
+conf/fpga/Vissers19	keynote	2019	83	Versal: The Xilinx Adaptive Compute Acceleration Platform (ACAP).
+conf/fpga/JinF19	poster	2019	116	Base64 Encoding on OpenCL FPGA Platform.
+conf/fpga/KoehnA19	poster	2019	116	Scheduling Data in Neural Network Applications.
+conf/fpga/MannosDS19	poster	2019	116	Fault Testing a Synthesizable Embedded Processor at Gate Level using UltraScale FPGA Emulation.
+conf/fpga/ChenS19	poster	2019	117	A Deep-Reinforcement-Learning-Based Scheduler for High-Level Synthesis.
+conf/fpga/ShenWHWZ19	poster	2019	117	Accelerating 3D CNN-based Lung Nodule Segmentation on a Multi-FPGA System.
+conf/fpga/WijeratneEJRP19	poster	2019	117	Scalable High Performance SDN Switch Architecture on FPGA for Core Networks.
+conf/fpga/HeKZ19	poster	2019	117-118	SparseBNN: Joint Algorithm/Hardware Optimization to Exploit Structured Sparsity in Binary Neural Network.
+conf/fpga/JingLY19	poster	2019	118	A Deep Learning Inference Accelerator Based on Model Compression on FPGA.
+conf/fpga/ShiLGKZ19	poster	2019	118	Sparse Winograd Convolutional Neural Networks on Small-scale Systolic Arrays.
+conf/fpga/ZandD19	poster	2019	118-119	HSC-FPGA.
+conf/fpga/NurvitadhiKJBST19	poster	2019	119	Evaluating and Enhancing Intel® Stratix® 10 FPGAs for Persistent Real-Time AI.
+conf/fpga/ShenX19	poster	2019	119	Parrot: A More Effective Parallel Routing Approach to FPGAs.
+conf/fpga/YouW19	poster	2019	119	A Reconfigurable Accelerator for Sparse Convolutional Neural Networks.
+conf/fpga/GaoR19	poster	2019	120	A Pixel-Parallel Virtual-Image Architecture for High Performance and Power Efficient Graph Cuts Inference.
+conf/fpga/Wei0ZYC19	poster	2019	120	Overcoming Data Transfer Bottlenecks in DNN Accelerators via Layer-Conscious Memory Managment.
+conf/fpga/ZhangL19	poster	2019	120	Unleashing the Power of Soft Logic for Convolutional Neural Network Acceleration via Product Quantization.
+conf/fpga/DassNMS19	poster	2019	121	FPGA-based Distributed Edge Training of SVM.
+conf/fpga/GuYSPFXW19	poster	2019	121	Highly Efficient Sparse Neural Network Computing: Hardware and Software Solutions.
+conf/fpga/LiXZPWL19	poster	2019	121	Transistor-Level Optimization Methodology for GRM FPGA Interconnect Circuits.
+conf/fpga/DiaoJLY0DDSXZL19	poster	2019	184	PAI-FCNN: FPGA Based CNN Inference System.
+conf/fpga/LimBW19	poster	2019	184	JuxtaPiton: Enabling Heterogeneous-ISA Research with RISC-V and SPARC FPGA Soft-cores.
+conf/fpga/ZhouVS19	poster	2019	184	MODA-PSO: Towards Fast Hard Block Legalization for Analytical FPGA Placement.
+conf/fpga/ChenXYLC19	poster	2019	185	A PYNQ-compliant Online Platform for Zynq-based DNN Developers.
+conf/fpga/YangWMYA19	poster	2019	185	SwitchAgg: A Further Step Towards In-Network Computation.
+conf/fpga/ZengLLKXSHWY19	poster	2019	185	A Fine-Grained Sparse Accelerator for Multi-Precision DNN.
+conf/fpga/JohnsenS19	poster	2019	186	Building FPGA State Machines from Sequential Code.
+conf/fpga/KorolijaS19	poster	2019	186	Design and Implementation of a Deterministic FPGA Router on a CPU+FPGA Acceleration Platform.
+conf/fpga/NakaharaJSS19	poster	2019	186	An FPGA-based Fine Tuning Accelerator for a Sparse CNN.
+conf/fpga/LiuC19	poster	2019	187	Dataflow Systolic Array Implementations of Matrix Decomposition Using High Level Synthesis.
+conf/fpga/Lu0HLCZ19	poster	2019	187	Speedy: An Accelerator for Sparse Convolutional Neural Networks on FPGAs.
+conf/fpga/XieL19	poster	2019	187	Embracing Systolic: Super Systolization of Large-Scale Circulant Matrix-vector Multiplication on FPGA with Subquadratic Space Complexity.
+conf/fpga/XingLSZQJLWSW19	poster	2019	187-188	DNNVM: End-to-End Compiler Leveraging Operation Fusion on FPGA-based CNN Accelerators.
+conf/fpga/FengZLSZ19	poster	2019	188	A Hybrid Data-Consistent Framework for Link-Aware AccessManagement in Emerging CPU-FPGA Platforms.
+conf/fpga/KucherenkoNI19	poster	2019	188	On Feasibility of FPGAs Without Dedicated Programmable Interconnect Structure.
+conf/fpga/LanGZXNLC19	poster	2019	188-189	Fast Confidence Detection: One Hot Way to Detect Adversarial Attacks via Sensor Pattern Noise Fingerprinting.
+conf/fpga/GuoLYNLWY19	poster	2019	189	Compressed CNN Training with FPGA-based Accelerator.
+conf/fpga/TangL019	poster	2019	189	FTConv: FPGA Acceleration for Transposed Convolution Layers in Deep Neural Networks.
+conf/fpga/EscobedoL19	poster	2019	189-190	Optimizing Order-Associative Kernel Computation with Joint Memory Banking and Data Reuse.
+conf/fpga/MaragosLSP19	poster	2019	190	PVT-Aware Sensing and Voltage Scaling for Energy Efficient FPGAs.
+conf/fpga/ShererFLL19	poster	2019	190	Software Hardware Co-Optimized BFS on FPGAs.
+conf/fpga/Chen19	panel	2019	201	FPGAs in Supercomputers: Opportunity or Folly?
+conf/fpga/HeZYLL19	poster	2019	304	How to Accelerate FPGA Application in an Asynchronous Way?
+conf/fpga/JinF19a	poster	2019	304	Nuclear Reactor Simulations on OpenCL FPGA Platform.
+conf/fpga/TuricuCV19	poster	2019	304-305	Storage Mirroring for Bare-Metal Systems on FPGA Devices.
+conf/fpga/DuarteHHJKKLNPR19	poster	2019	305	Fast Inference of Deep Neural Networks for Real-time Particle Physics Applications.
+conf/fpga/JiangZSZYSH19	poster	2019	305	XFER: A Novel Design to Achieve Super-Linear Performance on Multiple FPGAs for Real-Time AI.
+conf/fpga/AzariDV19	poster	2019	305-306	An Energy-Efficient FPGA Implementation of an LSTM Network Using Approximate Computing.
+conf/fpga/BandaraEKK19	poster	2019	306	BRISC-V: An Open-Source Architecture Design Space Exploration Toolbox.
+conf/fpga/FuZSLZ19	poster	2019	306	Towards Fast and Energy-Efficient Binarized Neural Network Inference on FPGA.
+conf/fpga/GlickGNW19	poster	2019	306-307	Maverick: A Stand-alone CAD Flow for Xilinx 7-Series FPGAs.
+conf/fpga/Konda19	poster	2019	307	Hierarchical FPGA Fabrics using 2D-Benes-BFT-Pyramid Network Layouts with Optimizations.
+conf/fpga/Konda19a	poster	2019	307	Flat FPGA Fabrics Derived from 2D-Benes-BFT-Pyramid Networks with Optimizations and Enhancements.
+conf/fpga/KapralosC19	poster	2019	307-308	HOTMeTaL: Hardware Optimization Tool for Memory Table and Logic Conversion.
+conf/fpga/MalikK19	poster	2019	308	Enhancing Butterfly Fat Tree NoCs for FPGAs with Lightweight Flow Control.
+conf/fpga/ZhangC0BX19	poster	2019	308	Engaging Heterogeneous FPGAs in the Cloud.
+conf/fpga/RampalliSBTK19	poster	2019	308-309	Efficient FPGA Implementation of Conjugate Gradient Methods for Laplacian System using HLS.
+conf/fpga/ChangZL19	poster	2019	309	A FPGA Implementation of Farneback Optical Flow by High-Level Synthesis.
+conf/fpga/VogelSGA19	poster	2019	309	Efficient Acceleration of CNNs for Semantic Segmentation on FPGAs.
+conf/fpga/Lerner20	invited	2020	21	Establishing Trust in Microelectronics.
+conf/fpga/Szefer20	invited	2020	22	Thermal and Voltage Side and Covert Channels and Attacks in Cloud FPGAs.
+conf/fpga/Koeberl20	invited	2020	23	Multi-tenant FPGA Security: Challenges and Opportunities.
+conf/fpga/McNeil20	invited	2020	24-25	FPGA / SoC Security: Arms Race in the Cloud.
+conf/fpga/Putnam20	panel	2020	26	What To Do With Datacenter FPGAs Besides Deep Learning.
+conf/fpga/Iyer20	keynote	2020	27-28	Symbiosis in Action: Reconfigurable Architectures and EDA.
+conf/fpga/Nijssen20	panel	2020	172	FPGAs will Never be the Same Again: How the Newest FPGA Architectures are Totally Disrupting the Entire FPGA Ecosystem as We Know It.
+conf/fpga/Kathail20	keynote	2020	173-174	Xilinx Vitis Unified Software Platform.
+conf/fpga/BezatiEL20	poster	2020	310	Advanced Dataflow Programming using Actor Machines for High-Level Synthesis.
+conf/fpga/DewanG20	poster	2020	310	Programming Abstractions for Configurable Hardware: Survey and Research Directions.
+conf/fpga/KimLJ0SK20	poster	2020	310	Pipeline-aware Logic Deduplication in High-Level Synthesis for Post-Quantum Cryptography Algorithms.
+conf/fpga/GuoLCWYCZC20	poster	2020	311	Analysis and Optimization of the Implicit Broadcasts in FPGA HLS to Improve Maximum Frequency.
+conf/fpga/LuinaudSSSL20	poster	2020	311	Unleashing the Power of FPGAs as Programmable Switches.
+conf/fpga/TineLVK20	poster	2020	311	Productive Hardware Designs using Hybrid HLS-RTL Development.
+conf/fpga/GoswamiSB20	poster	2020	312	MLSBench: A Synthesizable Dataset of HLS Designs to Support ML Based Design Flows.
+conf/fpga/MokriALH20	poster	2020	312	Early-stage Automated Identification of Similar Hardware Implementations with Abstract-Syntax-Tree.
+conf/fpga/PortE20	poster	2020	312	Hardware Description Beyond Register-Transfer Level Languages.
+conf/fpga/MohanAKM20	poster	2020	313	A Top-Down Design Methodology for Synthesizing FPGA Fabrics Using Standard ASIC Flow.
+conf/fpga/RahnamaCTG20	poster	2020	313	Scalable FPGA Median Filtering using Multiple Efficient Passes.
+conf/fpga/YangWGZ20	poster	2020	313	ConvCloud: An Adaptive Convolutional Neural Network Accelerator on Cloud FPGAs.
+conf/fpga/HeLZLG20	poster	2020	314	FeCaffe: FPGA-enabled Caffe with OpenCL for Deep Learning Training and Inference on Intel Stratix 10.
+conf/fpga/AbdelfattahDCLK20	poster	2020	315	Codesign-NAS: Automatic FPGA/CNN Codesign Using Neural Architecture Search.
+conf/fpga/EscobedoL20	poster	2020	315	DOMIS: Dual-Bank Optimal Micro-Architecture for Iterative Stencils.
+conf/fpga/ShenWTZZ20	poster	2020	315	Scalable FPGA-based Architecture for High-Performance Per-Flow Traffic Measurement.
+conf/fpga/PalchaudhuriSD20	poster	2020	316	Placement Aware Design and Automation of High Speed Architectures for Tree-Structured Linear Cellular Automata on FPGAs with Scan Path Insertion.
+conf/fpga/YuXZYQSXDWY20	poster	2020	316	INCAME: INterruptible CNN Accelerator for Multi-robot Exploration.
+conf/fpga/ZhangHTLJLATSFX20	poster	2020	316	LPAC: A Low-Precision Accelerator for CNN on FPGAs.
+conf/fpga/BlottKHUFGLD20	poster	2020	317	Evaluation of Optimized CNNs on FPGA and non-FPGA based Accelerators using a Novel Benchmarking Approach.
+conf/fpga/MirzargarGS20	poster	2020	317	CloudMoles: Surveillance of Power-Wasting Activities by Infiltrating Undercover Sensors.
+conf/fpga/ZengDZSGG0Y20	poster	2020	317	Enable Efficient and Flexible FPGA Virtualization for Deep Learning in the Cloud.
+conf/fpga/ChenBBC20	poster	2020	318	CANSEE: Customized Accelerator for Neural Signal Enhancement and Extraction from the Calcium Image in Real Time.
+conf/fpga/EjjehAR20	poster	2020	318	Studying the Potential of Automatic Optimizations in the Intel FPGA SDK for OpenCL.
+conf/fpga/WuWCWH20	poster	2020	318	Low Precision Floating Point Arithmetic for High Performance FPGA-based CNN Acceleration.
+conf/fpga/LiLZSCJ20	poster	2020	319	Maximizing CNN Throughput on FPGA Clusters.
+conf/fpga/MiedemaSNAMS20	poster	2020	319	Synthesis-Free, Flexible and Fast Hardware Library for Biophysically Plausible Neurosimulations.
+conf/fpga/NakaharaQJL20	poster	2020	319	R2CNN: Recurrent Residual Convolutional Neural Network on FPGA.
+conf/fpga/HallB20	poster	2020	320	HPIPE: Heterogeneous Layer-Pipelined and Sparse-Aware CNN Inference for FPGAs.
+conf/fpga/ShiDWLSD20	poster	2020	320	FTDL: An FPGA-tailored Architecture for Deep Learning Systems.
+conf/fpga/KoshibaWMS20	poster	2020	321	Performance Evaluation and Power Analysis of Teraflop-scale Fluid Simulation with Stratix 10 FPGA.
+conf/fpga/TineELVK20	poster	2020	321	Cash: A Single-Source Hardware-Software Codesign Framework for Rapid Prototyping.
+conf/fpga/ZhouVS20	poster	2020	321	On the Exploration of Connection-aware Partitioning for Parallel FPGA Routing.
+conf/fpga/LanghammerGB20	poster	2020	322	High Density Pipelined 8bit Multiplier Systolic Arrays for FPGA.
+conf/fpga/LiW20	poster	2020	322	Cycle-Free FPGA Routing Graphs.
+conf/fpga/WilliamsL20	poster	2020	322	Reactive Signal Obfuscation with Time-Fracturing to Counter Information Leakage in FPGAs.
+conf/fpga/AroraWJ20	poster	2020	323	The Case for Hard Matrix Multiplier Blocks in an FPGA.
+conf/fpga/RajatMKSPK20	poster	2020	323	QTAccel: A Generic FPGA based Design for Q-Table based Reinforcement Learning Accelerators.
+conf/fpga/Shelar20	poster	2020	323	An Algorithm for Delay Optimal Logic Replication for FPGAs Accounting for Combinational Loops.
+conf/fpga/AhmedK20	poster	2020	324	Accuracy-Aware Memory Allocation to Mitigate BRAM Errors for Voltage Underscaling on FPGA Overlay Accelerators.
+conf/fpga/AlachiotisSPRP20	poster	2020	324	Near-memory Acceleration for Scalable Phylogenetic Inference.
+conf/fpga/VossBTGMNRL20	poster	2020	324	Performance Portable FPGA Design.
+conf/fpga/HuDLLWL20	poster	2020	325	INTB: A New FPGA Interconnect Model for Architecture Exploration.
+conf/fpga/ZhangLWL20	poster	2020	325	FPTLOPT: An Automatic Transistor-Level Optimization Tool for GRM FPGA.
+conf/fpga/KimAK20	poster	2020	326	V-LSTM: An Efficient LSTM Accelerator Using Fixed Nonzero-Ratio Viterbi-Based Pruning.
+conf/fpga/Martinez-Corral20	poster	2020	326	DBHI: A Tool for Decoupled Functional Hardware-Software Co-Design on SoCs.
+conf/fpga/Harris21	keynote	2021	68	Scientific Applications of FPGAs at the LHC.
+conf/fpga/ChengWC21	poster	2021	145	Probabilistic Optimization for High-Level Synthesis.
+conf/fpga/ZhangKP21	poster	2021	145	A Framework for Optimizing GCN Inference on FPGA.
+conf/fpga/HuffDH21	poster	2021	145-146	Clockwork: Resource-Efficient Static Scheduling for Multi-Rate Image Processing Applications on FPGAs.
+conf/fpga/GhavamiEFS21	poster	2021	146	LEAP: A Deep Learning based Aging-Aware Architecture Exploration Framework for FPGAs.
+conf/fpga/SinghDGSMC21	poster	2021	146	Modeling FPGA-Based Systems via Few-Shot Learning.
+conf/fpga/JiangCT0G0F21	poster	2021	146-147	APCNN: Explore Multi-Layer Cooperation for CNN Optimization and Acceleration on FPGA.
+conf/fpga/LiuSLWCLL021	poster	2021	147	ScalaBFS: A Scalable BFS Accelerator on FPGA-HBM Platform.
+conf/fpga/SohrabizadehYGC21	poster	2021	147	AutoDSE: Enabling Software Programmers Design Efficient FPGA Accelerators.
+conf/fpga/DuHRW21	poster	2021	148	Fuzzing High-Level Synthesis Tools.
+conf/fpga/MaK0YH21	poster	2021	148	SWIFT: Small-World-based Structural Pruning to Accelerate DNN Inference on FPGA.
+conf/fpga/ShenZC21	poster	2021	148	RIFL: A Reliable Link Layer Network Protocol for FPGA-to-FPGA Communication.
+conf/fpga/Werthimer21	keynote	2021	224	Are We Alone? Searching for ET with FPGAs.
+conf/fpga/ChiGC0C21	poster	2021	225	Extending High-Level Synthesis for Task-Parallel Programs.
+conf/fpga/SharmaC21	poster	2021	225	Exploring PGAS Communication for Heterogeneous Clusters with FPGAs.
+conf/fpga/ZhangYC0F21	poster	2021	225	Stealing Neural Network Structure through Remote FPGA Side-channel Analysis.
+conf/fpga/FadamiroRMH21	poster	2021	226	Simulating and Evaluating a Quaternary Logic FPGA Based on Floating-gate Memories and Voltage Division.
+conf/fpga/JosipovicMGI21	poster	2021	226	Resource Sharing in Dataflow Circuits.
+conf/fpga/EmamiBJL21	poster	2021	226-227	Triggered Scheduling: Efficient Detection of Dataflow Network Idleness on Heterogeneous Systems.
+conf/fpga/GobulukogluDHRK21	poster	2021	227	Classifying Computations on Multi-Tenant FPGAs.
+conf/fpga/KhanKKHWH21	poster	2021	227	NPE: An FPGA-based Overlay Processor for Natural Language Processing.
+conf/fpga/HuangWJWCH21	poster	2021	227-228	PyLog: An Algorithm-Centric Python-Based FPGA Programming and Synthesis Flow.
+conf/fpga/RasoulinezhadBL21	poster	2021	228	MLBlocks: FPGA Blocks for Machine Learning Applications.
+conf/fpga/ZengDSLZWZYCWY21	poster	2021	228	3M-AI: A Multi-task and Multi-core Virtualization Framework for Multi-FPGA AI Systems in the Cloud.
+conf/fpga/Tokei22	keynote	2022	49	Logic Scaling Options for the Next 10 Years: From FinFet to CFET, from Dual Damascene to Semi Damascene.
+conf/fpga/AgrawalYJ22	poster	2022	50	Efficient FPGA-based ECDSA Verification Engine For Permissioned Blockchains.
+conf/fpga/HuangLCYLLYLYM22	poster	2022	50	A High Throughput Multi-bit-width 3D Systolic Accelerator for NAS Optimized Deep Neural Networks on FPGA.
+conf/fpga/SohrabizadehBSC22	poster	2022	50	Automated Accelerator Optimization Aided by Graph Neural Networks.
+conf/fpga/GkekaPTPHTALB22	poster	2022	51	FPGA Accelerators for Robust Visual SLAM on Humanoid Robots.
+conf/fpga/LiuOGB22	poster	2022	51	Hardware Acceleration of Nonparametric Belief Propagation for Efficient Robot Manipulation.
+conf/fpga/YeKP22	poster	2022	51	End-to-End Acceleration of Homomorphic Encrypted CNN Inference on FPGAs.
+conf/fpga/AroraBAHJ22	poster	2022	52	MathRAMs: Configurable Fused Compute-Memory Blocks for FPGAs.
+conf/fpga/ShadabZGAL22	poster	2022	52	HMT: A Hardware-Centric Hybrid Bonsai Merkle Tree Algorithm for High-Performance Authentication.
+conf/fpga/BarkerEK22	poster	2022	53	Synthesized Garbage Collection for FPGA Accelerators.
+conf/fpga/Singh22	keynote	2022	153	The Virtuous Cycles of Determinism: Programming Groq's Tensor Streaming Processor.
+conf/fpga/NeyDHSCBW22	poster	2022	154	FPGA-based Trainable Autoencoder for Communication Systems.
+conf/fpga/XuM0W22	poster	2022	154	Highly Scalable Runtime Countermeasure Against Microprobing Attacks on Die-to-Die Interconnections in System-in-Package.
+conf/fpga/ZhangZP22	poster	2022	154	DecGNN: A Framework for Mapping Decoupled GNN Models onto CPU-FPGA Heterogeneous Platform.
+conf/fpga/BagherbeikXMKTS22	poster	2022	155	MAQO: A Scalable Many-Core Annealer for Quadratic Optimization on a Stratix 10 FPGA.
+conf/fpga/LuoZDX22	poster	2022	155	An Integrity Checking Framework for AXI Protocol in Multi-tenant FPGA.
+conf/fpga/XiaoD22	poster	2022	155	HiPR: Fast, Incremental Custom Partial Reconfiguration for HLS Developers.
+conf/fpga/SohrabizadehCC22	poster	2022	156	SPA-GCN: Efficient and Flexible GCN Accelerator with Application for Graph Similarity Computation.
+conf/fpga/XieHB22	poster	2022	156	Ultra Low-Complexity Implementation of Binary Ring-LWE based Post-Quantum Cryptography on FPGA Platform.
+conf/fpga/DamghaniK22	poster	2022	157	Yosys+Odin-II: The Odin-II Partial Mapper with Yosys Coarse-grained Netlists in VTR.
+conf/fpga/Amarasinghe23	keynote	2023	1-2	Compiler Support for Structured Data.
+conf/fpga/AasaraaiCMSVB23	poster	2023	47	Cyclone-NTT: An NTT/FFT Architecture Using Quasi-Streaming of Large Datasets on DDR- and HBM-based FPGA Platforms.
+conf/fpga/ShadabZGL23	poster	2023	47	OMT: A Demand-Adaptive, Hardware-Targeted Bonsai Merkle Tree Framework for Embedded Heterogeneous Memory Platform.
+conf/fpga/Kang23	poster	2023	48	AoCStream: All-on-Chip CNN Accelerator With Stream-Based Line-Buffer Architecture.
+conf/fpga/OberschulteMB23	poster	2023	48	Fault Detection on Multi COTS FPGA Systems for Physics Experiments on the International Space Station.
+conf/fpga/ChenZMTLZYW23	poster	2023	49	Graph-OPU: An FPGA-Based Overlay Processor for Graph Neural Networks.
+conf/fpga/MandavaC23	poster	2023	49	Nimblock: Scheduling for Fine-grained FPGA Sharing through Virtualization.
+conf/fpga/LoCQCC23	poster	2023	50	HMLib: Efficient Data Transfer for HLS Using Host Memory.
+conf/fpga/Martin23	poster	2023	50	An Efficient High-Speed FFT Implementation.
+conf/fpga/DaiSL23	poster	2023	51	Weave: Abstraction for Accelerator Integration of Generated Modules.
+conf/fpga/XuYYJW23	poster	2023	51	A Novel FPGA Simulator Accelerating Reinforcement Learning-Based Design of Power Converters.
+conf/fpga/InagakiYLSH23	poster	2023	52	Power Side-channel Countermeasures for ARX Ciphers using High-level Synthesis.
+conf/fpga/ShuXSFFH23	poster	2023	52	A Fractal Astronomical Correlator Based on FPGA Cluster with Scalability.
+conf/fpga/GuoLLBL23	poster	2023	53	Single-Batch CNN Training using Block Minifloats on FPGAs.
+conf/fpga/HowABLSG23	panel	2023	149	Open-source and FPGAs: Hardware, Software, Both or None?
+conf/fpga/Dastidar23	keynote	2023	151	FPGAs and Their Evolving Role in Domain Specific Architectures: A Case Study of the AMD 400G Adaptive SmartNIC/DPU SoC.
+conf/fpga/HuangLHLW023	poster	2023	229	Multi-bit-width CNN Accelerator with Systolic-in-Systolic Dataflow and Single DSP Multiple Multiplication Scheme.
+conf/fpga/WengMLKSKDDK23	poster	2023	229	Adapting Skip Connections for Resource-Efficient FPGA Inference.
+conf/fpga/GourounasHFTJG23	poster	2023	230	LAWS: Large-Scale Accelerated Wave Simulations on FPGAs.
+conf/fpga/SukhwaniKOSOWHA23	poster	2023	230	Janus: An Experimental Reconfigurable SmartNIC with P4 Programmability and SDN Isolation.
+conf/fpga/GunterW23	poster	2023	231	Towards a Machine Learning Approach to Predicting the Difficulty of FPGA Routing Problems.
+conf/fpga/ShrivastavaNRGS23	poster	2023	231	Mitigating the Last-Mile Bottleneck: A Two-Step Approach For Faster Commercial FPGA Routing.
+conf/fpga/Chen023	poster	2023	232	A Flexible Toolflow for Mapping CNN Models to High Performance FPGA-based Accelerators.
+conf/fpga/SusskindABDMBLF23	poster	2023	232	An FPGA-Based Weightless Neural Network for Edge Network Intrusion Detection.
+conf/fpga/LiZ23	poster	2023	233	FPGA Acceleration for Successive Interference Cancellation in Severe Multipath Acoustic Communication Channels.
+conf/fpga/SozzoCSS23	poster	2023	233	Senju: A Framework for the Design of Highly Parallel FPGA-based Iterative Stencil Loop Accelerators.
+conf/fpga/MosanuFSS23	poster	2023	234	FreezeTime: Towards System Emulation through Architectural Virtualization.
+conf/fpga/Sherwood24	keynote	2024	1	Security, Synapses, Sustainability, and Superconducting: A Look at Possible Futures for the FPGA.
+conf/fpga/0001YCW24	poster	2024	40	Design and Implementation of a Primary Visual Cortex Pathway Model Based on Opponent-process Theory.
+conf/fpga/GuerrieriGJI24	poster	2024	40	DynaRapid: From C to FPGA in a Few Seconds.
+conf/fpga/RayDQY24a	poster	2024	41	Hardcaml: An OCaml Hardware Domain-Specific Language for Efficient and Robust Design.
+conf/fpga/WangZLC0024	poster	2024	41	XUNI: Virtual Machine Abstraction for Self-contained and Multi-tenant Cloud FPGAs.
+conf/fpga/AhmedB24	poster	2024	42	ISO-TENANT: Rethinking FPGA Power Distribution Network (PDN): A Hardware Based Solution for Remote Power Side Channel Attacks in FPGA.
+conf/fpga/NiuZZTYLH24	poster	2024	42	Accelerating Autonomous Path Planning on FPGAs with Sparsity-Aware HW/SW Co-Optimizations.
+conf/fpga/GerlachKBEHP24	poster	2024	43	FPGA-Placement via Quantum Annealing.
+conf/fpga/NassarMGBTH24	poster	2024	43	Covert-Hammer: Coordinating Power-Hammering on Multi-tenant FPGAs via Covert Channels.
+conf/fpga/Gupta24	keynote	2024	142	My Fifteen Year Journey of Deploying FPGA Accelerated Solutions.
+conf/fpga/ChenT24	poster	2024	183	A Flexible, Fast, Low Bandwidth Block-based Acceleration Architecture for CNN Inference on FPGAs.
+conf/fpga/Yang0FZZXL24	poster	2024	183	E4SA: An Ultra-Efficient Systolic Array Architecture for 4-Bit Convolutional Neural Networks.
+conf/fpga/JiangVDL24	poster	2024	184	Efficient Neural Networks on the Edge with FPGAs by Optimizing an Adaptive Activation Function.
+conf/fpga/PougetPC24	poster	2024	184	Automatic Hardware Pragma Insertion in High-Level Synthesis: A Non-Linear Programming Approach.
+conf/fpga/ChenZDXYZCZ24	poster	2024	185	A Comprehensive Evaluation of FPGA-Based Spatial Acceleration of LLMs.
+conf/fpga/QianLL0ZC024	poster	2024	185	AutoHammer: Breaking the Compilation Wall Between Deep Neural Network and Overlay-based FPGA Accelerator.
+conf/fpga/XuL024	poster	2024	186	Hermes: Enhancing Extensibility in High-Level Synthesis through Multi-Level IRs.
+conf/fpga/XuPHL024	poster	2024	186	HR-GCN: An Efficient GCN Accelerator for Heterogeneous Graph Data and R-GCN Model.
+conf/fpga/WeiASJ24	poster	2024	187	Cross-FPGA Power Estimation from High Level Synthesis via Transfer-Learning.
+conf/fpga/WuZGLW024	poster	2024	187	Efficient Message Passing Architecture for GCN Training on HBM-based FPGAs with Orthogonal Topology On-Chip Networks.
+conf/fpga/Reinhardt25	keynote	2025	1	Architectures for AI.
+conf/fpga/HawksPTTRRTGDL25	poster	2025	43	wa-hls4ml and lui-gnn: A Benchmark and GNN based Surrogate Model for hls4ml Resource and Latency Estimation.
+conf/fpga/HeGKC25	poster	2025	44	InTRRA: Inter-Task Resource-Repurposing Accelerator for Efficient Transformer Inference on FPGAs.
+conf/fpga/LiZWY25	poster	2025	45	DPUV4E: High-Throughput DPU Architecture Design for CNN on Versal ACAP.
+conf/fpga/MhatreMBTA25	poster	2025	46	Performance Analysis of GEMM Workloads on the AMD Versal Platform.
+conf/fpga/YangYLHNP25	poster	2025	47	HiGTR: High-Performance FPGA Implementation of Complete GNN-based Trajectory Reconstruction for HEP.
+conf/fpga/Cansio25	poster	2025	48	FPGA Implementation of a 1D-CNN Modulation Classifier for Radar Signals.
+conf/fpga/OberschulteSB25	poster	2025	49	RRNS Arith Lib - An Open-Source Redundant Residue Number System Arithmetic VHDL Library.
+conf/fpga/SinghA0HDB25	poster	2025	50	Resource Scheduling for Real-Time Machine Learning.
+conf/fpga/YangCLLHH25	poster	2025	51	BAQET: BRAM-aware Quantization for Efficient Transformer Inference via Stream-based Architecture on an FPGA.
+conf/fpga/JungemannWRP25	poster	2025	52	Neural Network Inference in High-Performance Computing: Closing the Gap for FINN based Reconfigurable Accelerators.
+conf/fpga/CuiXZ025	poster	2025	53	An Empirical Comparision of LLM-based Hardware Design and High-level Synthesis.
+conf/fpga/BlevecLWA25	poster	2025	54	FPGA-Oriented Design Space Exploration of a Real-Time Road Scene Semantic Segmentation Deep Neural Network.
+conf/fpga/MaYZLSWLWZGLZZN25	poster	2025	55	FMC-LLM: Enabling FPGAs for Efficient Batched Decoding of 70B+ LLMs with a Memory-Centric Streaming Architecture.
+conf/fpga/Wawrzynek25	keynote	2025	146	Lessons from 40 Years of Reconfigurable Computing.
+conf/fpga/GajjarZENJSPFIB25	poster	2025	179	Enhancing FPGAs with Analog In-Memory Computing Macros.
+conf/fpga/YeR25	poster	2025	180	Measuring the Minimum Power Requirement of FPGA Architectural Specifications.
+conf/fpga/JiCZYZSSHJD025	poster	2025	181	Towards Accelerator Customization in Real-time Safety-critical Systems.
+conf/fpga/LiM25	poster	2025	182	PipeLink: A Pipelined Resource Sharing System for Dataflow High-Level Synthesis.
+conf/fpga/FarooqRFA25	poster	2025	183	High Throughput Low Latency Network Intrusion Detection on FPGAs: A Raw Packet Approach.
+conf/fpga/WangTXWDPL25	poster	2025	184	HEDWIG: Homomorphic Encryption Accelerator Design Using BFV-HPS With HiGh-Speed Fixed-Point Approximation.
+conf/fpga/0002R25	poster	2025	185	Seamless Acceleration of Fortran Intrinsics via AMD AI Engines.
+conf/fpga/ErbasAPSWI25	poster	2025	186	No Time to Lose: Enabling Real-Time Fluorescence Lifetime Imaging on Resource-constrained FPGAs Through Efficient Scheduling.
+conf/fpga/ArkannezhadS26	poster	2026	34	Attest Like Software: Formally-Verified Software-Programmable Proof of Execution Architecture Using SoC FPGAs.
+conf/fpga/Xu0G26	poster	2026	35	Hardware Software Optimizations for Fast Model Recovery on Reconfigurable Architectures (FPGAs) for Edge and Physical AI.
+conf/fpga/0001JZ026	poster	2026	36	A2H-MAS: An Algorithm-to-HLS Multi-Agent System for Automated and Reliable FPGA Implementation.
+conf/fpga/SonmezSI26	poster	2026	37	Chext: A Domain-specific Language for Safe and Agile Elastic Dataflow Accelerators.
+conf/fpga/DuXYCJ026	poster	2026	38	Exploring Real-Time Power Electronics Simulation on AMD AIEs.
+conf/fpga/WickramasingheY26	poster	2026	39	A Model-Hardware Co-design Framework for Robust and Efficient CNN-Based SAR ATR.
+conf/fpga/SomoyeJM26	poster	2026	40	OpenPCIe: An Open-Source PCIe Controller.
+conf/fpga/RydellMG26	poster	2026	41	CAD-in-the-Cloud: Protecting FPGA Design Privacy via Redacted Netlists.
+conf/fpga/TakaRMVDM26	poster	2026	42	Striking the Balance: GEMM Performance Optimization Across Generations of Ryzen™ AI NPUs.
+conf/fpga/ZhangWWY0BZ26	poster	2026	43	Chrono-Fabric: A Decoupled Hierarchical Framework for Cycle-Accurate Coordination in Multi-FPGA Systems.
+conf/fpga/ShortMW26	poster	2026	137	A High-level Synthesis Toolchain for the Julia Language.
+conf/fpga/Rodriguez-Canal26	poster	2026	138	Towards Scheduling of Pipelined Dataflow Graphs in MLIR.
+conf/fpga/Townsend26	poster	2026	139	Multi-Port Memory with Bidirectional Ports for FPGAs Using XOR and LVT Methods.
+conf/fpga/ArockiarajPP26	poster	2026	140	NysX: An Accurate and Energy-Efficient FPGA Accelerator for Hyperdimensional Graph Classification at the Edge.
+conf/fpga/WaheedRS26	poster	2026	141	A Cloud-Native FPGA-Accelerated Framework and Methodology for Hardware Verification.
+conf/fpga/LiuZJH26	poster	2026	142	HFRWKV: A High-Performance Fully On-Chip Hardware Accelerator for RWKV.
+conf/fpga/DeloumeauOEHST26	poster	2026	143	Synchronized CPU-FPGA Tracing for Heterogeneous Platforms.
+conf/fpga/KholayK0KJ26	poster	2026	144	MARU: An ML-Based Framework for Area Estimation from FPGA Resource Usage.
+conf/fpga/Sunketa026	poster	2026	145	Closing the Loop on FPGA Verification: An Iterative Framework for Maximizing Routing Resource Coverage.
+conf/fpga/OblaLH26	poster	2026	146	Analysis and Optimization of Input-Dependent Stream Processing Pipelines on FPGAs.
+conf/fpga/RathvaASM26	poster	2026	179	FARE: A Fine-grained Pipelined Reconfigurable FlashAttention Kernel.
+conf/fpga/Gaikwad0PD0B26	poster	2026	180	PROM: Protection against Reverse Engineering Attacks through Programmable Logic Macros.
+conf/fpga/IwasakiSIKYSI26	poster	2026	181	Improving Area Efficiency in Synthesizable eFPGA with Multi-output Logic Cell and Domain-Specific Routing Architecture.
+conf/fpga/OjikaGBLM26	poster	2026	182	RISCBench: Benchmarking RISC-V Orchestration Efficiency in FPGA and FPGA-Like Computing Engines: An Industry Evaluation of Control-Plane Bottlenecks and Sustained Throughput Metrics.
+conf/fpga/0001D0SC26	poster	2026	183	AgRefactor: Refactoring for HLS Compatibility with a Self-Evolving Agentic Workflow.
+conf/fpga/LyuSHCX26	poster	2026	184	ViM-Q: Energy Efficient Algorithm-Hardware Co-Design for Dynamically Quantized Vision Mamba Models.
+conf/fpga/WohlbierBMS26	poster	2026	185	Modulation Recognition in a System-on-Chip.
+conf/fpga/LiuGZLL26	poster	2026	186	CODESCA: Co-Design for Spectral Clustering Acceleration.
+conf/fpga/0076YZXW26	poster	2026	187	FlexMSM: A Flexible FPGA-Based Accelerator for Multi-Scalar Multiplication with Reconfigurable Modular Arithmetic and Optimized Pippenger Scheduling.
+conf/fpga/PopoviciVICMR0Y26	poster	2026	188	A Hierarchical Methodology for Hardware Design Comparison in HPC Workloads.

@@ -1,0 +1,577 @@
+{
+ "year": 2015,
+ "source": "https://www.isfpga.org/past/fpga2015/FPGA%202015%20Program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Designer's Day, Session 1",
+   "chairs": [
+    "Satwant Singh {Satwant Singh Dblpgfxeacg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Physical Design Space Exploration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Source-Level Transformations to Improve High-Level Synthesis Debug and Validation on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Designer's Day, Session 2",
+   "chairs": [
+    "Zhiru Zhang {Zhiru Zhang Dblpibxecch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Software-Driven Hardware Development",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "InTime: A Machine Learning Approach for Efficient Selection of FPGA CAD Tool Parameters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Level Design Tools for Floating Point FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Designer's Day, Session 3",
+   "chairs": [
+    "Patrick Lysaght {Patrick Lysaght Dblpaaxeiad}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Unlocking FPGAs Using High Level Synthesis Compiler Technologies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rapid Prototyping of Wireless Physical Layer Modules Using Flexible Software/Hardware Design Flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancing Hardware Design Flows with MyHDL",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote Speech",
+   "chairs": [
+    "Stephen Neuendorffer {Stephen Neuendorffer Dblpihxbdgg}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The BEEcube Story: Lessons Learned from Running a FPGA Startup for the Past 7 Years",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Computer-aided Design",
+   "chairs": [
+    "Herman Schmit {Herman Schmit Dblpsxhermanschmit}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Application of Specific Delay Window Routing for Timing Optimization in FPGA Designs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fine-Grained Interconnect Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Delay-Bounded Routing for Shadow Registers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RapidSmith 2: A Framework for BEL-level CAD Exploration on Xilinx FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Technology Mapping into General Programmable Cells",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Configuration and Processing",
+   "chairs": [
+    "Steve Trimberger {Steven Trimberger Dblpjixbeii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "EURECA: On-Chip Configuration Generation for Effective Dynamic Data Access",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy-Efficient Discrete Signal Processing with Field Programmable Analog Arrays (FPAAs)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expanding OpenFlow Capabilities with Virtualized Reconfigurable Hardware",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Architecture 1",
+   "chairs": [
+    "Jonathan Rose {Jonathan Rose Dblprxjonathanrose}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Take the Highway: Design for Embedded NoCs on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancements in UltraScale CLB Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Floating-Point DSP Block Architecture for FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Architecture 2: Memory Systems",
+   "chairs": [
+    "Carl Ebeling {Carl Ebeling Dblpexcarlebeling}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Superoptimized Memory Subsystems for Streaming Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MATCHUP: Memory Abstractions for Heap Manipulating Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Impact of Memory Architecture on FPGA Energy Consumption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design Space Exploration of L1 Data Caches for FPGA-Based Multiprocessor Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Building a Healthy FPGA Ecosystem",
+     "authors": [
+      "John Lockwood {John W. Lockwood Dblpdbxbhbe} [moderator]",
+      "Michael Adler {Michael Adler Dblpcbxcbib} [panelist]",
+      "Dan Mansur {Dan Mansur Dblpifxhgaa} [panelist]",
+      "Derek Chiou {Derek Chiou Dblpagxfcjf} [panelist]",
+      "Mike Strickland {Mike Strickland Dblpbfixiadb} [panelist]",
+      "Jason Cong {Jason Cong Dblpcxjasoncong} [panelist]",
+      "Steve Teig {Steve Teig Dblpbdbxdcah} [panelist]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Processors and Accelerators",
+   "chairs": [
+    "Zhiru Zhang {Zhiru Zhang Dblpibxecch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimizing FPGA-based Accelerator Design for Deep Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wavefront Skipping using BRAMs for Conditional Algorithms on Vector Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Data Forwarding in Deeply Pipelined Soft Processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: High-level and System-level Synthesis",
+   "chairs": [
+    "Brad Hutchings {Brad L. Hutchings Dblphxbradlhutchings}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mapping-Aware Constrained Scheduling for LUT-Based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource-Aware Throughput Optimization for High-Level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Numerical Program Optimization for High-Level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "System-level Linking of Synthesised Hardware and Compiled Software Using a Higher-order Type System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Circuit Design",
+   "chairs": [
+    "Vaughn Betz {Vaughn Betz Dblphgxbfda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic Time-Redundancy Transformation for Fault-Tolerant Circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "200 MS/s ADC implemented in a FPGA employing TDCs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "0.5-V Highly Power-Efficient Programmable Logic using Nonvolatile Configuration Switch in BEOL",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Applications",
+   "chairs": [
+    "Kia Bazargan {Kia Bazargan Dblpbxkiabazargan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Energy and Memory Efficient Mapping of Bitonic Sorting on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ramethy: Reconfigurable Acceleration of Bisulfite Sequence Alignment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Efficient and Flexible FPGA Implementation of a Face Detection System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Novel Method for Enabling FPGA Context-Switch",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA Acceleration for Simultaneous Image Reconstruction and Segmentation based on the Mumford-Shah Regularization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Logic Gates in the routing network of FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time Obstacle Avoidance for Mobile Robots via Stereoscopic Vision Using Reconfigurable Hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards More Efficient Logic Blocks By Exploiting Biconditional Expansion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Automated Design Framework for Floating Point Scientific Algorithms using Field Programmable Gate Arrays (FPGAs)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequence-based In-Circuit Breakpoints for Post-Silicon Debug",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cost-Effective Memory Architecture to Achieve Flexible Configuration and Efficient Data Transmission for Coarse-Grained Reconfigurable Array",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring Efficiency of Ring Oscillator-Based Temperature Sensor Networks on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Formal Verification ATPG Search Engine Emulator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Platform-Independent Gigabit Communication for Low-Cost FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An FPGA-Based Accelerator for the 2D Implicit FDM and Its Application to Heat Conduction Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An FPGA Implementation of a Timing-Error Tolerant Discrete Cosine Transform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Parallel And Scalable Multi-FPGA based Architecture for High Performance Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Mixed-Grained Reconfigurable Computing Platform for Multiple-Standard Video Decoding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FiT: An Automated Toolkit for Matching Processor Architecture to Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-based BLOB Detection Using Dual-pipelining",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An FPGA Implementation of Multi-stream Tracking Hardware using 2D SIMD Array",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "300 Thousand Gates Single Event Effect Hardened SRAM-based FPGA for Space Application",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "REPROC: A Dynamically Reconfigurable Architecture for Symmetric Cryptography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architecture of Reconfigurable-Logic Cell Array with Atom Switch: Cluster Size & Routing Fabrics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Novel Method for FPGA Test Based on Partial Reconfiguration and Sorting Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Novel Composite Method to Accelerate Control Flow on Reconfigurable Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Acceleration of Synthetic Aperture Radar (SAR) Algorithms using Field Programmable Gate Arrays (FPGAs)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Embedded FPGA Operating System Optimized for Vision Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA Implementation of Trained Coarse Carrier Frequency Offset Estimation and Correction for OFDM Signals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy-Efficient High-Order FIR Filtering through Reconfigurable Stochastic Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Silicon Verification using High-Level Design Tools",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hardware Implementation of a Unit for Geometric Algebra Operations With Parallel Memory Arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Generation of Energy and Performance Pareto Front for FPGA Designs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Novel Coefficient Address Generation Algorithm for Split-Radix FFT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RapidPath: Accelerating Constrained Shortest Path Finding in Graphs on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High Level Programming of Document Classification Systems for Heterogeneous Environments using OpenCL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-Resource Bluespec Design of a Modular Acquisition and Stimulation System for Neuroscience",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bridging Architecture and Programming for Throughput-Oriented Vision Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Automatic Design Flow for Hybrid Parallel Computing on MPSoCs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MedianPipes: An FPGA based Highly Pipelined and Scalable Technique for Median Filtering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward Wave Digital Filter based Analog Circuit Emulation on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimized Fixed-Point FPGA Implementation of SVPWM for a Two-Level Inverter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Area Optimization of Arithmetic Units by Component Sharing for FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Customizable and High Performance Matrix Multiplication Kernel on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Complete Decision Support Queries Through High-Level Synthesis Technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Implementation of LUT with Large Numbers of Inputs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of a Loeffler DCT using Xilinx Vivado HLS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA Acceleration of Irregular Iterative Computations using Criticality-Aware Dataflow Optimizations",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpgfxeacg": "65/4026",
+  "Dblpibxecch": "81/4227",
+  "Dblpaaxeiad": "00/4803",
+  "Dblpihxbdgg": "87/1366",
+  "Dblpsxhermanschmit": "s/HermanSchmit",
+  "Dblpjixbeii": "98/1488",
+  "Dblprxjonathanrose": "r/JonathanRose",
+  "Dblpexcarlebeling": "e/CarlEbeling",
+  "Dblpdbxbhbe": "31/1714",
+  "Dblpcbxcbib": "21/2181",
+  "Dblpifxhgaa": "85/7600",
+  "Dblpagxfcjf": "06/5295",
+  "Dblpbfixiadb": "158/8031",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpbdbxdcah": "131/3207",
+  "Dblphxbradlhutchings": "h/BradLHutchings",
+  "Dblphgxbfda": "76/1530",
+  "Dblpbxkiabazargan": "b/KiaBazargan"
+ }
+}

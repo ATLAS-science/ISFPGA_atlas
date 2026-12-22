@@ -1,0 +1,26 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: isfpga                    # short id, lower case; ids of papers start with it ("isfpga2025:004")
+short: ISFPGA
+name: ACM/SIGDA International Symposium on Field-Programmable Gate Arrays
+edition_word: symposium       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/ISFPGA_atlas
+site: https://atlas-science.github.io/ISFPGA_atlas/
+intro: >-
+  Every circle is a person who took part in ISFPGA (the ACM/SIGDA International Symposium on Field-Programmable Gate
+  Arrays, often called just "FPGA"), the main yearly meeting on FPGAs: chips whose circuit can be changed after they are
+  made, so that one chip can be a video filter today and a network card tomorrow. It has been held every year since 1995,
+  after two workshops in 1992 and 1994.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at ISFPGA, or who chaired a session or gave a talk there.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the two workshops of 1992 and 1994, the programmes of 2011-2013 (only a part of them was found),
+  the session chairs of 2009, and the poster sessions of 1998-2000 and 2003-2005.
+talks_note: >-
+  Posters, keynotes, invited talks, tutorials, panels and session chairs are shown with a label
+  and counted apart from the papers; choose what to see in the list “Show”.

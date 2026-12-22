@@ -1,0 +1,628 @@
+{
+ "year": 2019,
+ "source": "https://www.isfpga.org/past/fpga2019/program.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [
+    "Stephen Neuendorffer {Stephen Neuendorffer Dblpihxbdgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The P4->NetFPGA Workflow for Line-Rate Packet Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Visual System Integrator: Invited Tutorial",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Build Your Own Domain-specific Solutions with RapidWright: Invited Tutorial",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning 1",
+   "chairs": [
+    "Jason Cong {Jason Cong Dblpcxjasoncong}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Synetgy: Algorithm-hardware Co-design for ConvNet Accelerators on Embedded FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "REQ-YOLO: A Resource-Aware, Efficient Quantization Framework for Object Detection on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reconfigurable Convolutional Kernels for Neural Networks on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning 2",
+   "chairs": [
+    "Andrew Ling {Andrew Ling Dblpbjexdjga}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "F5-HD: Fast Flexible FPGA-based Framework for Refreshing Hyperdimensional Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient and Effective Sparse LSTM on FPGA with Bank-Balanced Sparsity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cloud-DNN: An Open Framework for Mapping DNN Models to Cloud FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "John Lockwood {John W. Lockwood Dblpdbxbhbe}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Versal: The Xilinx Adaptive Compute Acceleration Platform (ACAP)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computing Architectures",
+   "chairs": [
+    "John Lockwood {John W. Lockwood Dblpdbxbhbe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Xilinx Adaptive Compute Acceleration Platform: VersalTM Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Math Doesn't Have to be Hard: Logic Block Architectures to Enhance Low-Precision Multiply-Accumulate on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LANMC: LSTM-Assisted Non-Rigid Motion Correction on FPGA for Calcium Image Stabilization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On-chip FPGA Debug Instrumentation for Machine Learning Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1",
+   "chairs": [
+    "George Constantinides {George A. Constantinides Dblpdixbjgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scheduling Data in Neural Network Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fault Testing a Synthesizable Embedded Processor at Gate Level using UltraScale FPGA Emulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Base64 Encoding on OpenCL FPGA Platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable High Performance SDN Switch Architecture on FPGA for Core Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Deep-Reinforcement-Learning-Based Scheduler for High-Level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating 3D CNN-based Lung Nodule Segmentation on a Multi-FPGA System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SparseBNN: Joint Algorithm/Hardware Optimization to Exploit Structured Sparsity in Binary Neural Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Deep Learning Inference Accelerator Based on Model Compression on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse Winograd Convolutional Neural Networks on Small-scale Systolic Arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating and Enhancing Intel® Stratix® 10 FPGAs for Persistent Real-Time AI",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parrot: A More Effective Parallel Routing Approach to FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Reconfigurable Accelerator for Sparse Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Overcoming Data Transfer Bottlenecks in DNN Accelerators via Layer-Conscious Memory Managment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Pixel-Parallel Virtual-Image Architecture for High Performance and Power Efficient Graph Cuts Inference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unleashing the Power of Soft Logic for Convolutional Neural Network Acceleration via Product Quantization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Highly Efficient Sparse Neural Network Computing: Hardware and Software Solutions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-based Distributed Edge Training of SVM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transistor-Level Optimization Methodology for GRM FPGA Interconnect Circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HSC-FPGA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "CAD",
+   "chairs": [
+    "Sinan Kaptanoglu {Sinan Kaptanoglu Dblpbjxdahe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-Commodity Flow-Based Spreading in a Commercial Analytic Placer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simultaneous Placement and Clock Tree Construction for Modern FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EASY: Efficient Arbiter SYnthesis from Multi-threaded Code",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Synthesis",
+   "chairs": [
+    "Martin Langhammer {Martin Langhammer Dblpigxeadg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Substream-Centric Maximum Matchings on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speculative Dataflow Circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constructing Concurrent Data Structures on FPGA with Channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rapid Cycle-Accurate Simulator for High-Level Synthesis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2",
+   "chairs": [
+    "Philip Leong {Philip Heng Wai Leong Dblpfexccc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PAI-FCNN: FPGA Based CNN Inference System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "JuxtaPiton: Enabling Heterogeneous-ISA Research with RISC-V and SPARC FPGA Soft-cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MODA-PSO: Towards Fast Hard Block Legalization for Analytical FPGA Placement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A PYNQ-compliant Online Platform for Zynq-based DNN Developers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SwitchAgg: A Further Step Towards In-Network Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fine-Grained Sparse Accelerator for Multi-Precision DNN",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Building FPGA State Machines from Sequential Code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Implementation of a Deterministic FPGA Router on a CPU+FPGA Acceleration Platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An FPGA-based Fine Tuning Accelerator for a Sparse CNN",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Embracing Systolic: Super Systolization of Large-Scale Circulant Matrix-vector Multiplication on FPGA with Subquadratic Space Complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dataflow Systolic Array Implementations of Matrix Decomposition Using High Level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speedy: An Accelerator for Sparse Convolutional Neural Networks on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DNNVM: End-to-End Compiler Leveraging Operation Fusion on FPGA-based CNN Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hybrid Data-Consistent Framework for Link-Aware AccessManagement in Emerging CPU-FPGA Platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Feasibility of FPGAs Without Dedicated Programmable Interconnect Structure",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Confidence Detection: One Hot Way to Detect Adversarial Attacks via Sensor Pattern Noise Fingerprinting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FTConv: FPGA Acceleration for Transposed Convolution Layers in Deep Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compressed CNN Training with FPGA-based Accelerator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Order-Associative Kernel Computation with Joint Memory Banking and Data Reuse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PVT-Aware Sensing and Voltage Scaling for Energy Efficient FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Software Hardware Co-Optimized BFS on FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorial",
+   "chairs": [
+    "Philip Leong {Philip Heng Wai Leong Dblpfexccc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compute-Efficient Neural-Network Acceleration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Banquet Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "FPGAs in Supercomputers: Opportunity or Folly?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorial",
+   "chairs": [
+    "Alireza Kaviani {Alireza Kaviani Dblpchxeeagyc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fractal Synthesis: Invited Tutorial",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks and NOCs",
+   "chairs": [
+    "Grace Zgheib {Grace Zgheib Dblpddxjcea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Network-on-Chip Programmable Platform in VersalTM ACAP Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HopliteBuf: FPGA NoCs with Provably Stall-Free FIFOs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Network Management Unit (NMU): Securing Network Access for Direct-Connected FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Heterogeneous Platforms",
+   "chairs": [
+    "Vinod Kathail {Vinod Kathail Dblpdbxbjeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HeteroCL: A Multi-Paradigm Programming Infrastructure for Software-Defined Reconfigurable Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AFFIX: Automatic Acceleration Framework for FPGA Implementation of OpenVX Vision Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Modular Heterogeneous Stack for Deploying FPGAs and CPUs in the Data Center",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Devices and Security",
+   "chairs": [
+    "Jeffrey Goeders {Jeffrey Goeders Dblpgfxbahhd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Impact of Soft Errors on Large-Scale FPGA Cloud Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Breaking the Trust Dependence on Third Party Processes for Reconfigurable Secure Hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterization of Long Wire Data Leakage in Deep Submicron FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Temporal Thermal Covert Channels in Cloud FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 3",
+   "chairs": [
+    "Kees Vissers {Kees A. Vissers Dblpdbxfdh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Nuclear Reactor Simulations on OpenCL FPGA Platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Storage Mirroring for Bare-Metal Systems on FPGA Devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Inference of Deep Neural Networks for Real-time Particle Physics Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "XFER: A Novel Design to Achieve Super-Linear Performance on Multiple FPGAs for Real-Time AI",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Energy-Efficient FPGA Implementation of an LSTM Network Using Approximate Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Fast and Energy-Efficient Binarized Neural Network Inference on FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BRISC-V: An Open-Source Architecture Design Space Exploration Toolbox",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maverick: A Stand-alone CAD Flow for Xilinx 7-Series FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical FPGA Fabrics using 2D-Benes-BFT-Pyramid Network Layouts with Optimizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flat FPGA Fabrics Derived from 2D-Benes-BFT-Pyramid Networks with Optimizations and Enhancements",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HOTMeTaL: Hardware Optimization Tool for Memory Table and Logic Conversion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Engaging Heterogeneous FPGAs in the Cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancing Butterfly Fat Tree NoCs for FPGAs with Lightweight Flow Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient FPGA Implementation of Conjugate Gradient Methods for Laplacian System using HLS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A FPGA Implementation of Farneback Optical Flow by High-Level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Acceleration of CNNs for Semantic Segmentation on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How to Accelerate FPGA Application in an Asynchronous Way?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory",
+   "chairs": [
+    "Herman Schmit {Herman Schmit Dblpsxhermanschmit}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Stop Crying Over Your Cache Miss Rate: Handling Efficiently Thousands of Outstanding Misses in FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Performance of Graph Processing on FPGA-DRAM Platform by Two-level Vertex Caching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FASED: FPGA-Accelerated Simulation and Evaluation of DRAM",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpihxbdgg": "87/1366",
+  "Dblpcxjasoncong": "c/JasonCong",
+  "Dblpbjexdjga": "194/3960",
+  "Dblpdbxbhbe": "31/1714",
+  "Dblpdixbjgg": "38/1966",
+  "Dblpbjxdahe": "19/3074",
+  "Dblpigxeadg": "86/4036",
+  "Dblpfexccc": "54/222",
+  "Dblpchxeeagyc": "27/4406-2",
+  "Dblpddxjcea": "33/9240",
+  "Dblpdbxbjeh": "31/1947",
+  "Dblpgfxbahhd": "65/10773",
+  "Dblpdbxfdh": "31/537",
+  "Dblpsxhermanschmit": "s/HermanSchmit"
+ }
+}

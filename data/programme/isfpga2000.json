@@ -1,0 +1,203 @@
+{
+ "year": 2000,
+ "source": "https://cecs.uci.edu/~papers/compendium94-03/papers/2000/fpga00/htmfiles/sun_sgi/frames/fpgatoc.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "FPGA Architectures",
+   "chairs": [
+    "Sinan Kaptanoglu {Sinan Kaptanoglu Dblpbjxdahe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The effect of LUT and cluster size on deep-submicron FPGA performance and density",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Programmable memory blocks supporting content-addressable memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A novel high throughput reconfigurable FPGA architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cryptography",
+   "chairs": [
+    "Tom Kean {Tom Kean Dblpdbxfabb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An FPGA implementation and performance evaluation of the Serpent block cipher",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Factoring large numbers with programmable hardware",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Technology Mapping",
+   "chairs": [
+    "Mike Bershteyn {Michael Bershteyn Dblphixhia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Technology mapping for k/m-macrocell based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Technology mapping issues for an FPGA with lookup tables and PLA-like blocks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Heterogeneous technology mapping for FPGAs with dual-port embedded memory arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesis for FPGAs with embedded memory blocks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reconfigurable Computing Systems",
+   "chairs": [
+    "David Lewis {David M. Lewis Dblpfhxbbbd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A reconfigurable multi-function computing cache architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A C compiler for a processor with a reconfigurable functional unit",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The John Henry Syndrome (panel session): humans vs. machines as FPGA designers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reconfigurable Computing Applications",
+   "chairs": [
+    "Michael Butts {Michael Butts Dblpdgxgccc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A representation for dynamic graphs in reconfigurable hardware and its application to fundamental graph algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The application of genetic algorithms to the design of reconfigurable reasoning VLSI chips",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A benchmark suite for evaluating configurable computing systems--status, reflections, and future directions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks and Communications",
+   "chairs": [
+    "Ray Andraka {Ray Andraka Dblpedxeea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Field programmable port extender (FPX) for distributed routing and queuing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementing a RAKE receiver for wireless communications on an FPGA-based computer system",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Issues in Programmable Routing",
+   "chairs": [
+    "Russell Tessier {Russell Tessier Dblpcdxcdfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generating highly-routable sparse crossbars for PLDs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "New parallelization and convergence results for NC: a negotiation-based FPGA router",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic generation of FPGA routing architectures from high-level descriptions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fault Tolerance, Power Estimation, and Placement",
+   "chairs": [
+    "Martine Schlag {Martine D. F. Schlag Dblpsxmartinedfschlag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tolerating operational faults in cluster-based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power estimation approach for SRAM-based FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Timing-driven placement for FPGAs",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbjxdahe": "19/3074",
+  "Dblpdbxfabb": "31/5011",
+  "Dblphixhia": "78/780",
+  "Dblpfhxbbbd": "57/1113",
+  "Dblpdgxgccc": "36/6222",
+  "Dblpedxeea": "43/440",
+  "Dblpcdxcdfd": "23/2353",
+  "Dblpsxmartinedfschlag": "s/MartineDFSchlag"
+ }
+}
